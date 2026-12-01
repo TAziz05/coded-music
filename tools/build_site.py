@@ -223,16 +223,60 @@ for s in songs:
         if len(shared) >= 3: sc.append((len(shared), t['id']))
     s['motif'] = [i for _, i in sorted(sc, reverse=True)[:6]]
 # leitmotif families: songs linked by shared motifs, kept next to each other for the "Shared melodies together" sort
-seen, fam_order = set(), []
-for s in sorted(songs, key=lambda s: -len(s['motif'])):
-    if s['id'] in seen: continue
-    stack, group = [s['id']], []
-    while stack:
-        x = stack.pop()
-        if x in seen: continue
-        seen.add(x); group.append(x); stack += [y for y in next(t for t in songs if t['id'] == x)['motif'] if y not in seen][:3]
-    fam_order += group
+# families are star-shaped: a song plus the songs it directly shares a tune with (so a long chain of loose links can't make one giant family)
+_BY = {t['id']: t for t in songs}; seen, GROUPS = set(), []
+for s_ in sorted(songs, key=lambda t: (-len(t['motif']), t['order'])):
+    if s_['id'] in seen or not s_['motif']: continue
+    g = [s_['id']] + [y for y in s_['motif'] if y not in seen]; seen.update(g); GROUPS.append(g)
+for t in songs:   # songs whose matches were all taken join the family of their closest match
+    if t['motif'] and t['id'] not in seen:
+        gi = next(i for i, g in enumerate(GROUPS) if t['motif'][0] in g); GROUPS[gi].append(t['id']); seen.add(t['id'])
+fam_order = [x for g in GROUPS for x in g] + [t['id'] for t in songs if t['id'] not in seen]
 for rank, i in enumerate(fam_order): next(t for t in songs if t['id'] == i)['motif_rank'] = rank
+# each leitmotif family gets a name (its best-linked song) and a starter Loop Lab song built on its shared tune
+BYID = {t['id']: t for t in songs}
+def gram_notes(path, gram):   # the actual notes (step, pitch, length) where a motif appears in a song's Loop Lab melody
+    d = json.load(open(path)); ev, base = [], 0; sec_of = []
+    for k in d.get('arrangement', range(len(d['sections']))):
+        if k >= len(d['sections']): continue
+        sc = d['sections'][k]
+        for e in sorted(sc.get('melody', [])): ev.append((e[0] + base, e[1], e[2])); sec_of.append(k)
+        base += sc.get('bars', 8) * 16
+    for i in range(len(ev) - 5):
+        if tuple((ev[i + j + 1][1] - ev[i + j][1], ev[i + j + 1][0] - ev[i + j][0]) for j in range(5)) == gram:
+            t0 = ev[i][0]; return [[e[0] - t0, e[1], e[2]] for e in ev[i:i + 6]], d, sec_of[i]
+    return None, d, 0
+os.makedirs('site/looplab/motifs', exist_ok=True)
+for f in os.listdir('site/looplab/motifs'): os.remove('site/looplab/motifs/' + f)
+fams, gi = [], 0
+for s in songs: s.pop('motif_fam', None); s.pop('motif_ll', None)
+for grp in GROUPS:
+    if len(grp) < 2: continue
+    cnt = Counter(g for x in grp for g in (MOT[x] & rare))
+    head = grp[0]; notes, d, k = None, None, 0
+    for gram in [g for g, c in cnt.most_common() if c >= 2]:
+        for x in grp:
+            if gram in MOT[x]: notes, d, k = gram_notes(BYID[x]['looplab'], gram)
+            if notes: break
+        if notes: break
+    if not notes: continue
+    fid = BYID[head]['id']; label = f"{BYID[head]['title']} family ({len(grp)} songs)"
+    sc = d['sections'][k]; reps = max(1, 8 // sc.get('bars', 8)); L = max(n[0] + n[2] for n in notes)
+    start2 = 64 if L <= 60 else 0
+    sec = dict(sc, name='Leitmotif', bars=8, chords=(sc['chords'] * reps)[:8] if len(sc['chords']) * reps >= 8 else sc['chords'] * reps,
+               melody=[n for n in notes] + ([[n[0] + start2, n[1], n[2]] for n in notes] if start2 else []),
+               drums={dk: (v * reps)[:128] for dk, v in sc.get('drums', {}).items()})
+    starter = dict(d, name='Leitmotif: ' + BYID[head]['title'], sections=[sec], arrangement=[0])
+    json.dump(starter, open(f'site/looplab/motifs/{fid}.json', 'w'))
+    for x in grp: BYID[x]['motif_fam'] = label; BYID[x]['motif_ll'] = f'site/looplab/motifs/{fid}.json'
+    fams.append(label)
+print('leitmotif families:', len(fams))
+# the date each song was added (from the repo history, kept in site/added.json; new songs get today's date)
+import datetime, zoneinfo
+ADDED = json.load(open('site/added.json')) if os.path.exists('site/added.json') else {}
+today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')).date().isoformat()
+for s in songs: s['added'] = ADDED.setdefault(s['file'], today)
+json.dump(ADDED, open('site/added.json', 'w'), indent=0, sort_keys=True)
 print('songs sharing a melody with another song:', sum(bool(s['motif']) for s in songs))
 print('Loop Lab versions for', sum('looplab' in s for s in songs), 'of', len(songs), 'songs; missing:', [s['title'] for s in songs if 'looplab' not in s])
 songs.sort(key=lambda s: s['order'])

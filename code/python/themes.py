@@ -142,13 +142,27 @@ def end_bang(M, t0, st, S, i, n, T, r):   # supernova: one huge hit that rings a
     impact(M, t0, .7); kick(M, t0, 1.)
     for c in T[:3] + [T[0] + 12, T[0] + 24]: supersaw(M, 'pad', t0, c + 12, 5., .035, cut=4000, a=.005, r=4., voices=5)
 
-ENDS = {'ring': (end_ring, {}), 'hit': (end_hit, {}), 'sink': (end_sink, {}), 'collapse': (end_collapse, {}), 'bang': (end_bang, {}),
+def end_softhit(M, t0, st, S, i, n, T, r):   # like 'hit', but the closing chord sits at the song's level instead of above it
+    if i: return
+    kick(M, t0, .6); crash(M, t0, .22)
+    for c in T[:3]: LEADS['piano'](M, t0, c + 12, 1.5, .3)
+def long_bell(M, bus, t, n, dur, vol):   # a small bell that keeps ringing and dies away slowly
+    N = int(dur * SR); tt = tarr(N); f = mtof(n)
+    x = np.sin(2 * np.pi * f * tt) * np.exp(-tt / (dur / 3.5)) + .3 * np.sin(2 * np.pi * f * 4 * tt) * np.exp(-tt / .25)
+    M.add(bus, t, x * np.clip(tt / .002, 0, 1) * vol * .3)
+def end_ringlong(M, t0, st, S, i, n, T, r):   # the pad and the bell ring on together and fade out with the rest of the song
+    if i: return
+    for c in T[:3]: supersaw(M, 'pad', t0, c + 12, 6., .04, cut=2400, a=.05, r=4., voices=3)
+    long_bell(M, 'glock', t0, T[0] + 24, 7., .6)
+ENDS = {'ring': (end_ring, {}), 'ringlong': (end_ringlong, {}), 'softhit': (end_softhit, {}), 'hit': (end_hit, {}), 'sink': (end_sink, {}), 'collapse': (end_collapse, {}), 'bang': (end_bang, {}),
         'echo': (None, {'echo_out': (8, .55, 7)}), 'fade': (None, {'fadeout': 8.}), 'tapestop': (None, {'tapestop': True})}
 
 def theme(file, title, bpm, key, mode, A, B, keys, lead, drums, bass, seed, shape='AB AB', start='keys', end='ring', fx=None, fxB=None,
-          leadB=None, keysB=None, drumsB=None, contour='wave', contourB='rise', lo=67, hi=84, lv=1., swing=0., C=None, crush=None, cbass=False, **kw):
+          leadB=None, keysB=None, drumsB=None, contour='wave', contourB='rise', lo=67, hi=84, lv=1., swing=0., C=None, crush=None, cbass=False, fold=None, **kw):
     melA = phrase(A, key, mode, seed, lo, hi, contour=contour) + phrase(A, key, mode, seed + 1, lo, hi, contour=contour)
     melB = phrase(B, key, mode, seed + 2, lo + 5, hi + 5, contour=contourB) + phrase(B, key, mode, seed + 3, lo + 5, hi + 5, contour=contourB)
+    if fold:   # keep the melody below a note: anything higher drops an octave
+        melA, melB = ([[n - 12 if isinstance(n, (int, np.integer)) and n > fold else n for n in row] for row in m] for m in (melA, melB))
     s = {'A': sec(8, A, keys=keys, drums=drums, bass=bass, lead=lead, mel=melA, lv=lv, extra=fx, kind='verse'),
          'B': sec(8, B, keys=keysB or keys, drums=drumsB or drums, bass=bass, lead=leadB or lead, mel=melB, lv=lv, extra=fxB or fx, impact=True, kind='chorus'),
          'C': sec(4, C or B[::-1], keys=keysB or keys, drums=drums, lead=lead, **(dict(bass=bass) if cbass else {}), mel=melA[:4], lv=lv, extra=fx, kind='bridge'),   # the bridge keeps the beat, so the middle doesn't drop out
@@ -163,7 +177,7 @@ def theme(file, title, bpm, key, mode, A, B, keys, lead, drums, bass, seed, shap
     cfg = dict(file=file, title=title, bpm=bpm, swing=swing, sections=s, order=order, chorus_keys=True, cont_tol=3., targets=EVEN, one_gain=True, end_lift=0., verb=2.6,
                levels={'keys': 1.8, 'pad': 1.8, 'glock': 1.5, 'str': 1.5})   # keys a bit forward, so the quieter parts still carry
     fn, extra = ENDS[end]
-    if fn: s['end'] = sec(2, [A[0]], extra=fn, fill=False, kind='outro'); order.append('end')
+    if fn: s['end'] = sec(4 if end == 'ringlong' else 2, [A[0]], extra=fn, fill=False, kind='outro'); order.append('end')
     cfg.update(extra); cfg.update(kw)
     if crush: cfg['crush'] = crush
     return cfg
@@ -203,7 +217,7 @@ add('frutiger', 'aero', theme('Frutiger_Aero', 'Frutiger Aero', 120, 4, 'major',
 add('frutiger', 'eco', theme('Frutiger_Eco', 'Frutiger Eco', 104, 7, 'major', ['G', 'D', 'Em', 'C'], ['C', 'D', 'G', 'G'], ['uke', 'pad'], 'flute', 'halfpop', 'finger', 211,
     shape='A B C B', start='melody', end='fade', fx=birds(.6), lv=.75))   # nature and clean energy
 add('frutiger', 'metro', theme('Frutiger_Metro', 'Frutiger Metro', 128, 9, 'dorian', ['Am', 'D', 'Am', 'G'], ['F', 'G', 'Am', 'Am'], ['stabs', 'pad'], 'synth', 'boombap', 'funky', 221,
-    shape='D A B A B', start='beat', end='hit', swing=.06))   # city, boomboxes, bold shapes
+    shape='D A B A B', start='beat', end='softhit', swing=.06))   # city, boomboxes, bold shapes
 add('frutiger', 'aqua', theme('Helvetica_Aqua', 'Helvetica Aqua', 90, 2, 'lydian', ['D', 'E', 'D', 'A'], ['G', 'A', 'Bm', 'A'], ['ep', 'pad'], 'celesta', 'lofi', 'long', 231,
     shape='A C B', start='swell', end='echo', fx=bubbles(.6)))   # underwater, sea life
 add('frutiger', 'aurora', theme('Frutiger_Aurora', 'Frutiger Aurora', 136, 6, 'major', ['F#', 'C#', 'D#m', 'B'], ['B', 'C#', 'A#m', 'D#m'], ['futurebass', 'pad'], 'saw80s', 'fourfloor', 'octave', 241,
@@ -211,7 +225,7 @@ add('frutiger', 'aurora', theme('Frutiger_Aurora', 'Frutiger Aurora', 136, 6, 'm
 add('frutiger', 'darkaero', theme('Dark_Aero', 'Dark Aero', 110, 2, 'minor', ['Dm', 'Bb', 'Gm', 'A'], ['Bb', 'C', 'Dm', 'Dm'], ['ep', 'dark'], 'fmbell', 'halfpop', 'sub', 251,
     shape='A B A B', start='keys', end='fade'))   # glassy, deep blue and black
 add('frutiger', 'floral', theme('Floral_Metro', 'Floral Metro', 116, 5, 'major', ['F', 'C', 'Dm', 'Bb'], ['Bb', 'C', 'Am', 'Dm'], ['harpsi', 'pad'], 'strings', 'house', 'octave', 261,
-    shape='A B C B', start='melody', end='hit', fxB=strum_circle(.5), lv=1.5))   # swirly vector flowers
+    shape='A B C B', start='melody', end='softhit', fxB=strum_circle(.5), lv=1.5))   # swirly vector flowers
 add('frutiger', 'technozen', theme('Technozen', 'Technozen', 84, 0, 'penta', ['C', 'Am', 'F', 'G'], ['F', 'G', 'C', 'C'], ['celesta', 'pad'], 'fmbell', 'brush', 'long', 271,
     shape='A C A', start='keys', end='ring'))   # calm, minimal, zen tech
 
@@ -291,7 +305,7 @@ INT2 = dict(file='Cornfield_Drive', title='Cornfield Drive', bpm=126, chorus_key
    'a': sec(4, ['Am', 'Am', 'Em', 'Em'], keys=['churchorgan'], extra=triplet_arp(.5, 'piano', 12), kind='intro'),
    'b': sec(8, ['Am', 'F', 'C', 'Em'], keys=['churchorgan'], bass='long', extra=triplet_arp(.5, 'piano', 12), kind='verse'),
    'c': sec(8, ['F', 'G', 'Am', 'Em'], keys=['churchorgan', 'strings'], drums='halfpop', bass='octave', lead='organ', mel=phrase(['F', 'G', 'Am', 'Em'], 9, 'minor', 711, 69, 84, contour='wave') * 2, extra=triplet_arp(.45, 'piano', 12), kind='chorus'),
-   'end': sec(2, ['Am'], extra=end_ring, fill=False, kind='outro')},
+   'end': sec(4, ['Am'], extra=end_ringlong, fill=False, kind='outro')},
    order=['a', 'b', 'c', 'b', 'c', 'end'], group='film')
 INT3 = dict(file='Docking_Spin', title='Docking Spin', bpm=138, chorus_keys=True, cont_tol=3., targets=EVEN, one_gain=True, end_lift=0., verb=3., sections={
    'a': sec(4, ['Em', 'Em', 'C', 'C'], keys=['churchorgan', 'strings'], bass='octave', extra=triplet_arp(.4, 'organ', 0), kind='intro'),
@@ -306,8 +320,8 @@ add('pop', 'jvke1', theme('Rolling_Hours', 'Rolling Hours', 94, 4, 'major', ['E'
     shape='A B C B', start='melody', end='ring', fx=triplet_arp(.45, 'piano', 12), fxB=triplet_arp(.5, 'piano', 12)))
 add('pop', 'jvke2', theme('Piano_in_the_Rain', 'Piano in the Rain', 120, 0, 'major', ['C', 'G', 'Am', 'F'], ['F', 'G', 'Em', 'Am'], ['pianoriff', 'strings'], 'voice', 'fourfloor', 'octave', 811,
     shape='A B A B', start='keys', end='hit', fxB=triplet_arp(.4, 'piano', 24)))
-add('pop', 'pretty', theme('Glitter_Halo', 'Glitter Halo', 158, 6, 'minor', ['F#m', 'D', 'A', 'E'], ['D', 'E', 'C#m', 'F#m'], ['plastic', 'pad'], 'chipmunk', 'hyper', '808', 821,
-    shape='A B A C B B', start='cold', end='tapestop', keysB=['glitchheavy', 'pad'], drumsB='dubstep', leadB='plastic', lv=.85))   # glossy hyperpop, riddim-style drops
+add('pop', 'pretty', theme('Glitter_Halo', 'Glitter Halo', 158, 6, 'minor', ['F#m', 'D', 'A', 'E'], ['D', 'E', 'C#m', 'F#m'], ['plastic', 'pad'], 'chop', 'hyper', '808', 821,
+    shape='A B A C B B', start='cold', end='tapestop', keysB=['glitchheavy', 'pad'], drumsB='dubstep', leadB='plastic', lv=.85, fold=81))   # the vocal-chop lead sits lower, so the top notes don't squeak   # glossy hyperpop, riddim-style drops
 
 # ================= DNA Breakcore Squared =================
 def dna_bc():
@@ -321,6 +335,25 @@ def dna_bc():
             n = NOTE[seq[a + k]] + up; out.append(R if n == last else n); last = n
         return [out[i:i + 8] for i in range(0, 64, 8)]
     cfg = dict(batch_e.BC['squared'])
+    up = rows(64, 12)
+    def dna_end(M, t_out, st, B, nb, ch):   # breaks solo for two bars, then the DNA melody plays on and fades out with the song (no closing piano)
+        batch_e.SOLO['t'] = (t_out, t_out + 2 * B); sl, n = batch_e.make_kit(st, dict(batch_e.AMEN, crunch=2.4, clap=.35))
+        for b in range(8):   # the breaks keep going under the melody, so the song stays full while it fades
+            for k in range(16):
+                x = sl[batch_e.PATS['P2'][(b % 2) * 16 + k]]; M.add('break', t_out + b * B + k * st, x[0] * .9, x[1] * .9)
+        for j in range(8): batch_e.snare(M, t_out + B + (12 + j / 2) * st, .25 + .08 * j)
+        t = t_out + 2 * B
+        for r_, row in enumerate(up[:6]):
+            for k, x in enumerate(row):
+                if x != R:
+                    L = 1
+                    while k + L < 8 and row[k + L] == R: L += 1
+                    batch_e.play_mel(M, 'lead', t + r_ * B + k * B / 8, x, L * B / 8, 1.)
+    cfg['ending_fn'] = dna_end; cfg['fade_bars'] = 5; cfg['targets'] = {'outro': -13.}
+    B_ = 4 * 60 / cfg['bpm']; t_out = sum(nb for sec, nb in [('intro', 8), ('build', 4), ('dropA', 16), ('half', 8), ('dropB', 16)]) * B_
+    def keys_no_outro(M, t0, st, tones, root, vol, bar):   # no piano in the outro: just the melody, pad and breaks fading out
+        if t0 < t_out + 2 * B_ - 1e-6: batch_e.sq_keys(M, t0, st, tones, root, vol, bar)
+    cfg['keys'] = keys_no_outro
     cfg.update(file='DNA_Breakcore_Squared', title='DNA Breakcore Squared', chords=['Am', 'C', 'G', 'Dm'], melody=blocks(rows(0)), melodyB=blocks(rows(64, 12)), seed=909)
     return cfg
 

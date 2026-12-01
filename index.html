@@ -112,6 +112,7 @@ header details.fold{margin:8px 0 6px}header details.fold .filters{margin:0 0 4px
     <select id="fMood"><option value="">Any mood</option></select>
     <select id="fTempo"><option value="">Any tempo</option><option value="0-99">Slow (under 100)</option><option value="100-139">Medium (100–139)</option><option value="140-169">Fast (140–169)</option><option value="170-999">Very fast (170+)</option></select>
     <select id="fLen"><option value="">Any length</option><option value="0-75">Under 1¼ min</option><option value="75-105">1¼–1¾ min</option><option value="105-999">Over 1¾ min</option></select>
+    <select id="fMotif"><option value="">Any melody</option><option value="__any">🎼 Shares a melody (leitmotif)</option></select>
     <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option><option value="fast">Fastest first</option><option value="slow">Slowest first</option><option value="long">Longest first</option><option value="short">Shortest first</option><option value="energy">Most energy</option><option value="calm">Calmest</option><option value="group">By group</option><option value="sound">Similar sound together</option><option value="shapesort">Similar structure together</option><option value="motifsort">Shared melodies together</option></select>
   </div></details>
   <div class="chips" id="groups"></div>
@@ -167,22 +168,23 @@ fetch('site/songs.json').then(r => r.json()).then(d => {
   const uniq = k => [...new Set(SONGS.flatMap(s => s[k]))].sort();
   uniq('genres').forEach(g => $('#fGenre').insertAdjacentHTML('beforeend', `<option>${esc(g)}</option>`));
   uniq('moods').forEach(g => $('#fMood').insertAdjacentHTML('beforeend', `<option>${esc(g)}</option>`));
+  [...new Set(SONGS.map(s => s.motif_fam).filter(Boolean))].sort().forEach(g => $('#fMotif').insertAdjacentHTML('beforeend', `<option value="${esc(g)}">🎼 ${esc(g)}</option>`));
   const gs = uniq('groups'); $('#groups').innerHTML = `<button class="chip on" data-g="">All</button><button class="chip" data-g="__fav">★ Favorites <span style="opacity:.6" id="favN">${FAVS.size}</span></button>` + gs.map(g => `<button class="chip" data-g="${esc(g)}">${esc(g)} <span style="opacity:.6">${SONGS.filter(s => s.groups.includes(g)).length}</span></button>`).join('');
   $('#groups').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; sfx('tap'); group = b.dataset.g; document.querySelectorAll('#groups .chip').forEach(c => c.classList.toggle('on', c === b)); render(); };
   render(); route();
 });
-['q', 'fGenre', 'fMood', 'fTempo', 'fLen', 'sort'].forEach(id => $('#' + id).addEventListener('input', render));
-$('#clear').onclick = () => { sfx('off'); ['q', 'fGenre', 'fMood', 'fTempo', 'fLen'].forEach(id => $('#' + id).value = ''); group = ''; document.querySelectorAll('#groups .chip').forEach((c, i) => c.classList.toggle('on', i === 0)); render(); };
+['q', 'fGenre', 'fMood', 'fTempo', 'fLen', 'fMotif', 'sort'].forEach(id => $('#' + id).addEventListener('input', render));
+$('#clear').onclick = () => { sfx('off'); ['q', 'fGenre', 'fMood', 'fTempo', 'fLen', 'fMotif'].forEach(id => $('#' + id).value = ''); group = ''; document.querySelectorAll('#groups .chip').forEach((c, i) => c.classList.toggle('on', i === 0)); render(); };
 const tempoOf = s => s.tempo || s.tempo_est || 0;
 function render() {
-  const q = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), g = $('#fGenre').value, m = $('#fMood').value;
+  const q = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), g = $('#fGenre').value, m = $('#fMood').value, mf = $('#fMotif').value;
   const [t0, t1] = ($('#fTempo').value || '0-9999').split('-').map(Number), [l0, l1] = ($('#fLen').value || '0-9999').split('-').map(Number);
   view = SONGS.filter(s => {
     const hay = [s.title, s.style, s.feel, s.good, ...s.groups, ...s.genres, ...s.moods].join(' ').toLowerCase();
     return q.every(w => hay.includes(w)) && (!g || s.genres.includes(g)) && (!m || s.moods.includes(m)) && (!group || (group === '__fav' ? FAVS.has(s.id) : s.groups.includes(group)))
-      && tempoOf(s) >= t0 && tempoOf(s) <= t1 && s.duration >= l0 && s.duration <= l1;
+      && tempoOf(s) >= t0 && tempoOf(s) <= t1 && s.duration >= l0 && s.duration <= l1 && (!mf || (mf === '__any' ? !!s.motif_fam : s.motif_fam === mf));
   });
-  const so = $('#sort').value, cmp = {new: (a, b) => b.order - a.order, old: (a, b) => a.order - b.order, az: (a, b) => a.title.localeCompare(b.title),
+  const so = $('#sort').value, cmp = {new: (a, b) => (b.added || '').localeCompare(a.added || '') || b.order - a.order, old: (a, b) => (a.added || '').localeCompare(b.added || '') || a.order - b.order, az: (a, b) => a.title.localeCompare(b.title),
     fast: (a, b) => tempoOf(b) - tempoOf(a), slow: (a, b) => tempoOf(a) - tempoOf(b), long: (a, b) => b.duration - a.duration, short: (a, b) => a.duration - b.duration,
     energy: (a, b) => b.energy - a.energy, calm: (a, b) => a.energy - b.energy, group: (a, b) => (a.groups[0] || 'zz').localeCompare(b.groups[0] || 'zz') || a.order - b.order,
     sound: (a, b) => a.sound_rank - b.sound_rank, shapesort: (a, b) => a.shape_rank - b.shape_rank, motifsort: (a, b) => (a.motif_rank ?? 1e9) - (b.motif_rank ?? 1e9)}[so];
@@ -191,7 +193,7 @@ function render() {
   $('#list').innerHTML = view.map(s => { let h = ''; if (so === 'sound' && s.family !== last) { h = `<div class="fam">${esc(s.family)}</div>`; last = s.family; } return h + card(s); }).join('')
     || `<p class="note">${group === '__fav' ? 'No favorites yet. Tap ☆ on any song to save it here.' : 'No songs match. Try fewer filters.'}</p>`;
   $('#count').textContent = `${view.length} of ${SONGS.length} songs`;
-  $('#clear').style.display = (q.length || g || m || group || $('#fTempo').value || $('#fLen').value) ? '' : 'none';
+  $('#clear').style.display = (q.length || g || m || mf || group || $('#fTempo').value || $('#fLen').value) ? '' : 'none';
 }
 function card(s) {
   const tags = [...s.moods.slice(0, 2), ...s.groups.slice(0, 1)].map(t => `<span class="tag">${esc(t)}</span>`).join('');
@@ -250,13 +252,14 @@ function customUI(s, v) {   // start and end snap to bar lines so the jump lands
 // ---------- song sheet ----------
 function arcSVG(a) { const w = 300, h = 46, pts = a.map((v, i) => `${(i / (a.length - 1) * w).toFixed(1)},${(h - 3 - v * (h - 8)).toFixed(1)}`).join(' ');
   return `<svg class="arc" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="0,${h} ${pts} ${w},${h}" fill="color-mix(in srgb,var(--acc) 25%,transparent)" stroke="var(--acc)" stroke-width="2"/></svg>`; }
+function addedText(d) { const [y, mo, da] = d.split('-').map(Number); return new Date(y, mo - 1, da).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}); }
 function miniList(ids) { return `<div class="mini">${ids.map(i => BY[i]).filter(Boolean).map(card).join('')}</div>`; }
 function openSong(s) {
   history.replaceState(null, '', '#' + s.id);
   const sameGroup = s.groups.length ? SONGS.filter(o => o !== s && o.groups.includes(s.groups[0])).slice(0, 12).map(o => o.id) : [];
   const LP = getLoop(s), L = LP[1] - LP[0];
   $('#panel').innerHTML = `<div class="hero" style="background-image:url('${url(s.card)}');background-color:${s.colors[1]}"><button class="x" onclick="closeSheet()" aria-label="Close">✕</button></div>
-  <div class="pbody"><h2>${esc(s.title)}</h2><div class="note">${esc(s.style)}${tempoOf(s) ? ' · ' + tempoOf(s) + ' BPM' : ''} · ${fmt(s.duration)}</div>
+  <div class="pbody"><h2>${esc(s.title)}</h2><div class="note">${esc(s.style)}${tempoOf(s) ? ' · ' + tempoOf(s) + ' BPM' : ''} · ${fmt(s.duration)}${s.added ? ' · Added ' + addedText(s.added) : ''}</div>
   <p>${esc(s.feel)}</p><p class="note"><b>Good for:</b> ${esc(s.good)}</p>
   <div class="kv">${s.groups.map(g => `<span class="chip" data-filter="group|${esc(g)}">${esc(g)}</span>`).join('')}${s.genres.filter(g => !s.groups.includes(g)).map(g => `<span class="chip" data-filter="fGenre|${esc(g)}">${esc(g)}</span>`).join('')}${s.moods.map(g => `<span class="chip" data-filter="fMood|${esc(g)}">${esc(g)}</span>`).join('')}</div>
   <div class="row"><button class="btn pri" onclick="play(BY['${s.id}'])">▶ Play</button><button class="btn" onclick="play(BY['${s.id}'], true)">🔁 Loop</button><button class="btn" id="sheetFav" onclick="toggleFav('${s.id}')">${FAVS.has(s.id) ? '★ Favorited' : '☆ Favorite'}</button><button class="btn" onclick="share('${s.id}')">🔗 Share</button><a class="btn" href="${vurl(s.file)}" download onclick="used('${s.id}','download')">⬇ MP3</a></div>
@@ -274,7 +277,7 @@ function openSong(s) {
   <select id="exFmt"><option value="mp3">MP3</option><option value="wav">WAV</option></select><button class="btn pri" id="exGo" onclick="extended('${s.id}')">Make it</button><span class="note" id="exMsg"></span></div></div></details>
   ${s.versions.length ? `<div class="sec"><h3>Other versions</h3>${miniList(s.versions)}</div>` : ''}
   <div class="sec"><h3>Sounds similar</h3>${miniList(s.similar)}</div>
-  ${s.motif && s.motif.length ? `<div class="sec"><h3>🎼 Shares a melody with (leitmotifs)</h3>${miniList(s.motif)}</div>` : ''}
+  ${s.motif && s.motif.length ? `<div class="sec"><h3>🎼 Shares a melody with (leitmotifs)</h3>${s.motif_fam ? `<div class="row" style="margin:0 0 8px;align-items:center"><span class="chip" data-filter="fMotif|${esc(s.motif_fam)}">🎼 ${esc(s.motif_fam)}</span>${s.motif_ll ? `<a class="btn" href="loop-lab/?song=../${url(s.motif_ll)}" onclick="sfx('open');track('looplab-motif/' + '${s.id}')">🎛️ Build on this leitmotif in Loop Lab</a>` : ''}</div>` : ''}${miniList(s.motif)}</div>` : ''}
   <details class="fold"><summary>📈 Energy over time &amp; similar structure</summary>${arcSVG(s.arc)}${miniList(s.shape)}</details>
   ${sameGroup.length ? `<div class="sec"><h3>More ${esc(s.groups[0])}</h3>${miniList(sameGroup)}</div>` : ''}</div>`;
   loopUI(s); $('#sheet').classList.add('show'); $('#panel').scrollTop = 0;

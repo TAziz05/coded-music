@@ -11,12 +11,12 @@ Made by TAziz322 · Coded with Claude (Opus 5.5) by Anthropic · [How I vibe-cod
 `index.html` is a song browser for phones and computers (it becomes the site when the repo is published with GitHub Pages). It has:
 
 - search, plus filters for genre, mood, tempo and length, and group chips (Pokémon-style, Sonic-style, Mario-style worlds, BTS eras, breakcore, and more)
-- sorting by newest, title, tempo, length, energy or group, plus **Similar sound together** (songs grouped into sound families by their audio) and **Similar structure together** (songs with the same build-up/drop/energy shape next to each other), and **Shared melodies together** (songs that share a leitmotif, a short tune with the same pitch shape and rhythm, in any key)
+- sorting by newest, title, tempo, length, energy or group, plus **Similar sound together** (songs grouped into sound families by their audio) and **Similar structure together** (songs with the same build-up/drop/energy shape next to each other), and **Shared melodies together** (songs that share a leitmotif, a short tune with the same pitch shape and rhythm, in any key), plus a **leitmotif filter** (any song that shares a melody, or one leitmotif family)
 - **Credit reminders**: every song page has a ready-to-copy credit line, and downloading an MP3, opening a video or making an extended version shows a reminder to give credit (once per song per visit)
 - the website streams 160 kbps copies of the songs (built automatically when it publishes, to stay under GitHub Pages' 1 GB limit); the ⬇ MP3 button and the `songs/` folder have the full 320 kbps files
 - visitor counts with [GoatCounter](https://www.goatcounter.com/) (no cookies): page views plus play, download and Loop Lab events, on both the site and Loop Lab
 - **Favorites**: tap ☆ on any song, then the ★ Favorites chip (saved in your browser)
-- for every song: other versions (like the breakcore version), songs that sound similar, songs that share a melody (leitmotifs), songs with a similar structure, and more from the same group
+- for every song: other versions (like the breakcore version), songs that sound similar, songs that share a melody (leitmotifs, with a button that opens the shared tune in Loop Lab so you can build a new song on it), songs with a similar structure, the date it was added, and more from the same group
 - seamless loop playback with a **loop picker**: the best match, up to three other loop options, or pick your own start and end (snapped to bar lines); your choice is remembered and used for loop playback and extended versions
 - **Extended versions**: pick 2 to 20 minutes and your browser builds an MP3 or WAV that plays the start, repeats the seamless loop, then plays the real ending
 - four themes (Storm, Neon, Daylight, Game Boy), share links for each song, and a link to Loop Lab
@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 270 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 323 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 270 YouTube gameplay tracks (below): 278 songs in all.
+8 game songs, plus 323 YouTube gameplay tracks (below): 331 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (270 songs)
+## YouTube gameplay tracks (323 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -333,6 +333,59 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Pulsar | 84 BPM | The beat is a real pulsar, PSR B0329+54, which spins every 0.7145 seconds (84 BPM) | Montages, calm or epic clips |
 | Comet | 168 BPM | A fast streak with a long echoing tail | Montages, calm or epic clips |
 | Docking Spin | 138 BPM | Pipe organ, rolling arpeggios and a docking-spin build (Interstellar-inspired, original music) | Montages, calm or epic clips |
+| Aerial Boost | 150 BPM | Bright future bass with a big drop and a soaring lead | Rocket League-style clips, hype |
+| Moonlit Window | 87 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords | Calm clips, montages |
+| Frutiger Aurora | 136 BPM | Flowing future-bass light streaks (Frutiger Aurora) | Montages, calm or epic clips |
+| Space Station | 112 BPM | Hums and beeps of a station in orbit, with a steady groove | Montages, calm or epic clips |
+| Aurora | 98 BPM | Shimmering pads and a flute drifting like the northern lights | Montages, calm or epic clips |
+| Spacewalk Taps | 120 BPM | Woodblock taps and a slow lift-off (Time Go Fishing-inspired, original music) | Montages, calm or epic clips |
+| The Last Event | 90 BPM | A countdown, a rise and a rift into silence (Fortnite The End-inspired, original music) | Montages, calm or epic clips |
+| Tidal Clock | 96 BPM | A ticking clock and organ that build like a wave (Interstellar-inspired, original music) | Montages, calm or epic clips |
+| Rolling Hours | 94 BPM | JVKE-style piano pop with a rolling beat | Vlogs, chill clips |
+| Piano in the Rain | 120 BPM | Bright JVKE-style piano pop, like rain on the keys | Vlogs, chill clips |
+| Orbit for Two | 104 BPM | Twinkling celesta and sweeping strings: a space dance (in the style of Define Dancing, original music) | Calm or happy clips |
+| Seafoam Signal | 148 BPM | Marimba, vocal chops and a glowing future-bass drop (MYLK-style, original music) | Chill montages |
+| Pixel Dreams Drop | 140 BPM | Chiptune verses and wobble-bass drops (Anamanaguchi & Flux Pavilion-style, original music) | Hype clips |
+| First Steps | 120 BPM | Chapter 1 Season 1: where it all started (original music) | Fortnite videos from that season |
+| Fort Knights | 104 BPM | Chapter 1 Season 2 (Fort Knights): medieval harpsichord and horns (original music) | Fortnite videos from that season |
+| Meteor Strike | 128 BPM | Chapter 1 Season 3 (Meteor Strike): 80s space synths and a big impact (original music) | Fortnite videos from that season |
+| Brace for Impact | 132 BPM | Chapter 1 Season 4 (Brace for Impact): superhero brass (original music) | Fortnite videos from that season |
+| Worlds Collide | 110 BPM | Chapter 1 Season 5 (Worlds Collide): rifts, desert scales and oud (original music) | Fortnite videos from that season |
+| Darkness Rises | 92 BPM | Chapter 1 Season 6 (Darkness Rises): spooky choir and theremin (original music) | Fortnite videos from that season |
+| You Better Watch Out | 116 BPM | Chapter 1 Season 7 (You Better Watch Out): wintry celesta and bells (original music) | Fortnite videos from that season |
+| X Marks the Spot | 126 BPM | Chapter 1 Season 8 (X Marks the Spot): a pirate march with a whistle (original music) | Fortnite videos from that season |
+| The Future Is Yours | 124 BPM | Chapter 1 Season 9 (The Future Is Yours): shiny future city pop (original music) | Fortnite videos from that season |
+| Out of Time | 140 BPM | Chapter 1 Season X (Out of Time): fast eurobeat with a ticking clock (original music) | Fortnite videos from that season |
+| New World | 112 BPM | Chapter 2 Season 1 (New World): fresh acoustic adventure (original music) | Fortnite videos from that season |
+| Top Secret | 118 BPM | Chapter 2 Season 2 (Top Secret): spy jazz with brass hits (original music) | Fortnite videos from that season |
+| Splash Down | 108 BPM | Chapter 2 Season 3 (Splash Down): marimba and waves for the flood (original music) | Fortnite videos from that season |
+| Nexus War | 138 BPM | Chapter 2 Season 4 (Nexus War): heroic orchestra and choir (original music) | Fortnite videos from that season |
+| Zero Point | 100 BPM | Chapter 2 Season 5 (Zero Point): desert hunters, oud and wind (original music) | Fortnite videos from that season |
+| Primal | 96 BPM | Chapter 2 Season 6 (Primal): jungle marimba, xylophone and birds (original music) | Fortnite videos from that season |
+| Invasion | 140 BPM | Chapter 2 Season 7 (Invasion): alien theremin over trap (original music) | Fortnite videos from that season |
+| Flipped | 124 BPM | Chapter 3 Season 1 (Flipped): bright house for a flipped island (original music) | Fortnite videos from that season |
+| Resistance | 112 BPM | Chapter 3 Season 2 (Resistance): a dark marching fight song (original music) | Fortnite videos from that season |
+| Vibin' | 116 BPM | Chapter 3 Season 3 (Vibin'): funky city-pop party (original music) | Fortnite videos from that season |
+| Paradise | 120 BPM | Chapter 3 Season 4 (Paradise): chrome-shiny synthwave (original music) | Fortnite videos from that season |
+| A New Beginning | 108 BPM | Chapter 4 Season 1 (A New Beginning): harpsichord, strings and flute (original music) | Fortnite videos from that season |
+| MEGA | 168 BPM | Chapter 4 Season 2 (MEGA): fast Neo-Tokyo drum & bass (original music) | Fortnite videos from that season |
+| WILDS | 104 BPM | Chapter 4 Season 3 (WILDS): jungle beat, flute and birds (original music) | Fortnite videos from that season |
+| LAST RESORT | 100 BPM | Chapter 4 Season 4 (LAST RESORT): a funky heist groove (original music) | Fortnite videos from that season |
+| OG | 122 BPM | Chapter 4 OG: a bright, classic throwback (original music) | Fortnite videos from that season |
+| Underground | 140 BPM | Chapter 5 Season 1 (Underground): dark trap for the underworld (original music) | Fortnite videos from that season |
+| Myths & Mortals | 104 BPM | Chapter 5 Season 2 (Myths & Mortals): Greek-style guitar, strings and horn (original music) | Fortnite videos from that season |
+| Absolute Doom | 126 BPM | Chapter 5 Season 4 (Absolute Doom): pipe organ, choir and brass (original music) | Fortnite videos from that season |
+| Remix | 94 BPM | Chapter 5 Remix: a boom-bap hip-hop beat (original music) | Fortnite videos from that season |
+| Hunters | 96 BPM | Chapter 6 Season 1 (Hunters): pentatonic flute and pizzicato (original music) | Fortnite videos from that season |
+| Lawless | 112 BPM | Chapter 6 Season 2 (Lawless): swinging heist jazz (original music) | Fortnite videos from that season |
+| Galactic Battle | 120 BPM | Chapter 6 Mini Season (Galactic Battle): an epic space march (original music) | Fortnite videos from that season |
+| Super | 136 BPM | Chapter 6 Season 3 (Super): superhero rock and brass (original music) | Fortnite videos from that season |
+| Springfield | 132 BPM | Chapter 6 Mini Season 2 (Springfield): a goofy ukulele swing (original music) | Fortnite videos from that season |
+| Pacific Break | 110 BPM | Chapter 7 Season 1 (Pacific Break): West Coast city pop (original music) | Fortnite videos from that season |
+| Showdown | 128 BPM | Chapter 7 Season 2 (Showdown): icy strings and celesta in a big fight (original music) | Fortnite videos from that season |
+| Runners | 172 BPM | Chapter 7 Season 3 (Runners): fast drum & bass (original music) | Fortnite videos from that season |
+| Override | 140 BPM | Chapter 7 Season 4 (Override): crunchy chiptune for the hacking season (original music) | Fortnite videos from that season |
+| Treasure Hunters | 120 BPM | Chapter 7 Mini Season (Treasure Hunters): a pirate shanty march (original music) | Fortnite videos from that season |
 
 ```
 pip install numpy scipy

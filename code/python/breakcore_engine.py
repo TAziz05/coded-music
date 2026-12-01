@@ -354,6 +354,9 @@ def build(cfg):
     if cfg.get('lofi'):   # tape wobble + warm top end
         t = np.arange(out.shape[1]); d = .0012 * SR * np.sin(2 * np.pi * .55 * t / SR) + .0004 * SR * np.sin(2 * np.pi * 3.1 * t / SR)
         out = np.array([np.interp(t - d - 60, t, c) for c in out]); out = np.array([lp(c, 7000) for c in out])
+    if cfg.get('fade_bars'):   # a natural fade-out: the last N bars (and anything still ringing) fade together to silence
+        a = int((len(plan) - cfg['fade_bars']) * B * SR); out = out[:, :int(len(plan) * B * SR) + int(1.5 * SR)]
+        out[:, a:] *= np.cos(np.linspace(0, np.pi / 2, out.shape[1] - a)) ** 1.6
     nz = np.nonzero(np.abs(out).max(0) > 1e-4)[0]; out = out[:, :nz[-1] + int(.3 * SR)]
     f = int(1.5 * SR)
     if te is None: out[:, -f:] *= np.linspace(1, 0, f) ** 2
