@@ -154,7 +154,8 @@ SONGS = {
 }
 
 SONGS['collatz']['gain_like'] = {'verse': 'intro', 'chorus': 'intro', 'end': 'intro'}   # one level for the whole song, so nothing drops when the drums come in
-SONGS['primes']['echo_out'] = (8, .55, 7)   # the song ends in an echo of its last half bar (like Polygon Party)
+SONGS['primes']['echo_out'] = (8, .55, 7)
+SONGS['primes']['one_gain'] = True   # one mix level: no part gets louder or quieter by itself   # the song ends in an echo of its last half bar (like Polygon Party)
 SONGS['primes']['gain_like'] = {'end': 'chorus'}   # the ending stays at the chorus level (no jump up)
 SONGS['sierpinski']['targets'] = {'outro': -22.}         # a softer last hit
 

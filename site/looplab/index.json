@@ -1093,5 +1093,290 @@
 "file": "site/looplab/gamer-tags.json",
 "src": "code/python/words2.py",
 "key": "tags"
+},
+"prime-time": {
+"file": "site/looplab/prime-time.json",
+"src": "code/python/math2.py",
+"key": "primes"
+},
+"turbo-kickoff": {
+"file": "site/looplab/turbo-kickoff.json",
+"src": "code/python/rlradio.py",
+"key": "electro"
+},
+"demolition-line": {
+"file": "site/looplab/demolition-line.json",
+"src": "code/python/rlradio.py",
+"key": "dubstep"
+},
+"overtime-run": {
+"file": "site/looplab/overtime-run.json",
+"src": "code/python/rlradio.py",
+"key": "dnb"
+},
+"ceiling-shot": {
+"file": "site/looplab/ceiling-shot.json",
+"src": "code/python/rlradio.py",
+"key": "glitch"
+},
+"sun-on-the-water": {
+"file": "site/looplab/sun-on-the-water.json",
+"src": "code/python/pictures.py",
+"key": "sunwater"
+},
+"waddle-warrior": {
+"file": "site/looplab/waddle-warrior.json",
+"src": "code/python/pictures.py",
+"key": "hero"
+},
+"brother-in-arms": {
+"file": "site/looplab/brother-in-arms.json",
+"src": "code/python/pictures.py",
+"key": "duo"
+},
+"mystical-mist": {
+"file": "site/looplab/mystical-mist.json",
+"src": "code/python/pictures.py",
+"key": "mist"
+},
+"an-inside-look": {
+"file": "site/looplab/an-inside-look.json",
+"src": "code/python/pictures.py",
+"key": "inside"
+},
+"downtown": {
+"file": "site/looplab/downtown.json",
+"src": "code/python/pictures.py",
+"key": "downtown"
+},
+"top-of-the-run": {
+"file": "site/looplab/top-of-the-run.json",
+"src": "code/python/pictures.py",
+"key": "toprun"
+},
+"moon-through-the-glass": {
+"file": "site/looplab/moon-through-the-glass.json",
+"src": "code/python/pictures.py",
+"key": "moonglass"
+},
+"starfield": {
+"file": "site/looplab/starfield.json",
+"src": "code/python/pictures.py",
+"key": "starfield"
+},
+"twilight-moon": {
+"file": "site/looplab/twilight-moon.json",
+"src": "code/python/pictures.py",
+"key": "twimoon"
+},
+"shadow-on-the-blinds": {
+"file": "site/looplab/shadow-on-the-blinds.json",
+"src": "code/python/pictures.py",
+"key": "blinds"
+},
+"a-helping-hand": {
+"file": "site/looplab/a-helping-hand.json",
+"src": "code/python/pictures.py",
+"key": "helping"
+},
+"cliffside-blooms": {
+"file": "site/looplab/cliffside-blooms.json",
+"src": "code/python/pictures.py",
+"key": "cliff"
+},
+"side-by-side-at-sunset": {
+"file": "site/looplab/side-by-side-at-sunset.json",
+"src": "code/python/pictures.py",
+"key": "sidebyside"
+},
+"under-the-umbrella": {
+"file": "site/looplab/under-the-umbrella.json",
+"src": "code/python/pictures.py",
+"key": "umbrella"
+},
+"flock-in-the-halo": {
+"file": "site/looplab/flock-in-the-halo.json",
+"src": "code/python/pictures.py",
+"key": "flock"
+},
+"palace-road": {
+"file": "site/looplab/palace-road.json",
+"src": "code/python/pictures.py",
+"key": "palace"
+},
+"storm-over-the-peaks": {
+"file": "site/looplab/storm-over-the-peaks.json",
+"src": "code/python/pictures.py",
+"key": "storm"
+},
+"snowfall-on-the-slopes": {
+"file": "site/looplab/snowfall-on-the-slopes.json",
+"src": "code/python/pictures.py",
+"key": "snowfall"
+},
+"city-from-the-hill": {
+"file": "site/looplab/city-from-the-hill.json",
+"src": "code/python/pictures.py",
+"key": "overlook"
+},
+"corner-view-at-sunset": {
+"file": "site/looplab/corner-view-at-sunset.json",
+"src": "code/python/pictures.py",
+"key": "corner"
+},
+"mountain": {
+"file": "site/looplab/mountain.json",
+"src": "code/python/themes.py",
+"key": "mountain"
+},
+"volcano": {
+"file": "site/looplab/volcano.json",
+"src": "code/python/themes.py",
+"key": "volcano"
+},
+"canyon": {
+"file": "site/looplab/canyon.json",
+"src": "code/python/themes.py",
+"key": "canyon"
+},
+"desert": {
+"file": "site/looplab/desert.json",
+"src": "code/python/themes.py",
+"key": "desert"
+},
+"glacier": {
+"file": "site/looplab/glacier.json",
+"src": "code/python/themes.py",
+"key": "glacier"
+},
+"island": {
+"file": "site/looplab/island.json",
+"src": "code/python/themes.py",
+"key": "island"
+},
+"ocean": {
+"file": "site/looplab/ocean.json",
+"src": "code/python/themes.py",
+"key": "ocean"
+},
+"river": {
+"file": "site/looplab/river.json",
+"src": "code/python/themes.py",
+"key": "river"
+},
+"lake": {
+"file": "site/looplab/lake.json",
+"src": "code/python/themes.py",
+"key": "lake"
+},
+"waterfall": {
+"file": "site/looplab/waterfall.json",
+"src": "code/python/themes.py",
+"key": "waterfall"
+},
+"coral-reef": {
+"file": "site/looplab/coral-reef.json",
+"src": "code/python/themes.py",
+"key": "reef"
+},
+"deep-trench": {
+"file": "site/looplab/deep-trench.json",
+"src": "code/python/themes.py",
+"key": "trench"
+},
+"frutiger-aero": {
+"file": "site/looplab/frutiger-aero.json",
+"src": "code/python/themes.py",
+"key": "aero"
+},
+"frutiger-eco": {
+"file": "site/looplab/frutiger-eco.json",
+"src": "code/python/themes.py",
+"key": "eco"
+},
+"helvetica-aqua": {
+"file": "site/looplab/helvetica-aqua.json",
+"src": "code/python/themes.py",
+"key": "aqua"
+},
+"dark-aero": {
+"file": "site/looplab/dark-aero.json",
+"src": "code/python/themes.py",
+"key": "darkaero"
+},
+"technozen": {
+"file": "site/looplab/technozen.json",
+"src": "code/python/themes.py",
+"key": "technozen"
+},
+"mercury": {
+"file": "site/looplab/mercury.json",
+"src": "code/python/themes.py",
+"key": "mercury"
+},
+"venus": {
+"file": "site/looplab/venus.json",
+"src": "code/python/themes.py",
+"key": "venus"
+},
+"earth": {
+"file": "site/looplab/earth.json",
+"src": "code/python/themes.py",
+"key": "earth"
+},
+"mars": {
+"file": "site/looplab/mars.json",
+"src": "code/python/themes.py",
+"key": "mars"
+},
+"jupiter": {
+"file": "site/looplab/jupiter.json",
+"src": "code/python/themes.py",
+"key": "jupiter"
+},
+"saturn": {
+"file": "site/looplab/saturn.json",
+"src": "code/python/themes.py",
+"key": "saturn"
+},
+"uranus": {
+"file": "site/looplab/uranus.json",
+"src": "code/python/themes.py",
+"key": "uranus"
+},
+"neptune": {
+"file": "site/looplab/neptune.json",
+"src": "code/python/themes.py",
+"key": "neptune"
+},
+"black-hole": {
+"file": "site/looplab/black-hole.json",
+"src": "code/python/themes.py",
+"key": "blackhole"
+},
+"nebula": {
+"file": "site/looplab/nebula.json",
+"src": "code/python/themes.py",
+"key": "nebula"
+},
+"supernova": {
+"file": "site/looplab/supernova.json",
+"src": "code/python/themes.py",
+"key": "supernova"
+},
+"pulsar": {
+"file": "site/looplab/pulsar.json",
+"src": "code/python/themes.py",
+"key": "pulsar"
+},
+"comet": {
+"file": "site/looplab/comet.json",
+"src": "code/python/themes.py",
+"key": "comet"
+},
+"docking-spin": {
+"file": "site/looplab/docking-spin.json",
+"src": "code/python/themes.py",
+"key": "docking"
 }
 }

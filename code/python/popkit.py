@@ -353,13 +353,16 @@ def build(cfg):
         if want:   # nearest section of that kind, looking back first, then ahead (so an intro can take the verse's level)
             near = [i for i in list(range(j - 1, -1, -1)) + list(range(j + 1, len(marks))) if marks[i][0].rstrip('0123456789') == want]
             if near: gl[j] = gl[near[0]]
+    if cfg.get('one_gain'):   # one mix level for the whole song: every instrument keeps its volume; parts only get fuller by adding instruments
+        own_end = gl[-1]; gl = [min(gl)] * len(gl)
+        if secs[marks[-1][0]].get('kind') == 'outro': gl[-1] = min(own_end, gl[0] * 10 ** (cfg.get('end_lift', 6.) / 20))   # an ending may ring out up to 6 dB fuller than the mix level, so it doesn't fall off a cliff
     for (name, t0, nb), gg in zip(marks, gl): g[int(t0 * SR):int((t0 + nb * B) * SR)] = gg
     body = int(len(plan) * B * SR); g[body:] = g[body - 1]
     from scipy.ndimage import minimum_filter1d; g = minimum_filter1d(g, int(.6 * SR))   # lean to the quieter side at boundaries (no spikes)
     g = ss.filtfilt(*ss.butter(1, 1.2, fs=SR), g); out = out * g
     if cfg.get('ride'):   # gentle gain riding inside sections, for an even, steady level (background music)
-        w = int(2 * B * SR); e = np.sqrt(ss.filtfilt(*ss.butter(1, .5, fs=SR), (out ** 2).mean(0)) + 1e-12)
-        ref = np.sqrt(ss.filtfilt(*ss.butter(1, 1 / (8 * B), fs=SR), e ** 2)); rm = cfg.get('ride_max', 3.); gr = np.clip((ref / e) ** cfg['ride'], 10 ** (-rm / 20), 10 ** (rm / 20)); gr[body:] = gr[body - 1]   # smooth out wobble around the local (8-bar) level only
+        w = int(2 * B * SR); e = np.sqrt(np.maximum(ss.filtfilt(*ss.butter(1, .5, fs=SR), (out ** 2).mean(0)), 0) + 1e-12)
+        ref = np.sqrt(np.maximum(ss.filtfilt(*ss.butter(1, 1 / (8 * B), fs=SR), e ** 2), 0) + 1e-12); rm = cfg.get('ride_max', 3.); gr = np.clip((ref / e) ** cfg['ride'], 10 ** (-rm / 20), 10 ** (rm / 20)); gr[body:] = gr[body - 1]   # smooth out wobble around the local (8-bar) level only
         out = out * ss.filtfilt(*ss.butter(1, .4, fs=SR), gr)
     if cfg.get('echo_out'):   # ending: at the end of the song body, the last stretch echoes away (delay repeats, each darker and softer)
         D_, fb, reps = cfg['echo_out']; D_ = int(D_ * B / 16 * SR) if isinstance(D_, int) else int(D_ * SR)

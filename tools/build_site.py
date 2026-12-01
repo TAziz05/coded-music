@@ -197,6 +197,43 @@ for s in songs: s.pop('_timbre'); s.pop('_arc')
 LL = json.load(open('site/looplab/index.json')) if os.path.exists('site/looplab/index.json') else {}   # from tools/to_looplab.py
 for s in songs:
     if s['id'] in LL: s['looplab'] = LL[s['id']]['file']; s['src'] = LL[s['id']]['src']
+# leitmotifs: songs that share a melodic idea. Each song's melody (from its Loop Lab version) becomes a list of
+# intervals (so a tune counts as the same in any key); shared 6-note shapes (pitch and rhythm) are motifs the songs have in common.
+def motif_set(path):
+    try: d = json.load(open(path))
+    except Exception: return set()
+    ev = []
+    for k in d.get('arrangement', range(len(d.get('sections', [])))):
+        if k >= len(d['sections']): continue
+        ev += sorted(d['sections'][k].get('melody', []))
+    # each step is (interval, gap to the next note), so a motif has to match in both pitch shape and rhythm
+    iv = [(b[1] - a[1], b[0] - a[0]) for a, b in zip(ev, ev[1:])]
+    grams = {tuple(iv[i:i + 5]) for i in range(len(iv) - 4)}
+    return {g for g in grams if len({p for p, _ in g}) > 2 and sum(abs(p) for p, _ in g) >= 6}   # skip repeated notes and tiny wiggles
+MOT = {s['id']: motif_set(s['looplab']) if s.get('looplab') else set() for s in songs}
+DF = {}
+for m in MOT.values():
+    for g in m: DF[g] = DF.get(g, 0) + 1
+rare = {g for g, c in DF.items() if c <= 3}   # a motif only counts if few songs use it (common scale runs don't)
+for s in songs:
+    a_ = MOT[s['id']] & rare; sc = []
+    for t in songs:
+        if t is s: continue
+        shared = a_ & MOT[t['id']]
+        if len(shared) >= 3: sc.append((len(shared), t['id']))
+    s['motif'] = [i for _, i in sorted(sc, reverse=True)[:6]]
+# leitmotif families: songs linked by shared motifs, kept next to each other for the "Shared melodies together" sort
+seen, fam_order = set(), []
+for s in sorted(songs, key=lambda s: -len(s['motif'])):
+    if s['id'] in seen: continue
+    stack, group = [s['id']], []
+    while stack:
+        x = stack.pop()
+        if x in seen: continue
+        seen.add(x); group.append(x); stack += [y for y in next(t for t in songs if t['id'] == x)['motif'] if y not in seen][:3]
+    fam_order += group
+for rank, i in enumerate(fam_order): next(t for t in songs if t['id'] == i)['motif_rank'] = rank
+print('songs sharing a melody with another song:', sum(bool(s['motif']) for s in songs))
 print('Loop Lab versions for', sum('looplab' in s for s in songs), 'of', len(songs), 'songs; missing:', [s['title'] for s in songs if 'looplab' not in s])
 songs.sort(key=lambda s: s['order'])
 json.dump(dict(count=len(songs), songs=songs), open('site/songs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

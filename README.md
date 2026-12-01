@@ -11,12 +11,12 @@ Made by TAziz322 · Coded with Claude (Opus 5.5) by Anthropic · [How I vibe-cod
 `index.html` is a song browser for phones and computers (it becomes the site when the repo is published with GitHub Pages). It has:
 
 - search, plus filters for genre, mood, tempo and length, and group chips (Pokémon-style, Sonic-style, Mario-style worlds, BTS eras, breakcore, and more)
-- sorting by newest, title, tempo, length, energy or group, plus **Similar sound together** (songs grouped into sound families by their audio) and **Similar structure together** (songs with the same build-up/drop/energy shape next to each other)
+- sorting by newest, title, tempo, length, energy or group, plus **Similar sound together** (songs grouped into sound families by their audio) and **Similar structure together** (songs with the same build-up/drop/energy shape next to each other), and **Shared melodies together** (songs that share a leitmotif, a short tune with the same pitch shape and rhythm, in any key)
 - **Credit reminders**: every song page has a ready-to-copy credit line, and downloading an MP3, opening a video or making an extended version shows a reminder to give credit (once per song per visit)
 - the website streams 160 kbps copies of the songs (built automatically when it publishes, to stay under GitHub Pages' 1 GB limit); the ⬇ MP3 button and the `songs/` folder have the full 320 kbps files
 - visitor counts with [GoatCounter](https://www.goatcounter.com/) (no cookies): page views plus play, download and Loop Lab events, on both the site and Loop Lab
 - **Favorites**: tap ☆ on any song, then the ★ Favorites chip (saved in your browser)
-- for every song: other versions (like the breakcore version), songs that sound similar, songs with a similar structure, and more from the same group
+- for every song: other versions (like the breakcore version), songs that sound similar, songs that share a melody (leitmotifs), songs with a similar structure, and more from the same group
 - seamless loop playback with a **loop picker**: the best match, up to three other loop options, or pick your own start and end (snapped to bar lines); your choice is remembered and used for loop playback and extended versions
 - **Extended versions**: pick 2 to 20 minutes and your browser builds an MP3 or WAV that plays the start, repeats the seamless loop, then plays the real ending
 - four themes (Storm, Neon, Daylight, Game Boy), share links for each song, and a link to Loop Lab
@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 213 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 270 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 213 YouTube gameplay tracks (below): 221 songs in all.
+8 game songs, plus 270 YouTube gameplay tracks (below): 278 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (213 songs)
+## YouTube gameplay tracks (270 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -276,6 +276,63 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Purple in Morse | 112 BPM | The drums play I PURPLE YOU in Morse code while the melody spells ARMY and BORAHAE; ends on seven chimes | Chill, K-pop clips |
 | Silk Rotation | 122 BPM | Grows from a lone piano riff into an emotional house drop, then fades back to the piano | Montages, Rocket League-style clips |
 | Gamer Tags | 128 BPM | Spells NOSCOPE68, BATTLEBUS12098, TAZIZ322, PKG315 and DSX as a phonk cowbell melody (letters are notes, digits are scale steps); ends on G-G | Fortnite intros, hype |
+| Turbo Kickoff | 128 BPM | Electro house with two big drops and a DJ-style drums-only outro | Rocket League-style clips, hype |
+| Demolition Line | 150 BPM | Wobble-bass dubstep drops with a piano break; the band slows to a halt at the end | Intense plays |
+| Overtime Run | 174 BPM | Rolling drum & bass with a reese-bass drop and a pad break; ends in an echo | Fast action, chases |
+| Ceiling Shot | 110 BPM | Swung, funky glitch hop with brass hits; the last chord stutters faster until it stops | Funny moments, montages |
+| Prime Time | 120 BPM | Players on prime-number cycles (2, 3, 5, then 7, 11 and 13 in the chorus) that line up every few bars; ends in an echo | Puzzles, smart plays |
+| Sun on the Water | 75 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (G major) | Calm clips, montages |
+| Waddle Warrior | 79 BPM | Made from a drawing by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (F# major) | Calm clips, montages |
+| Brother in Arms | 84 BPM | Made from a drawing by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# minor) | Calm clips, montages |
+| Mystical Mist | 111 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (Eb major) | Calm clips, montages |
+| An Inside Look | 85 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (G major) | Calm clips, montages |
+| Downtown | 73 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C major) | Calm clips, montages |
+| Top of the Run | 86 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (F# major) | Calm clips, montages |
+| Moon Through the Glass | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (G minor) | Calm clips, montages |
+| Starfield | 70 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# minor) | Calm clips, montages |
+| Twilight Moon | 70 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# minor) | Calm clips, montages |
+| Shadow on the Blinds | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C major) | Calm clips, montages |
+| A Helping Hand | 95 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (G minor) | Calm clips, montages |
+| Cliffside Blooms | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (G minor) | Calm clips, montages |
+| Side by Side at Sunset | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# major) | Calm clips, montages |
+| Under the Umbrella | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (F# major) | Calm clips, montages |
+| Flock in the Halo | 70 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# major) | Calm clips, montages |
+| Palace Road | 77 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (F# major) | Calm clips, montages |
+| Storm Over the Peaks | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (B major) | Calm clips, montages |
+| Snowfall on the Slopes | 71 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (Ab major) | Calm clips, montages |
+| City From the Hill | 123 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (C# major) | Calm clips, montages |
+| Corner View at Sunset | 100 BPM | Made from a photo by TAziz322: read left to right, the outlines and bright spots become the melody and the colors become the chords (B minor) | Calm clips, montages |
+| Mountain | 96 BPM | The melody keeps climbing, like a trail to the peak | Montages, calm or epic clips |
+| Volcano | 140 BPM | Rumbles, builds and erupts into a heavy drop | Montages, calm or epic clips |
+| Canyon | 88 BPM | Nylon guitar and big echoes off the canyon walls | Montages, calm or epic clips |
+| Desert | 104 BPM | Oud and darbuka in a desert scale, with wind | Montages, calm or epic clips |
+| Glacier | 70 BPM | Slow, crystal-clear bells over a quiet beat | Montages, calm or epic clips |
+| Island | 112 BPM | Steel drums, ukulele and calypso, with waves | Montages, calm or epic clips |
+| Ocean | 80 BPM | Big strings and piano with waves rolling in | Montages, calm or epic clips |
+| River | 118 BPM | Arpeggios that keep flowing, with a flute on top | Montages, calm or epic clips |
+| Lake | 76 BPM | Calm electric piano and bells, still as water | Montages, calm or epic clips |
+| Waterfall | 126 BPM | Bright plucks and falling bell runs | Montages, calm or epic clips |
+| Coral Reef | 108 BPM | Bubbly marimba and xylophone over a tropical beat | Montages, calm or epic clips |
+| Deep Trench | 78 BPM | Sinks lower and lower, with sonar pings | Montages, calm or epic clips |
+| Frutiger Aero | 120 BPM | Glossy, bubbly 2000s-style synth pop (Frutiger Aero) | Montages, calm or epic clips |
+| Frutiger Eco | 104 BPM | Ukulele, flute and birds: nature meets clean tech (Frutiger Eco) | Montages, calm or epic clips |
+| Helvetica Aqua | 90 BPM | Underwater bubbles and soft keys (Helvetica Aqua) | Montages, calm or epic clips |
+| Dark Aero | 110 BPM | Glassy, moody synth pop in deep blue and black (Dark Aero) | Montages, calm or epic clips |
+| Technozen | 84 BPM | Calm, minimal bells and soft beats (Technozen) | Montages, calm or epic clips |
+| Mercury | 172 BPM | The fastest song, because Mercury has the fastest orbit (tempo from the real orbit) | Montages, calm or epic clips |
+| Venus | 157 BPM | Heavy and hot; Venus spins backwards, so the melodies play backwards | Montages, calm or epic clips |
+| Earth | 149 BPM | Acoustic guitar, whistle, birds and waves | Montages, calm or epic clips |
+| Mars | 139 BPM | A dusty red march | Montages, calm or epic clips |
+| Jupiter | 110 BPM | Big brass for the biggest planet, with a storm swirling in the chorus | Montages, calm or epic clips |
+| Saturn | 95 BPM | Harp arpeggios going round like the rings | Montages, calm or epic clips |
+| Uranus | 79 BPM | Tipped on its side: the melody is knocked one step off the beat | Montages, calm or epic clips |
+| Neptune | 68 BPM | Far, deep blue and windy | Montages, calm or epic clips |
+| Black Hole | 92 BPM | Falls in at the end: a low hum, then nothing | Montages, calm or epic clips |
+| Nebula | 74 BPM | Slow, glowing pads and choir | Montages, calm or epic clips |
+| Supernova | 150 BPM | A star builds and explodes in one huge hit | Montages, calm or epic clips |
+| Pulsar | 84 BPM | The beat is a real pulsar, PSR B0329+54, which spins every 0.7145 seconds (84 BPM) | Montages, calm or epic clips |
+| Comet | 168 BPM | A fast streak with a long echoing tail | Montages, calm or epic clips |
+| Docking Spin | 138 BPM | Pipe organ, rolling arpeggios and a docking-spin build (Interstellar-inspired, original music) | Montages, calm or epic clips |
 
 ```
 pip install numpy scipy

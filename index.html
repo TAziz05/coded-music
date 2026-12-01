@@ -112,7 +112,7 @@ header details.fold{margin:8px 0 6px}header details.fold .filters{margin:0 0 4px
     <select id="fMood"><option value="">Any mood</option></select>
     <select id="fTempo"><option value="">Any tempo</option><option value="0-99">Slow (under 100)</option><option value="100-139">Medium (100–139)</option><option value="140-169">Fast (140–169)</option><option value="170-999">Very fast (170+)</option></select>
     <select id="fLen"><option value="">Any length</option><option value="0-75">Under 1¼ min</option><option value="75-105">1¼–1¾ min</option><option value="105-999">Over 1¾ min</option></select>
-    <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option><option value="fast">Fastest first</option><option value="slow">Slowest first</option><option value="long">Longest first</option><option value="short">Shortest first</option><option value="energy">Most energy</option><option value="calm">Calmest</option><option value="group">By group</option><option value="sound">Similar sound together</option><option value="shapesort">Similar structure together</option></select>
+    <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option><option value="fast">Fastest first</option><option value="slow">Slowest first</option><option value="long">Longest first</option><option value="short">Shortest first</option><option value="energy">Most energy</option><option value="calm">Calmest</option><option value="group">By group</option><option value="sound">Similar sound together</option><option value="shapesort">Similar structure together</option><option value="motifsort">Shared melodies together</option></select>
   </div></details>
   <div class="chips" id="groups"></div>
 </header>
@@ -185,7 +185,7 @@ function render() {
   const so = $('#sort').value, cmp = {new: (a, b) => b.order - a.order, old: (a, b) => a.order - b.order, az: (a, b) => a.title.localeCompare(b.title),
     fast: (a, b) => tempoOf(b) - tempoOf(a), slow: (a, b) => tempoOf(a) - tempoOf(b), long: (a, b) => b.duration - a.duration, short: (a, b) => a.duration - b.duration,
     energy: (a, b) => b.energy - a.energy, calm: (a, b) => a.energy - b.energy, group: (a, b) => (a.groups[0] || 'zz').localeCompare(b.groups[0] || 'zz') || a.order - b.order,
-    sound: (a, b) => a.sound_rank - b.sound_rank, shapesort: (a, b) => a.shape_rank - b.shape_rank}[so];
+    sound: (a, b) => a.sound_rank - b.sound_rank, shapesort: (a, b) => a.shape_rank - b.shape_rank, motifsort: (a, b) => (a.motif_rank ?? 1e9) - (b.motif_rank ?? 1e9)}[so];
   view.sort(cmp);
   let last = null;   // with 'Similar sound together', a heading starts each sound family
   $('#list').innerHTML = view.map(s => { let h = ''; if (so === 'sound' && s.family !== last) { h = `<div class="fam">${esc(s.family)}</div>`; last = s.family; } return h + card(s); }).join('')
@@ -274,6 +274,7 @@ function openSong(s) {
   <select id="exFmt"><option value="mp3">MP3</option><option value="wav">WAV</option></select><button class="btn pri" id="exGo" onclick="extended('${s.id}')">Make it</button><span class="note" id="exMsg"></span></div></div></details>
   ${s.versions.length ? `<div class="sec"><h3>Other versions</h3>${miniList(s.versions)}</div>` : ''}
   <div class="sec"><h3>Sounds similar</h3>${miniList(s.similar)}</div>
+  ${s.motif && s.motif.length ? `<div class="sec"><h3>🎼 Shares a melody with (leitmotifs)</h3>${miniList(s.motif)}</div>` : ''}
   <details class="fold"><summary>📈 Energy over time &amp; similar structure</summary>${arcSVG(s.arc)}${miniList(s.shape)}</details>
   ${sameGroup.length ? `<div class="sec"><h3>More ${esc(s.groups[0])}</h3>${miniList(sameGroup)}</div>` : ''}</div>`;
   loopUI(s); $('#sheet').classList.add('show'); $('#panel').scrollTop = 0;

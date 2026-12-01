@@ -156,8 +156,8 @@ def picture_song(name, bars=8):
          'end': sec(2, [ch[-1]], extra=ending(P['edge'] > .45, P['focus']), kind='outro')}
     file = re.sub(r'[^A-Za-z0-9]+', '_', title).strip('_')
     cfg = dict(file=file, title=title, bpm=bpm, sections=s, order=['intro', 'intro2', 'A', 'B', 'A2', 'B2', 'end'], chorus_keys=True, cont_tol=0.,
-               gain_like={'intro': 'A', 'intro2': 'A', 'B': 'A', 'A2': 'A', 'B2': 'A'}, targets={'outro': -16.}, verb=2.6, ride_max=6.,
-               levels={'keys': 2.2, 'pad': 2.2, 'glock': 2.2, 'str': 2.}, ride=1.)   # the keys stand out more in the verses, so the intro (same keys, same level) isn't faint   # the intro plays at the verses' level, so nothing drops when the melody comes in
+               gain_like={'intro': 'A', 'intro2': 'A', 'B': 'A', 'A2': 'A', 'B2': 'A'}, targets={'outro': -16.}, verb=2.6, one_gain=True,
+               levels={'keys': 2.2, 'pad': 2.2, 'glock': 2.2, 'str': 2.})   # the keys stand out more in the verses, so the intro (same keys, same level) isn't faint   # the intro plays at the verses' level, so nothing drops when the melody comes in
     info = f"{title}: {NAMES[P['root']]} {'minor' if P['minor'] else 'major'}, {bpm} BPM, {lead} over {'+'.join(keys)}, {drums} beat | chords {' '.join(ch)}"
     return cfg, info
 
@@ -195,6 +195,8 @@ def picture_song_v2(name, bars=16):
             if run > 4 and last: flat[k] = -1 if flat[k - 1] != 0 else last
         else: run = 0
     rows = [flat[i:i + 8] for i in range(0, len(flat), 8)]
+    shift = {'moonwin': -12}.get(name, 0)   # a few songs sound better with the melody an octave lower
+    if shift: rows = [[n + shift if n > 0 else n for n in r] for r in rows]
     if start == 'beat' and bpm < 90: start = 'keys'
     lv = .75 if lead == 'flute' else 1.
     up = [[n + 12 if n > 0 else n for n in r] for r in rows]   # the 'tall' part: the melody an octave higher
@@ -202,15 +204,15 @@ def picture_song_v2(name, bars=16):
          'B': sec(half, ch[half:], keys=keys, drums=drums, lead=lead, mel=rows[half:], lv=lv, kind='verse', crash=False),
          'A2': sec(half, ch[:half], keys=keys, drums=drums, bass=bass, lead=lead, mel=rows[:half], lv=lv, kind='verse', crash=False),
          'B2': sec(half, ch[half:], keys=keys, drums=drums, bass=bass, lead=lead, mel=rows[half:], lv=lv, kind='verse', crash=False),
-         'brk': sec(4, ch[half:half + 4], keys=keys[-1:], lead=lead, mel=rows[half:half + 4], lv=lv, kind='verse'),   # a breakdown: just the pad and the melody
+         'brk': sec(4, ch[half:half + 4], keys=keys, drums=drums, lead=lead, mel=rows[half:half + 4], lv=lv, kind='verse'),   # a lighter part: no bass, but the beat keeps going   # a breakdown: just the pad and the melody
          'tall': sec(half, ch[:half], keys=keys, drums=drums, bass=bass, lead=lead, mel=up[:half], lv=lv * .6, kind='verse', crash=False)}
-    intro = {'keys': sec(4, ch[:4], keys=keys), 'melody': sec(2, ch[:2], keys=keys[-1:], lead=lead, mel=rows[:2], lv=lv),
-             'beat': sec(2, ch[:2], drums=drums), 'swell': sec(4, ch[:4], keys=keys[-1:], extra=lambda M, t0, st, S, i, n, T, r: i == 0 and riser(M, t0, 64 * st, .25)),
+    intro = {'keys': sec(2, ch[:2], keys=keys), 'melody': sec(2, ch[:2], keys=keys, lead=lead, mel=rows[:2], lv=lv),
+             'beat': sec(2, ch[:2], drums=drums), 'swell': sec(2, ch[:2], keys=keys, extra=lambda M, t0, st, S, i, n, T, r: i == 0 and riser(M, t0, 32 * st, .2)),
              'cold': None}[start]
     order = list(shape)
-    if intro: s['intro'] = intro; order = ['intro'] + order
+    if intro: s['intro'] = intro; s['intro2'] = sec(2, ch[2:4], keys=keys, drums=drums); order = ['intro', 'intro2'] + order   # then the beat joins, before the melody
     cfg = dict(file=re.sub(r'[^A-Za-z0-9]+', '_', title).strip('_'), title=title, bpm=bpm, sections=s, order=order, chorus_keys=True, cont_tol=0., verb=2.6,
-               levels={'keys': 2.2, 'pad': 2.2, 'glock': 2.2, 'str': 2.}, ride=1., ride_max=6., targets={'outro': -16.})
+               levels={'keys': 2.2, 'pad': 2.2, 'glock': 2.2, 'str': 2.}, one_gain=True, targets={'outro': -16.})
     last = order[-1]
     if end == 'ring': s['end'] = sec(2, [ch[-1]], extra=ending(True, P['focus']), kind='outro'); order.append('end')
     elif end == 'thin': s['end'] = sec(2, [ch[-1]], keys=keys[-1:], lead=lead, mel=rows[-1:] + [[0] * 8], lv=lv, kind='outro'); order.append('end')
