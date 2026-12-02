@@ -328,6 +328,7 @@ add('pop', 'pretty', theme('Glitter_Halo', 'Glitter Halo', 158, 6, 'minor', ['F#
     shape='A B A C B B', start='cold', end='tapestop', keysB=['glitchheavy', 'pad'], drumsB='dubstep', leadB='plastic', lv=.85))   # a held flute lead (vocal chops cut long notes short)   # glossy hyperpop, riddim-style drops
 
 # ================= DNA Breakcore Squared =================
+DNA_G, DNA_G2 = .55, .8   # the ending's breaks: during the solo, then under the melody (matched to the drops)
 def dna_bc():
     import dna, batch_e
     from batch_d import blocks
@@ -344,7 +345,7 @@ def dna_bc():
         batch_e.SOLO['t'] = (t_out, t_out + 2 * B); sl, n = batch_e.make_kit(st, dict(batch_e.AMEN, crunch=2.4, clap=.35))
         for b in range(8):   # the breaks keep going under the melody, so the song stays full while it fades
             for k in range(16):
-                x = sl[batch_e.PATS['P2'][(b % 2) * 16 + k]]; g = .9 if b < 2 else .6; M.add('break', t_out + b * B + k * st, x[0] * g, x[1] * g)   # softer once the melody comes back, to match the drops
+                x = sl[batch_e.PATS['P2'][(b % 2) * 16 + k]]; g = DNA_G if b < 2 else DNA_G2; M.add('break', t_out + b * B + k * st, x[0] * g, x[1] * g)   # softer once the melody comes back, to match the drops
         for j in range(8): batch_e.snare(M, t_out + B + (12 + j / 2) * st, .25 + .08 * j)
         t = t_out + 2 * B
         for r_, row in enumerate(up[:6]):
@@ -353,7 +354,7 @@ def dna_bc():
                     L = 1
                     while k + L < 8 and row[k + L] == R: L += 1
                     batch_e.play_mel(M, 'lead', t + r_ * B + k * B / 8, x, L * B / 8, 1.)
-    cfg['ending_fn'] = dna_end; cfg['fade_bars'] = 5; cfg['targets'] = {'outro': -13.}
+    cfg['ending_fn'] = dna_end; cfg['fade_bars'] = 5; cfg['targets'] = {'outro': -14.5}
     B_ = 4 * 60 / cfg['bpm']; t_out = sum(nb for sec, nb in [('intro', 8), ('build', 4), ('dropA', 16), ('half', 8), ('dropB', 16)]) * B_
     def keys_no_outro(M, t0, st, tones, root, vol, bar):   # no piano in the outro: just the melody, pad and breaks fading out
         if t0 < t_out + 2 * B_ - 1e-6: batch_e.sq_keys(M, t0, st, tones, root, vol, bar)

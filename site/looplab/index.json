@@ -1708,5 +1708,10 @@
 "file": "site/looplab/arcade-sunrise.json",
 "src": "code/python/styles3.py",
 "key": "anama2"
+},
+"glitter-halo": {
+"file": "site/looplab/glitter-halo.json",
+"src": "code/python/styles3.py",
+"key": "pretty"
 }
 }
