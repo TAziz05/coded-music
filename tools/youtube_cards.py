@@ -341,6 +341,10 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ("Shock 'N Awesome", '160 BPM · Fortnite seasons', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#ffd23f')),
     ('Glitter Halo', '158 BPM · glossy pop', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
     ('DNA Breakcore Squared', '186 BPM · double breakcore', ('#05050a', '#0b5a3a', '#2bffd6', '#020205', '#ffffff')),
+    ('Turbo Hedgehog Step', '172 BPM · recap genres', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffd23f')),
+    ('Anime Boss Battle', '180 BPM · recap genres', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#3fd2ff')),
+    ('Cyberpunk Alt-Score', '96 BPM · recap genres', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#2bffd6')),
+    ('Year in Pastel', '124 BPM · recap genres', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 

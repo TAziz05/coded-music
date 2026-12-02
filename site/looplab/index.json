@@ -1226,157 +1226,157 @@
 },
 "mountain": {
 "file": "site/looplab/mountain.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "mountain"
 },
 "volcano": {
 "file": "site/looplab/volcano.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "volcano"
 },
 "canyon": {
 "file": "site/looplab/canyon.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "canyon"
 },
 "desert": {
 "file": "site/looplab/desert.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "desert"
 },
 "glacier": {
 "file": "site/looplab/glacier.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "glacier"
 },
 "island": {
 "file": "site/looplab/island.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "island"
 },
 "ocean": {
 "file": "site/looplab/ocean.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "ocean"
 },
 "river": {
 "file": "site/looplab/river.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "river"
 },
 "lake": {
 "file": "site/looplab/lake.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "lake"
 },
 "waterfall": {
 "file": "site/looplab/waterfall.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "waterfall"
 },
 "coral-reef": {
 "file": "site/looplab/coral-reef.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "reef"
 },
 "deep-trench": {
 "file": "site/looplab/deep-trench.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "trench"
 },
 "frutiger-aero": {
 "file": "site/looplab/frutiger-aero.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "aero"
 },
 "frutiger-eco": {
 "file": "site/looplab/frutiger-eco.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "eco"
 },
 "helvetica-aqua": {
 "file": "site/looplab/helvetica-aqua.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "aqua"
 },
 "dark-aero": {
 "file": "site/looplab/dark-aero.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "darkaero"
 },
 "technozen": {
 "file": "site/looplab/technozen.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "technozen"
 },
 "mercury": {
 "file": "site/looplab/mercury.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "mercury"
 },
 "venus": {
 "file": "site/looplab/venus.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "venus"
 },
 "earth": {
 "file": "site/looplab/earth.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "earth"
 },
 "mars": {
 "file": "site/looplab/mars.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "mars"
 },
 "jupiter": {
 "file": "site/looplab/jupiter.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "jupiter"
 },
 "saturn": {
 "file": "site/looplab/saturn.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "saturn"
 },
 "uranus": {
 "file": "site/looplab/uranus.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "uranus"
 },
 "neptune": {
 "file": "site/looplab/neptune.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "neptune"
 },
 "black-hole": {
 "file": "site/looplab/black-hole.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "blackhole"
 },
 "nebula": {
 "file": "site/looplab/nebula.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "nebula"
 },
 "supernova": {
 "file": "site/looplab/supernova.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "supernova"
 },
 "pulsar": {
 "file": "site/looplab/pulsar.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "pulsar"
 },
 "comet": {
 "file": "site/looplab/comet.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "comet"
 },
 "docking-spin": {
 "file": "site/looplab/docking-spin.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "docking"
 },
 "aerial-boost": {
@@ -1391,257 +1391,257 @@
 },
 "frutiger-aurora": {
 "file": "site/looplab/frutiger-aurora.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "aurora"
 },
 "space-station": {
 "file": "site/looplab/space-station.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "station"
 },
 "aurora": {
 "file": "site/looplab/aurora.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "skyaurora"
 },
 "spacewalk-taps": {
 "file": "site/looplab/spacewalk-taps.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "tgf"
 },
 "the-last-event": {
 "file": "site/looplab/the-last-event.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "theend"
 },
 "tidal-clock": {
 "file": "site/looplab/tidal-clock.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "tidal"
 },
 "rolling-hours": {
 "file": "site/looplab/rolling-hours.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "jvke1"
 },
 "piano-in-the-rain": {
 "file": "site/looplab/piano-in-the-rain.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "jvke2"
 },
 "first-steps": {
 "file": "site/looplab/first-steps.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s1"
 },
 "fort-knights": {
 "file": "site/looplab/fort-knights.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s2"
 },
 "meteor-strike": {
 "file": "site/looplab/meteor-strike.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s3"
 },
 "brace-for-impact": {
 "file": "site/looplab/brace-for-impact.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s4"
 },
 "worlds-collide": {
 "file": "site/looplab/worlds-collide.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s5"
 },
 "darkness-rises": {
 "file": "site/looplab/darkness-rises.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s6"
 },
 "you-better-watch-out": {
 "file": "site/looplab/you-better-watch-out.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s7"
 },
 "x-marks-the-spot": {
 "file": "site/looplab/x-marks-the-spot.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s8"
 },
 "the-future-is-yours": {
 "file": "site/looplab/the-future-is-yours.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1s9"
 },
 "out-of-time": {
 "file": "site/looplab/out-of-time.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c1sx"
 },
 "new-world": {
 "file": "site/looplab/new-world.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s1"
 },
 "top-secret": {
 "file": "site/looplab/top-secret.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s2"
 },
 "splash-down": {
 "file": "site/looplab/splash-down.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s3"
 },
 "nexus-war": {
 "file": "site/looplab/nexus-war.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s4"
 },
 "zero-point": {
 "file": "site/looplab/zero-point.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s5"
 },
 "primal": {
 "file": "site/looplab/primal.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s6"
 },
 "invasion": {
 "file": "site/looplab/invasion.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s7"
 },
 "flipped": {
 "file": "site/looplab/flipped.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c3s1"
 },
 "resistance": {
 "file": "site/looplab/resistance.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c3s2"
 },
 "vibin": {
 "file": "site/looplab/vibin.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c3s3"
 },
 "paradise": {
 "file": "site/looplab/paradise.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c3s4"
 },
 "a-new-beginning": {
 "file": "site/looplab/a-new-beginning.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c4s1"
 },
 "mega": {
 "file": "site/looplab/mega.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c4s2"
 },
 "wilds": {
 "file": "site/looplab/wilds.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c4s3"
 },
 "last-resort": {
 "file": "site/looplab/last-resort.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c4s4"
 },
 "og": {
 "file": "site/looplab/og.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c4og"
 },
 "underground": {
 "file": "site/looplab/underground.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c5s1"
 },
 "myths-mortals": {
 "file": "site/looplab/myths-mortals.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c5s2"
 },
 "absolute-doom": {
 "file": "site/looplab/absolute-doom.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c5s4"
 },
 "remix": {
 "file": "site/looplab/remix.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c5rx"
 },
 "hunters": {
 "file": "site/looplab/hunters.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6s1"
 },
 "lawless": {
 "file": "site/looplab/lawless.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6s2"
 },
 "galactic-battle": {
 "file": "site/looplab/galactic-battle.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6m1"
 },
 "super": {
 "file": "site/looplab/super.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6s3"
 },
 "springfield": {
 "file": "site/looplab/springfield.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6m2"
 },
 "pacific-break": {
 "file": "site/looplab/pacific-break.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c7s1"
 },
 "showdown": {
 "file": "site/looplab/showdown.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c7s2"
 },
 "runners": {
 "file": "site/looplab/runners.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c7s3"
 },
 "override": {
 "file": "site/looplab/override.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c7s4"
 },
 "treasure-hunters": {
 "file": "site/looplab/treasure-hunters.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c7ms"
 },
 "orbit-for-two": {
 "file": "site/looplab/orbit-for-two.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "walle"
 },
 "seafoam-signal": {
 "file": "site/looplab/seafoam-signal.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "mylk2"
 },
 "pixel-dreams-drop": {
 "file": "site/looplab/pixel-dreams-drop.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "anaflux"
 },
 "daily-poke-catch-route": {
@@ -1656,67 +1656,87 @@
 },
 "frutiger-metro": {
 "file": "site/looplab/frutiger-metro.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "metro"
 },
 "floral-metro": {
 "file": "site/looplab/floral-metro.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "floral"
 },
 "cornfield-drive": {
 "file": "site/looplab/cornfield-drive.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "cornfield"
 },
 "cubed": {
 "file": "site/looplab/cubed.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c2s8"
 },
 "wrecked": {
 "file": "site/looplab/wrecked.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c5s3"
 },
 "shock-n-awesome": {
 "file": "site/looplab/shock-n-awesome.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "c6s4"
 },
 "dark-fountain": {
 "file": "site/looplab/dark-fountain.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "delta"
 },
 "coral-glow": {
 "file": "site/looplab/coral-glow.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "mylk1"
 },
 "lucid-drift": {
 "file": "site/looplab/lucid-drift.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "oblvyn"
 },
 "splash-cartridge": {
 "file": "site/looplab/splash-cartridge.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "anama1"
 },
 "arcade-sunrise": {
 "file": "site/looplab/arcade-sunrise.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "anama2"
 },
 "glitter-halo": {
 "file": "site/looplab/glitter-halo.json",
-"src": "code/python/styles3.py",
+"src": "code/python/styles4.py",
 "key": "pretty"
 },
 "dna-breakcore-squared": {
 "file": "site/looplab/dna-breakcore-squared.json",
 "src": "code/python/dna_bc_song.py",
 "key": "dnabc"
+},
+"turbo-hedgehog-step": {
+"file": "site/looplab/turbo-hedgehog-step.json",
+"src": "code/python/styles4.py",
+"key": "hedgehog"
+},
+"anime-boss-battle": {
+"file": "site/looplab/anime-boss-battle.json",
+"src": "code/python/styles4.py",
+"key": "anime"
+},
+"cyberpunk-alt-score": {
+"file": "site/looplab/cyberpunk-alt-score.json",
+"src": "code/python/styles4.py",
+"key": "cyber"
+},
+"year-in-pastel": {
+"file": "site/looplab/year-in-pastel.json",
+"src": "code/python/styles4.py",
+"key": "madeforyou"
 }
 }
