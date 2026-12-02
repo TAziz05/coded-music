@@ -32136,6 +32136,8 @@
 "sound_rank": 252,
 "family": "Breakcore · Hype",
 "shape_rank": 287,
+"looplab": "site/looplab/dna-breakcore-squared.json",
+"src": "code/python/dna_bc_song.py",
 "motif": [],
 "motif_rank": 336,
 "added": "2026-12-01"

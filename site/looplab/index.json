@@ -1713,5 +1713,10 @@
 "file": "site/looplab/glitter-halo.json",
 "src": "code/python/styles3.py",
 "key": "pretty"
+},
+"dna-breakcore-squared": {
+"file": "site/looplab/dna-breakcore-squared.json",
+"src": "code/python/dna_bc_song.py",
+"key": "dnabc"
 }
 }
