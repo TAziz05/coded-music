@@ -146,6 +146,7 @@ old = os.path.join(OUT, 'index.json')   # keep the songs tools/transcribe.py add
 if os.path.exists(old): index = {**json.load(open(old)), **index}
 # only publish Loop Lab versions of songs that are released (have an MP3 in songs/); unreleased ones stay private
 released = {slug(os.path.splitext(f)[0]) for d, _, fs in os.walk(os.path.join(ROOT, 'songs')) for f in fs if f.endswith('.mp3')}
+released |= {slug(re.sub(r'\s*\(.*?\)', '', os.path.splitext(f)[0])) for d, _, fs in os.walk(os.path.join(ROOT, 'songs')) for f in fs if f.endswith('.mp3')}   # 'Route (Menus)' counts as 'Route'
 for sid in list(index):
     if sid not in released and index[sid].get('src'):
         index.pop(sid); f = os.path.join(OUT, sid + '.json')

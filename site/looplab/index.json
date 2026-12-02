@@ -1643,5 +1643,70 @@
 "file": "site/looplab/pixel-dreams-drop.json",
 "src": "code/python/styles3.py",
 "key": "anaflux"
+},
+"daily-poke-catch-route": {
+"file": "site/looplab/daily-poke-catch-route.json",
+"src": "code/songs/pkMenu.js",
+"key": "pkMenu"
+},
+"daily-poke-catch-town": {
+"file": "site/looplab/daily-poke-catch-town.json",
+"src": "code/songs/pkTown.js",
+"key": "pkTown"
+},
+"frutiger-metro": {
+"file": "site/looplab/frutiger-metro.json",
+"src": "code/python/styles3.py",
+"key": "metro"
+},
+"floral-metro": {
+"file": "site/looplab/floral-metro.json",
+"src": "code/python/styles3.py",
+"key": "floral"
+},
+"cornfield-drive": {
+"file": "site/looplab/cornfield-drive.json",
+"src": "code/python/styles3.py",
+"key": "cornfield"
+},
+"cubed": {
+"file": "site/looplab/cubed.json",
+"src": "code/python/styles3.py",
+"key": "c2s8"
+},
+"wrecked": {
+"file": "site/looplab/wrecked.json",
+"src": "code/python/styles3.py",
+"key": "c5s3"
+},
+"shock-n-awesome": {
+"file": "site/looplab/shock-n-awesome.json",
+"src": "code/python/styles3.py",
+"key": "c6s4"
+},
+"dark-fountain": {
+"file": "site/looplab/dark-fountain.json",
+"src": "code/python/styles3.py",
+"key": "delta"
+},
+"coral-glow": {
+"file": "site/looplab/coral-glow.json",
+"src": "code/python/styles3.py",
+"key": "mylk1"
+},
+"lucid-drift": {
+"file": "site/looplab/lucid-drift.json",
+"src": "code/python/styles3.py",
+"key": "oblvyn"
+},
+"splash-cartridge": {
+"file": "site/looplab/splash-cartridge.json",
+"src": "code/python/styles3.py",
+"key": "anama1"
+},
+"arcade-sunrise": {
+"file": "site/looplab/arcade-sunrise.json",
+"src": "code/python/styles3.py",
+"key": "anama2"
 }
 }

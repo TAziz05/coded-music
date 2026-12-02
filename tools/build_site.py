@@ -240,10 +240,10 @@ def gram_notes(path, gram):   # the actual notes (step, pitch, length) where a m
     for k in d.get('arrangement', range(len(d['sections']))):
         if k >= len(d['sections']): continue
         sc = d['sections'][k]
-        for e in sorted(sc.get('melody', [])): ev.append((e[0] + base, e[1], e[2])); sec_of.append(k)
+        for e in sorted(sc.get('melody', [])): ev.append((e[0] + base, e[1], e[2], e[0])); sec_of.append(k)
         base += sc.get('bars', 8) * 16
-    for i in range(len(ev) - 5):
-        if tuple((ev[i + j + 1][1] - ev[i + j][1], ev[i + j + 1][0] - ev[i + j][0]) for j in range(5)) == gram:
+    for i in range(len(ev) - 5):   # match the same way the motif was found (gaps inside each section's own timing)
+        if tuple((ev[i + j + 1][1] - ev[i + j][1], ev[i + j + 1][3] - ev[i + j][3]) for j in range(5)) == gram:
             t0 = ev[i][0]; return [[e[0] - t0, e[1], e[2]] for e in ev[i:i + 6]], d, sec_of[i]
     return None, d, 0
 os.makedirs('site/looplab/motifs', exist_ok=True)
@@ -270,6 +270,10 @@ for grp in GROUPS:
     json.dump(starter, open(f'site/looplab/motifs/{fid}.json', 'w'))
     for x in grp: BYID[x]['motif_fam'] = label; BYID[x]['motif_ll'] = f'site/looplab/motifs/{fid}.json'
     fams.append(label)
+for t in songs:   # a song whose own family had no playable tune borrows its closest match's family
+    if t['motif'] and not t.get('motif_fam'):
+        o = next((BYID[y] for y in t['motif'] if BYID[y].get('motif_fam')), None)
+        if o: t['motif_fam'], t['motif_ll'] = o['motif_fam'], o['motif_ll']
 print('leitmotif families:', len(fams))
 # the date each song was added (from the repo history, kept in site/added.json; new songs get today's date)
 import datetime, zoneinfo

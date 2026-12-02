@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 323 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 334 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 323 YouTube gameplay tracks (below): 331 songs in all.
+8 game songs, plus 334 YouTube gameplay tracks (below): 342 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (323 songs)
+## YouTube gameplay tracks (334 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -386,6 +386,17 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Runners | 172 BPM | Chapter 7 Season 3 (Runners): fast drum & bass (original music) | Fortnite videos from that season |
 | Override | 140 BPM | Chapter 7 Season 4 (Override): crunchy chiptune for the hacking season (original music) | Fortnite videos from that season |
 | Treasure Hunters | 120 BPM | Chapter 7 Mini Season (Treasure Hunters): a pirate shanty march (original music) | Fortnite videos from that season |
+| Frutiger Metro | 128 BPM | Bold city shapes and boombox beats with brass stabs (Frutiger Metro) | City and skate clips |
+| Floral Metro | 116 BPM | Strummed flowers and glossy keys in a bright park (Frutiger aesthetic) | Happy, calm clips |
+| Cornfield Drive | 126 BPM | Organ and piano rolling past endless corn (Interstellar-inspired, original music) | Calm or epic clips |
+| Dark Fountain | 138 BPM | A hopeful chiptune overworld that turns into a battle theme (Deltarune-themed, original music) | Adventure and battle clips |
+| Coral Glow | 150 BPM | Bright plucks, vocal chops and a glowing future-bass drop (MYLK-style, original music) | Chill montages |
+| Lucid Drift | 150 BPM | Dreamy and floaty, then a heavy dream-dubstep drop (OBLVYN-style, original music) | Hype or dreamy clips |
+| Splash Cartridge | 172 BPM | Chiptune pop-punk: square-wave leads over guitars (Anamanaguchi-style, original music) | Hype clips |
+| Arcade Sunrise | 168 BPM | Sunny chiptune pop-punk with a big chorus (Anamanaguchi-style, original music) | Hype clips |
+| Cubed | 130 BPM | Chapter 2 Season 8 (Cubed): glitchy, dark and cube-corrupted (original music) | Fortnite videos from that season |
+| Wrecked | 150 BPM | Chapter 5 Season 3 (Wrecked): heavy guitars for the wasteland (original music) | Fortnite videos from that season |
+| Shock 'N Awesome | 160 BPM | Chapter 6 Season 4 (Shock 'N Awesome): fast punk for the bug invasion (original music) | Fortnite videos from that season |
 
 ```
 pip install numpy scipy

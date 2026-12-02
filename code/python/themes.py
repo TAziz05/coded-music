@@ -320,8 +320,12 @@ add('pop', 'jvke1', theme('Rolling_Hours', 'Rolling Hours', 94, 4, 'major', ['E'
     shape='A B C B', start='melody', end='ring', fx=triplet_arp(.45, 'piano', 12), fxB=triplet_arp(.5, 'piano', 12)))
 add('pop', 'jvke2', theme('Piano_in_the_Rain', 'Piano in the Rain', 120, 0, 'major', ['C', 'G', 'Am', 'F'], ['F', 'G', 'Em', 'Am'], ['pianoriff', 'strings'], 'voice', 'fourfloor', 'octave', 811,
     shape='A B A B', start='keys', end='hit', fxB=triplet_arp(.4, 'piano', 24)))
-add('pop', 'pretty', theme('Glitter_Halo', 'Glitter Halo', 158, 6, 'minor', ['F#m', 'D', 'A', 'E'], ['D', 'E', 'C#m', 'F#m'], ['plastic', 'pad'], 'chop', 'hyper', '808', 821,
-    shape='A B A C B B', start='cold', end='tapestop', keysB=['glitchheavy', 'pad'], drumsB='dubstep', leadB='plastic', lv=.85, fold=81))   # the vocal-chop lead sits lower, so the top notes don't squeak   # glossy hyperpop, riddim-style drops
+def _plasticlow(M, t0, st, S, T, r, v):   # the bouncing bell chords an octave lower and softer, so they don't jump around up high
+    for s in (0, 3, 6, 8, 11, 14):
+        for c in T[:3]: plastic(M, 'keys', t0 + S(s), c + 12, st * 1.5, .3 * v, pan=.2)
+EXTRA_KEYS['plasticlow'] = _plasticlow
+add('pop', 'pretty', theme('Glitter_Halo', 'Glitter Halo', 158, 6, 'minor', ['F#m', 'D', 'A', 'E'], ['D', 'E', 'C#m', 'F#m'], ['plasticlow', 'pad'], 'flute', 'hyper', '808', 821,
+    shape='A B A C B B', start='cold', end='tapestop', keysB=['glitchheavy', 'pad'], drumsB='dubstep', leadB='plastic', lv=.85))   # a held flute lead (vocal chops cut long notes short)   # glossy hyperpop, riddim-style drops
 
 # ================= DNA Breakcore Squared =================
 def dna_bc():
@@ -340,7 +344,7 @@ def dna_bc():
         batch_e.SOLO['t'] = (t_out, t_out + 2 * B); sl, n = batch_e.make_kit(st, dict(batch_e.AMEN, crunch=2.4, clap=.35))
         for b in range(8):   # the breaks keep going under the melody, so the song stays full while it fades
             for k in range(16):
-                x = sl[batch_e.PATS['P2'][(b % 2) * 16 + k]]; M.add('break', t_out + b * B + k * st, x[0] * .9, x[1] * .9)
+                x = sl[batch_e.PATS['P2'][(b % 2) * 16 + k]]; g = .9 if b < 2 else .6; M.add('break', t_out + b * B + k * st, x[0] * g, x[1] * g)   # softer once the melody comes back, to match the drops
         for j in range(8): batch_e.snare(M, t_out + B + (12 + j / 2) * st, .25 + .08 * j)
         t = t_out + 2 * B
         for r_, row in enumerate(up[:6]):

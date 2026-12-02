@@ -328,6 +328,17 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ('Runners', '172 BPM · Fortnite seasons', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#ffd23f')),
     ('Override', '140 BPM · Fortnite seasons', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
     ('Treasure Hunters', '120 BPM · Fortnite seasons', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#3fd2ff')),
+    ('Frutiger Metro', '128 BPM · Frutiger aesthetic', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#ffd23f')),
+    ('Floral Metro', '116 BPM · Frutiger aesthetic', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Cornfield Drive', '126 BPM · film-inspired', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#3fd2ff')),
+    ('Dark Fountain', '138 BPM · style tribute', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Coral Glow', '150 BPM · style tribute', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#3fd2ff')),
+    ('Lucid Drift', '150 BPM · style tribute', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffe3a0')),
+    ('Splash Cartridge', '172 BPM · style tribute', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#ffd23f')),
+    ('Arcade Sunrise', '168 BPM · style tribute', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Cubed', '130 BPM · Fortnite seasons', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Wrecked', '150 BPM · Fortnite seasons', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ("Shock 'N Awesome", '160 BPM · Fortnite seasons', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#ffd23f')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 
