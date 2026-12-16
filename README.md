@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 340 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 343 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 340 YouTube gameplay tracks (below): 348 songs in all.
+8 game songs, plus 343 YouTube gameplay tracks (below): 351 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (340 songs)
+## YouTube gameplay tracks (343 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -403,6 +403,9 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Anime Boss Battle | 180 BPM | An anime-opening rock song for the final fight, with guitars, strings and choir ("Anime Boss Battle", a made-up recap genre) | Boss fights, clutch moments |
 | Cyberpunk Alt-Score | 96 BPM | Gritty alt-rock guitars over a glitchy comic-book hip-hop score ("Cyberpunk Alt-Score", a made-up recap genre) | Night clips, stylish edits |
 | Year in Pastel | 124 BPM | Dreamy synth-pop verses, a k-pop chorus and a game-soundtrack lead: my year of listening in one song | Recaps, montages |
+| Starlight Fireflies Electro | 120 BPM | Sparkly Owl City-style synth-pop floating through clouds, with a bell that rings out ("Starlight Fireflies Electro", a made-up recap genre) | Calm, happy clips |
+| Arena Hype Anthem | 128 BPM | Stadium k-pop: a big build into a trap chorus with 808s and a flute ("Arena Hype Anthem", a made-up recap genre) | Hype clips, wins |
+| Shuffle All | 140 BPM | My 100-song playlist on shuffle: Owl City synth-pop, BTS and CORTIS hip-hop, hyperpop, anime rock, a Sonic stage and future bass, with one chorus that keeps coming back and a key change at the end | Long montages, recaps |
 
 ```
 pip install numpy scipy

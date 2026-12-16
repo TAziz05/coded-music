@@ -1738,5 +1738,20 @@
 "file": "site/looplab/year-in-pastel.json",
 "src": "code/python/styles4.py",
 "key": "madeforyou"
+},
+"starlight-fireflies-electro": {
+"file": "site/looplab/starlight-fireflies-electro.json",
+"src": "code/python/styles4.py",
+"key": "fireflies"
+},
+"arena-hype-anthem": {
+"file": "site/looplab/arena-hype-anthem.json",
+"src": "code/python/styles4.py",
+"key": "arena"
+},
+"shuffle-all": {
+"file": "site/looplab/shuffle-all.json",
+"src": "code/python/styles4.py",
+"key": "shuffle"
 }
 }

@@ -345,6 +345,9 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ('Anime Boss Battle', '180 BPM · recap genres', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#3fd2ff')),
     ('Cyberpunk Alt-Score', '96 BPM · recap genres', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#2bffd6')),
     ('Year in Pastel', '124 BPM · recap genres', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
+    ('Starlight Fireflies Electro', '120 BPM · recap genres', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffe3a0')),
+    ('Arena Hype Anthem', '128 BPM · recap genres', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#ffd23f')),
+    ('Shuffle All', '140 BPM · recap genres', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#2bffd6')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 
