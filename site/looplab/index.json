@@ -1808,5 +1808,55 @@
 "file": "site/looplab/candy-static-instrumental.json",
 "src": "code/python/vocal_songs.py",
 "key": "candy_inst"
+},
+"paper-plane-wish": {
+"file": "site/looplab/paper-plane-wish.json",
+"src": "code/python/vocal_songs.py",
+"key": "paper"
+},
+"paper-plane-wish-instrumental": {
+"file": "site/looplab/paper-plane-wish-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "paper_inst"
+},
+"night-drive-radio": {
+"file": "site/looplab/night-drive-radio.json",
+"src": "code/python/vocal_songs.py",
+"key": "drive"
+},
+"night-drive-radio-instrumental": {
+"file": "site/looplab/night-drive-radio-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "drive_inst"
+},
+"one-more-round": {
+"file": "site/looplab/one-more-round.json",
+"src": "code/python/vocal_songs.py",
+"key": "round"
+},
+"one-more-round-instrumental": {
+"file": "site/looplab/one-more-round-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "round_inst"
+},
+"kotoba-bridge": {
+"file": "site/looplab/kotoba-bridge.json",
+"src": "code/python/vocal_songs.py",
+"key": "bridge"
+},
+"kotoba-bridge-instrumental": {
+"file": "site/looplab/kotoba-bridge-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "bridge_inst"
+},
+"pixel-quest": {
+"file": "site/looplab/pixel-quest.json",
+"src": "code/python/vocal_songs.py",
+"key": "pixel"
+},
+"pixel-quest-instrumental": {
+"file": "site/looplab/pixel-quest-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "pixel_inst"
 }
 }

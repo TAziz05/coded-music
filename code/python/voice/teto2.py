@@ -57,7 +57,7 @@ def sing(notes, bpm, flags='', release='long', breaths=True):
             q = P[i - 1]; gap = p['pos'] - q['end']; mx = pre
             if gap <= 1e-6:
                 p['adjacent'] = True
-                if ovl > 0 and pre - ovl > q['dur'] * .5: mx = q['dur'] * .5 / (pre - ovl) * pre
+                if ovl > 0 and pre - ovl > q['dur'] * .5 and not p['k'].startswith('='): mx = q['dur'] * .5 / (pre - ovl) * pre   # (English VCCV phones only need the phone before to be as long as their lead-in)
                 mx = min(mx, q['dur'])
             elif gap < pre: mx = gap
             if pre > mx: r = mx / pre if pre > 0 else 0; pre = mx; ovl *= r
@@ -77,7 +77,7 @@ def sing(notes, bpm, flags='', release='long', breaths=True):
         x0 = -p['pre']; x1 = max(x0 + 5, x0 + fin); x2 = max(0, x1)
         x4 = p['dur'] - p.get('tailIntrude', 0) + p.get('tailOverlap', 0); x3 = max(x2, x4 - fout)
         p['env'] = [(x0, 0), (x1, 1), (x2, 1), (x3, 1), (x4, 0)]
-        if not p.get('adjacent') and x0 < -45:   # a line's first consonant (like the s in さ) at 40%, so it doesn't jump out
+        if not p.get('adjacent') and x0 < -45 and not p['k'].startswith('='):   # (not for English: its first consonants need to be heard, like the s in 'say')   # a line's first consonant (like the s in さ) at 40%, so it doesn't jump out
             p['env'] = [(x0, 0), (x0 + 30, .4), (-10, .4), (0, 1)] + ([(x3, 1)] if x3 > 0 else []) + [(x4, 0)]
         if not (nxt and nxt.get('adjacent')):   # a line's last note: let it ring a little past the note and die away gently
             head = p['env'][:-2]

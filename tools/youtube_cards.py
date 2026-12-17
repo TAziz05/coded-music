@@ -359,6 +359,16 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ('Static Heart (Instrumental)', '180 BPM · instrumental', ('#05050a', '#3a0b5a', '#ff2bd6', '#020205', '#2bffd6')),
     ('Silly Trio (Instrumental)', '160 BPM · instrumental', ('#1a0b2a', '#ffd23f', '#ffffff', '#0d051a', '#ff6ad5')),
     ('Candy Static (Instrumental)', '155 BPM · instrumental', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
+    ('Paper Plane Wish', '80 BPM · vocal (Kasane Teto UTAU)', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffe3a0')),
+    ('Night Drive Radio', '118 BPM · vocal (Kasane Teto UTAU)', ('#05050a', '#2a0b5a', '#ff2b6a', '#020205', '#3fd2ff')),
+    ('One More Round', '124 BPM · vocal in English (Kasane Teto UTAU)', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#ffd23f')),
+    ('Kotoba Bridge', '120 BPM · vocal in Japanese + English (Kasane Teto UTAU)', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Pixel Quest', '150 BPM · 8-bit vocal (Kasane Teto UTAU)', ('#0b0b1a', '#3a3aff', '#ffffff', '#05050d', '#7eff7e')),
+    ('Paper Plane Wish (Instrumental)', '80 BPM · instrumental', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffe3a0')),
+    ('Night Drive Radio (Instrumental)', '118 BPM · instrumental', ('#05050a', '#2a0b5a', '#ff2b6a', '#020205', '#3fd2ff')),
+    ('One More Round (Instrumental)', '124 BPM · instrumental', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#ffd23f')),
+    ('Kotoba Bridge (Instrumental)', '120 BPM · instrumental', ('#0b2a1a', '#1fe08f', '#ffffff', '#05150d', '#ff2bd6')),
+    ('Pixel Quest (Instrumental)', '150 BPM · instrumental', ('#0b0b1a', '#3a3aff', '#ffffff', '#05050d', '#7eff7e')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 

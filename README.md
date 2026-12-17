@@ -2,7 +2,7 @@
 
 Original music and sound effects written entirely as code, made for **[Drop-In Daily](https://taziz05.github.io/drop-in-daily/)** and **[Daily Poké Catch](https://taziz05.github.io/daily-poke-catch/)**.
 
-Every note is written out as instructions (which note, which kind of wave, how long) and played by the browser's Web Audio API. No samples, no recordings of anything else, and no AI audio generators: the audio files here are just recordings of that code playing. The one exception is the vocal songs (Sunset Signal, Sunset Signal +, Echo in the Mirror, Static Heart, Silly Trio and Candy Static): they're sung by [Kasane Teto's free UTAU voicebank](https://kasaneteto.jp/utau/), short recordings of each syllable by her voice provider, which code retunes and joins into the melody (the [straycat](https://github.com/UtaUtaUtau/straycat) resampler and the WORLD vocoder, following [OpenUtau](https://github.com/stakira/OpenUtau)'s rules). That's still not AI. Teto's terms don't allow sharing her voicebank, so it isn't in this repo; the code for it is in `code/python/voice/`. Their lyrics (Japanese with English translations) are in [`lyrics/`](lyrics/) and on each song's page on the website. Every vocal song also has an instrumental version (the same beat without her voice).
+Every note is written out as instructions (which note, which kind of wave, how long) and played by the browser's Web Audio API. No samples, no recordings of anything else, and no AI audio generators: the audio files here are just recordings of that code playing. The one exception is the vocal songs (the ones sung by Kasane Teto in the list below): they're sung by [Kasane Teto's free UTAU voicebanks](https://kasaneteto.jp/utau/) (Japanese, and English for the English and bilingual songs), short recordings of each syllable by her voice provider, which code retunes and joins into the melody (the [straycat](https://github.com/UtaUtaUtau/straycat) resampler and the WORLD vocoder, following [OpenUtau](https://github.com/stakira/OpenUtau)'s rules). That's still not AI. Teto's terms don't allow sharing her voicebank, so it isn't in this repo; the code for it is in `code/python/voice/`. Their lyrics (Japanese with English translations) are in [`lyrics/`](lyrics/) and on each song's page on the website. Every vocal song also has an instrumental version (the same beat without her voice).
 
 Made by TAziz322 · Coded with Claude (Opus 5.5) by Anthropic · [How I vibe-coded it](HOW-I-VIBE-CODED.md)
 
@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 354 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 364 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 354 YouTube gameplay tracks (below): 362 songs in all.
+8 game songs, plus 364 YouTube gameplay tracks (below): 372 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (354 songs)
+## YouTube gameplay tracks (364 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -417,6 +417,16 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Static Heart (Instrumental) | 180 BPM | Static Heart without the voice, glitches and all | Intense montages, talking over |
 | Silly Trio (Instrumental) | 160 BPM | Silly Trio without the voices | Funny clips, talking over |
 | Candy Static (Instrumental) | 155 BPM | Candy Static without the voice; it ends at the tape stop | Funny or hype clips, talking over |
+| Paper Plane Wish | 80 BPM | A slow piano ballad sung by Kasane Teto (UTAU): folding a wish into a paper plane and throwing it to someone far away. Original lyrics | Calm or emotional clips |
+| Night Drive Radio | 118 BPM | Darkwave synth-pop sung by Kasane Teto's darker voice (UTAU): driving alone at night until a song on the radio sounds like you. Original lyrics | Night clips, chill montages |
+| One More Round | 124 BPM | Pop-rock sung in English by Kasane Teto (UTAU, English voicebank): gaming late at night with a friend, "one more round, we'll be all right", ending on soft piano. Original lyrics | Squad clips, comebacks |
+| Kotoba Bridge | 120 BPM | Bright dance-pop where Kasane Teto (UTAU) switches between Japanese and English: a Japanese verse, a chorus that swaps languages every line ("say hello" / こんにちは), and an English verse. Original lyrics | Happy clips, montages |
+| Pixel Quest | 150 BPM | 8-bit chiptune sung by Kasane Teto (UTAU): Game Boy pulses and a wave-channel bass, her voice partly bitcrushed to match, about running through a pixel world to the demon king's castle. Original lyrics | Retro or speedrun clips |
+| Paper Plane Wish (Instrumental) | 80 BPM | Paper Plane Wish without the voice | Calm clips, talking over |
+| Night Drive Radio (Instrumental) | 118 BPM | Night Drive Radio without the voice | Night clips, talking over |
+| One More Round (Instrumental) | 124 BPM | One More Round without the voice | Squad clips, talking over |
+| Kotoba Bridge (Instrumental) | 120 BPM | Kotoba Bridge without the voice | Happy clips, talking over |
+| Pixel Quest (Instrumental) | 150 BPM | Pixel Quest without the voice, still 8-bit | Retro clips, talking over |
 
 ```
 pip install numpy scipy
