@@ -348,6 +348,10 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ('Starlight Fireflies Electro', '120 BPM · recap genres', ('#0b1a2a', '#3fa0ff', '#ffffff', '#050d15', '#ffe3a0')),
     ('Arena Hype Anthem', '128 BPM · recap genres', ('#2a0b0b', '#e0401f', '#ffffff', '#150505', '#ffd23f')),
     ('Shuffle All', '140 BPM · recap genres', ('#1a0b2a', '#8f1fe0', '#ffffff', '#0d051a', '#2bffd6')),
+    ('Sunset Signal', '104 BPM · vocal (Kasane Teto UTAU)', ('#2a0b0b', '#ff8a3d', '#ffffff', '#150505', '#ffd23f')),
+    ('Static Heart', '180 BPM · vocal (Kasane Teto UTAU)', ('#05050a', '#3a0b5a', '#ff2bd6', '#020205', '#2bffd6')),
+    ('Silly Trio', '160 BPM · vocal (Kasane Teto UTAU)', ('#1a0b2a', '#ffd23f', '#ffffff', '#0d051a', '#ff6ad5')),
+    ('Echo in the Mirror', '130 BPM · vocal (Kasane Teto UTAU)', ('#0b0b1a', '#5a3aff', '#ffffff', '#05050d', '#ff2b6a')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 

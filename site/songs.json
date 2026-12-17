@@ -1,5 +1,5 @@
 {
-"count": 351,
+"count": 355,
 "songs": [
 {
 "id": "drop-in-daily-lobby",
@@ -73,13 +73,13 @@
 0.99,
 0.59
 ],
-"sound_rank": 296,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 338,
+"sound_rank": 152,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 342,
 "looplab": "site/looplab/drop-in-daily-lobby.json",
 "src": "code/songs/fnMenu.js",
 "motif": [],
-"motif_rank": 344,
+"motif_rank": 348,
 "added": "2026-11-22"
 },
 {
@@ -154,13 +154,13 @@
 0.97,
 0.63
 ],
-"sound_rank": 299,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 341,
+"sound_rank": 155,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 345,
 "looplab": "site/looplab/drop-in-daily-match.json",
 "src": "code/songs/fn.js",
 "motif": [],
-"motif_rank": 345,
+"motif_rank": 349,
 "added": "2026-11-22"
 },
 {
@@ -235,13 +235,13 @@
 0.99,
 0.61
 ],
-"sound_rank": 300,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 342,
+"sound_rank": 156,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 346,
 "looplab": "site/looplab/drop-in-daily-mythic-match-og-style.json",
 "src": "code/songs/fnOGm.js",
 "motif": [],
-"motif_rank": 346,
+"motif_rank": 350,
 "added": "2026-11-22"
 },
 {
@@ -316,13 +316,13 @@
 1.0,
 0.47
 ],
-"sound_rank": 295,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 9,
+"sound_rank": 151,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 10,
 "looplab": "site/looplab/drop-in-daily-endless-summary-og-lobby-style.json",
 "src": "code/songs/fnOG.js",
 "motif": [],
-"motif_rank": 347,
+"motif_rank": 351,
 "added": "2026-11-22"
 },
 {
@@ -397,13 +397,13 @@
 0.99,
 0.61
 ],
-"sound_rank": 294,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 344,
+"sound_rank": 150,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 348,
 "looplab": "site/looplab/daily-poke-catch-route.json",
 "src": "code/songs/pkMenu.js",
 "motif": [],
-"motif_rank": 348,
+"motif_rank": 352,
 "added": "2026-11-22"
 },
 {
@@ -478,9 +478,9 @@
 1.0,
 0.62
 ],
-"sound_rank": 298,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 345,
+"sound_rank": 154,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 349,
 "looplab": "site/looplab/daily-poke-catch-battle.json",
 "src": "code/songs/pk.js",
 "motif": [
@@ -563,13 +563,13 @@
 0.98,
 0.62
 ],
-"sound_rank": 302,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 343,
+"sound_rank": 47,
+"family": "Electronic & dance · Hype",
+"shape_rank": 347,
 "looplab": "site/looplab/daily-poke-catch-mythic-battle.json",
 "src": "code/songs/pkB.js",
 "motif": [],
-"motif_rank": 349,
+"motif_rank": 353,
 "added": "2026-11-22"
 },
 {
@@ -644,13 +644,13 @@
 0.95,
 0.57
 ],
-"sound_rank": 297,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 337,
+"sound_rank": 153,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 341,
 "looplab": "site/looplab/daily-poke-catch-town.json",
 "src": "code/songs/pkTown.js",
 "motif": [],
-"motif_rank": 350,
+"motif_rank": 354,
 "added": "2026-11-22"
 },
 {
@@ -736,9 +736,9 @@
 0.89,
 0.06
 ],
-"sound_rank": 7,
+"sound_rank": 198,
 "family": "Other · Epic",
-"shape_rank": 67,
+"shape_rank": 68,
 "looplab": "site/looplab/victory-rush.json",
 "src": null,
 "motif": [],
@@ -827,9 +827,9 @@
 0.76,
 0.04
 ],
-"sound_rank": 310,
+"sound_rank": 142,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 68,
+"shape_rank": 69,
 "looplab": "site/looplab/storm-closing.json",
 "src": null,
 "motif": [
@@ -895,8 +895,8 @@
 "yet-to-bloom",
 "channel-plaza",
 "spacewalk-taps",
-"final-zone-countdown",
-"lake"
+"lake",
+"final-zone-countdown"
 ],
 "shape": [
 "channel-plaza",
@@ -925,9 +925,9 @@
 0.88,
 0.36
 ],
-"sound_rank": 337,
+"sound_rank": 178,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 43,
+"shape_rank": 44,
 "looplab": "site/looplab/lobby-loop.json",
 "src": null,
 "motif": [],
@@ -1016,9 +1016,9 @@
 0.81,
 0.24
 ],
-"sound_rank": 225,
+"sound_rank": 90,
 "family": "Electronic & dance · Hype",
-"shape_rank": 63,
+"shape_rank": 64,
 "looplab": "site/looplab/overclocked.json",
 "src": "code/python/songs.py",
 "motif": [],
@@ -1110,9 +1110,9 @@
 0.69,
 0.33
 ],
-"sound_rank": 170,
+"sound_rank": 5,
 "family": "Breakcore · Hype",
-"shape_rank": 64,
+"shape_rank": 65,
 "looplab": "site/looplab/nobody-s-looking.json",
 "src": "code/python/songs.py",
 "motif": [],
@@ -1205,9 +1205,9 @@
 0.86,
 0.05
 ],
-"sound_rank": 8,
+"sound_rank": 199,
 "family": "Other · Epic",
-"shape_rank": 172,
+"shape_rank": 149,
 "looplab": "site/looplab/static-weather.json",
 "src": null,
 "motif": [],
@@ -1299,9 +1299,9 @@
 0.39,
 0.04
 ],
-"sound_rank": 9,
+"sound_rank": 200,
 "family": "Other · Epic",
-"shape_rank": 314,
+"shape_rank": 317,
 "looplab": "site/looplab/lantern-theory.json",
 "src": "code/python/songs2.py",
 "motif": [],
@@ -1397,9 +1397,9 @@
 0.89,
 0.45
 ],
-"sound_rank": 38,
+"sound_rank": 228,
 "family": "World & folk · Chill",
-"shape_rank": 44,
+"shape_rank": 45,
 "looplab": "site/looplab/channel-plaza.json",
 "src": null,
 "motif": [],
@@ -1492,9 +1492,9 @@
 0.56,
 0.18
 ],
-"sound_rank": 270,
+"sound_rank": 85,
 "family": "Electronic & dance · Hype",
-"shape_rank": 315,
+"shape_rank": 318,
 "looplab": "site/looplab/frosty-podium.json",
 "src": null,
 "motif": [],
@@ -1586,9 +1586,9 @@
 0.93,
 0.38
 ],
-"sound_rank": 238,
+"sound_rank": 51,
 "family": "Electronic & dance · Hype",
-"shape_rank": 346,
+"shape_rank": 350,
 "looplab": "site/looplab/coastal-route.json",
 "src": null,
 "motif": [],
@@ -1677,9 +1677,9 @@
 0.46,
 0.19
 ],
-"sound_rank": 214,
+"sound_rank": 39,
 "family": "Electronic & dance · Hype",
-"shape_rank": 317,
+"shape_rank": 320,
 "looplab": "site/looplab/homebase-rising.json",
 "src": "code/python/songs3.py",
 "motif": [],
@@ -1771,9 +1771,9 @@
 0.88,
 0.66
 ],
-"sound_rank": 143,
+"sound_rank": 333,
 "family": "Piano · Chill",
-"shape_rank": 334,
+"shape_rank": 337,
 "looplab": "site/looplab/determined-steps.json",
 "src": null,
 "motif": [],
@@ -1862,9 +1862,9 @@
 0.51,
 0.1
 ],
-"sound_rank": 341,
+"sound_rank": 181,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 11,
+"shape_rank": 12,
 "looplab": "site/looplab/ringworld-vigil.json",
 "src": "code/python/songs4.py",
 "motif": [],
@@ -1949,9 +1949,9 @@
 0.91,
 0.32
 ],
-"sound_rank": 265,
+"sound_rank": 80,
 "family": "Electronic & dance · Hype",
-"shape_rank": 45,
+"shape_rank": 46,
 "looplab": "site/looplab/boundless-run.json",
 "src": "code/python/songs4.py",
 "motif": [
@@ -2048,9 +2048,9 @@
 0.43,
 0.17
 ],
-"sound_rank": 146,
+"sound_rank": 336,
 "family": "Piano · Chill",
-"shape_rank": 13,
+"shape_rank": 14,
 "looplab": "site/looplab/morning-over-the-valley.json",
 "src": "code/python/songs5.py",
 "motif": [],
@@ -2140,9 +2140,9 @@
 0.44,
 0.12
 ],
-"sound_rank": 168,
+"sound_rank": 3,
 "family": "Breakcore · Hype",
-"shape_rank": 10,
+"shape_rank": 11,
 "looplab": "site/looplab/shattered-overture.json",
 "src": "code/python/songs6.py",
 "motif": [],
@@ -2233,9 +2233,9 @@
 0.49,
 0.25
 ],
-"sound_rank": 15,
+"sound_rank": 206,
 "family": "Breakcore · Happy",
-"shape_rank": 309,
+"shape_rank": 312,
 "looplab": "site/looplab/paper-sky.json",
 "src": "code/python/songs7.py",
 "motif": [],
@@ -2327,9 +2327,9 @@
 0.49,
 0.15
 ],
-"sound_rank": 171,
+"sound_rank": 13,
 "family": "Breakcore · Hype",
-"shape_rank": 32,
+"shape_rank": 33,
 "looplab": "site/looplab/last-light.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2423,9 +2423,9 @@
 0.44,
 0.48
 ],
-"sound_rank": 10,
+"sound_rank": 201,
 "family": "Breakcore · Happy",
-"shape_rank": 18,
+"shape_rank": 19,
 "looplab": "site/looplab/first-bloom.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2518,9 +2518,9 @@
 0.41,
 0.12
 ],
-"sound_rank": 232,
+"sound_rank": 97,
 "family": "Electronic & dance · Hype",
-"shape_rank": 30,
+"shape_rank": 31,
 "looplab": "site/looplab/heatwave-arcade.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2583,8 +2583,8 @@
 "similar": [
 "respawn-lounge",
 "last-light",
-"window-seat",
 "breeze-breaks",
+"window-seat",
 "lobby-loop",
 "breakcore-squared"
 ],
@@ -2615,9 +2615,9 @@
 0.41,
 0.26
 ],
-"sound_rank": 165,
+"sound_rank": 0,
 "family": "Breakcore · Hype",
-"shape_rank": 20,
+"shape_rank": 21,
 "looplab": "site/looplab/amber-leaves.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2707,9 +2707,9 @@
 0.46,
 0.07
 ],
-"sound_rank": 12,
+"sound_rank": 203,
 "family": "Breakcore · Happy",
-"shape_rank": 27,
+"shape_rank": 28,
 "looplab": "site/looplab/frostline.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2803,9 +2803,9 @@
 0.42,
 0.16
 ],
-"sound_rank": 166,
+"sound_rank": 1,
 "family": "Breakcore · Hype",
-"shape_rank": 28,
+"shape_rank": 29,
 "looplab": "site/looplab/window-seat.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2868,7 +2868,7 @@
 "dna-breakcore-squared",
 "lime-green-breaks",
 "blue-spark-breaks",
-"breakcore-cubed"
+"static-heart"
 ],
 "shape": [
 "heatwave-arcade",
@@ -2897,9 +2897,9 @@
 0.41,
 0.12
 ],
-"sound_rank": 233,
+"sound_rank": 98,
 "family": "Electronic & dance · Hype",
-"shape_rank": 31,
+"shape_rank": 32,
 "looplab": "site/looplab/lightning-over-the-city.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -2993,9 +2993,9 @@
 0.38,
 0.1
 ],
-"sound_rank": 167,
+"sound_rank": 2,
 "family": "Breakcore · Hype",
-"shape_rank": 25,
+"shape_rank": 26,
 "looplab": "site/looplab/lantern-in-the-fog.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -3086,9 +3086,9 @@
 0.51,
 0.37
 ],
-"sound_rank": 13,
+"sound_rank": 204,
 "family": "Breakcore · Happy",
-"shape_rank": 21,
+"shape_rank": 22,
 "looplab": "site/looplab/kite-season.json",
 "src": "code/python/seasons.py",
 "motif": [],
@@ -3177,9 +3177,9 @@
 0.97,
 0.57
 ],
-"sound_rank": 307,
+"sound_rank": 139,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 41,
+"shape_rank": 42,
 "looplab": "site/looplab/golden-hour-groove.json",
 "src": "code/python/songs9.py",
 "motif": [
@@ -3277,9 +3277,9 @@
 0.55,
 0.1
 ],
-"sound_rank": 34,
+"sound_rank": 225,
 "family": "Pop · Emotional",
-"shape_rank": 255,
+"shape_rank": 257,
 "looplab": "site/looplab/blue-spark-runaway.json",
 "src": "code/python/songs9.py",
 "motif": [],
@@ -3372,9 +3372,9 @@
 0.95,
 0.42
 ],
-"sound_rank": 303,
+"sound_rank": 135,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 5,
+"shape_rank": 6,
 "looplab": "site/looplab/off-the-lines.json",
 "src": "code/python/songs10.py",
 "motif": [],
@@ -3471,9 +3471,9 @@
 0.61,
 0.46
 ],
-"sound_rank": 144,
+"sound_rank": 334,
 "family": "Piano · Chill",
-"shape_rank": 256,
+"shape_rank": 258,
 "looplab": "site/looplab/breeze-in-the-alley.json",
 "src": "code/python/songs10.py",
 "motif": [],
@@ -3568,9 +3568,9 @@
 0.49,
 0.66
 ],
-"sound_rank": 14,
+"sound_rank": 205,
 "family": "Breakcore · Happy",
-"shape_rank": 16,
+"shape_rank": 17,
 "looplab": "site/looplab/golden-hour-breaks.json",
 "src": "code/python/styles_breakcore.py",
 "motif": [
@@ -3634,8 +3634,8 @@
 "similar": [
 "off-the-lines-breaks",
 "lightning-over-the-city",
-"nobody-s-looking",
 "heatwave-arcade",
+"nobody-s-looking",
 "lime-green-breaks",
 "aqua-tomorrow-breaks"
 ],
@@ -3669,9 +3669,9 @@
 0.51,
 0.61
 ],
-"sound_rank": 230,
+"sound_rank": 95,
 "family": "Electronic & dance · Hype",
-"shape_rank": 17,
+"shape_rank": 18,
 "looplab": "site/looplab/blue-spark-breaks.json",
 "src": "code/python/styles_breakcore.py",
 "motif": [],
@@ -3734,7 +3734,7 @@
 "lime-green-breaks",
 "blue-spark-breaks",
 "dna-breakcore-squared",
-"breakcore-cubed"
+"static-heart"
 ],
 "shape": [
 "golden-hour-breaks",
@@ -3765,9 +3765,9 @@
 0.45,
 0.84
 ],
-"sound_rank": 234,
+"sound_rank": 99,
 "family": "Electronic & dance · Hype",
-"shape_rank": 15,
+"shape_rank": 16,
 "looplab": "site/looplab/off-the-lines-breaks.json",
 "src": "code/python/styles_breakcore.py",
 "motif": [],
@@ -3860,9 +3860,9 @@
 0.43,
 0.45
 ],
-"sound_rank": 11,
+"sound_rank": 202,
 "family": "Breakcore · Happy",
-"shape_rank": 19,
+"shape_rank": 20,
 "looplab": "site/looplab/lanterns-and-thunder-drums.json",
 "src": "code/python/styles_breakcore.py",
 "motif": [],
@@ -3956,9 +3956,9 @@
 0.48,
 0.24
 ],
-"sound_rank": 172,
+"sound_rank": 14,
 "family": "Breakcore · Hype",
-"shape_rank": 34,
+"shape_rank": 35,
 "looplab": "site/looplab/breeze-breaks.json",
 "src": "code/python/styles_breakcore.py",
 "motif": [],
@@ -4050,9 +4050,9 @@
 0.87,
 0.32
 ],
-"sound_rank": 324,
+"sound_rank": 165,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 106,
+"shape_rank": 107,
 "looplab": "site/looplab/schoolyard-riot.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4145,9 +4145,9 @@
 0.96,
 0.31
 ],
-"sound_rank": 264,
+"sound_rank": 79,
 "family": "Electronic & dance · Hype",
-"shape_rank": 59,
+"shape_rank": 60,
 "looplab": "site/looplab/dark-and-wild-run.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4240,9 +4240,9 @@
 0.69,
 0.29
 ],
-"sound_rank": 333,
+"sound_rank": 174,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 282,
+"shape_rank": 284,
 "looplab": "site/looplab/youth-in-bloom.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4333,9 +4333,9 @@
 0.9,
 0.27
 ],
-"sound_rank": 53,
+"sound_rank": 243,
 "family": "World & folk · Chill",
-"shape_rank": 138,
+"shape_rank": 139,
 "looplab": "site/looplab/velvet-wings.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4427,9 +4427,9 @@
 0.97,
 0.28
 ],
-"sound_rank": 204,
+"sound_rank": 108,
 "family": "Electronic & dance · Hype",
-"shape_rank": 104,
+"shape_rank": 105,
 "looplab": "site/looplab/double-helix.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4521,9 +4521,9 @@
 0.89,
 0.29
 ],
-"sound_rank": 326,
+"sound_rank": 167,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 96,
+"shape_rank": 97,
 "looplab": "site/looplab/fragile-mask.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4617,9 +4617,9 @@
 0.81,
 0.18
 ],
-"sound_rank": 219,
+"sound_rank": 44,
 "family": "Electronic & dance · Hype",
-"shape_rank": 127,
+"shape_rank": 128,
 "looplab": "site/looplab/eolssu-groove.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4712,9 +4712,9 @@
 0.88,
 0.28
 ],
-"sound_rank": 207,
+"sound_rank": 111,
 "family": "Electronic & dance · Hype",
-"shape_rank": 98,
+"shape_rank": 99,
 "looplab": "site/looplab/light-up-the-persona.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4808,9 +4808,9 @@
 0.84,
 0.27
 ],
-"sound_rank": 215,
+"sound_rank": 40,
 "family": "Electronic & dance · Hype",
-"shape_rank": 139,
+"shape_rank": 140,
 "looplab": "site/looplab/march-of-seven.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -4903,9 +4903,9 @@
 0.53,
 0.33
 ],
-"sound_rank": 162,
+"sound_rank": 352,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 273,
+"shape_rank": 275,
 "looplab": "site/looplab/life-goes-slow.json",
 "src": "code/python/bts_albums.py",
 "motif": [
@@ -5003,9 +5003,9 @@
 0.95,
 0.21
 ],
-"sound_rank": 338,
+"sound_rank": 179,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 87,
+"shape_rank": 88,
 "looplab": "site/looplab/yet-to-bloom.json",
 "src": "code/python/bts_albums.py",
 "motif": [
@@ -5062,9 +5062,9 @@
 "splash-down",
 "the-last-event",
 "pulsar",
-"royal-procession",
 "dits-royale",
-"sierpinski-steps"
+"sierpinski-steps",
+"royal-procession"
 ],
 "shape": [
 "orbit-for-two",
@@ -5093,9 +5093,9 @@
 0.57,
 0.11
 ],
-"sound_rank": 349,
+"sound_rank": 189,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 279,
+"shape_rank": 281,
 "looplab": "site/looplab/arirang-dawn.json",
 "src": "code/python/bts_albums.py",
 "motif": [],
@@ -5187,9 +5187,9 @@
 0.78,
 0.32
 ],
-"sound_rank": 147,
+"sound_rank": 337,
 "family": "Piano · Chill",
-"shape_rank": 257,
+"shape_rank": 259,
 "looplab": "site/looplab/riverbank-evening.json",
 "src": "code/python/southasia.py",
 "motif": [
@@ -5286,9 +5286,9 @@
 0.53,
 0.16
 ],
-"sound_rank": 210,
+"sound_rank": 35,
 "family": "Electronic & dance · Hype",
-"shape_rank": 33,
+"shape_rank": 34,
 "looplab": "site/looplab/monsoon-breaks.json",
 "src": "code/python/southasia.py",
 "motif": [
@@ -5386,9 +5386,9 @@
 0.98,
 0.29
 ],
-"sound_rank": 254,
+"sound_rank": 69,
 "family": "Electronic & dance · Hype",
-"shape_rank": 56,
+"shape_rank": 57,
 "looplab": "site/looplab/sky-piercing-promise.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -5486,9 +5486,9 @@
 0.51,
 0.22
 ],
-"sound_rank": 174,
+"sound_rank": 11,
 "family": "Breakcore · Hype",
-"shape_rank": 35,
+"shape_rank": 36,
 "looplab": "site/looplab/sky-piercing-breaks.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -5586,9 +5586,9 @@
 0.92,
 0.3
 ],
-"sound_rank": 266,
+"sound_rank": 81,
 "family": "Electronic & dance · Hype",
-"shape_rank": 61,
+"shape_rank": 62,
 "looplab": "site/looplab/arcade-heartbreak-2005.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -5685,9 +5685,9 @@
 0.96,
 0.28
 ],
-"sound_rank": 258,
+"sound_rank": 73,
 "family": "Electronic & dance · Hype",
-"shape_rank": 198,
+"shape_rank": 244,
 "looplab": "site/looplab/iron-storm-rising.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -5754,8 +5754,8 @@
 "frozen-clock",
 "breakcore-cubed",
 "ice-time",
-"breakcore-squared",
-"lightning-over-the-city"
+"static-heart",
+"breakcore-squared"
 ],
 "shape": [
 "sky-piercing-breaks",
@@ -5786,9 +5786,9 @@
 0.47,
 0.21
 ],
-"sound_rank": 169,
+"sound_rank": 4,
 "family": "Breakcore · Hype",
-"shape_rank": 36,
+"shape_rank": 37,
 "looplab": "site/looplab/iron-storm-breaks.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -5886,9 +5886,9 @@
 0.91,
 0.27
 ],
-"sound_rank": 339,
+"sound_rank": 180,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 97,
+"shape_rank": 98,
 "looplab": "site/looplab/respawn-lounge.json",
 "src": "code/python/bgm.py",
 "motif": [],
@@ -5980,9 +5980,9 @@
 0.95,
 0.18
 ],
-"sound_rank": 313,
+"sound_rank": 145,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 54,
+"shape_rank": 55,
 "looplab": "site/looplab/final-circle.json",
 "src": "code/python/bgm.py",
 "motif": [
@@ -6080,9 +6080,9 @@
 0.98,
 0.47
 ],
-"sound_rank": 235,
+"sound_rank": 48,
 "family": "Electronic & dance · Hype",
-"shape_rank": 76,
+"shape_rank": 77,
 "looplab": "site/looplab/pallet-path.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [
@@ -6179,9 +6179,9 @@
 0.99,
 0.49
 ],
-"sound_rank": 236,
+"sound_rank": 49,
 "family": "Electronic & dance · Hype",
-"shape_rank": 77,
+"shape_rank": 78,
 "looplab": "site/looplab/johto-morning.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [],
@@ -6273,9 +6273,9 @@
 0.83,
 0.17
 ],
-"sound_rank": 245,
+"sound_rank": 58,
 "family": "Electronic & dance · Hype",
-"shape_rank": 130,
+"shape_rank": 131,
 "looplab": "site/looplab/snowpoint-trail.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [
@@ -6343,7 +6343,7 @@
 "coconut-cove",
 "boulevard-cafe",
 "match-point",
-"log-drum-sunset"
+"padma-to-kyoto"
 ],
 "shape": [
 "boulevard-cafe",
@@ -6372,9 +6372,9 @@
 0.81,
 0.18
 ],
-"sound_rank": 163,
+"sound_rank": 353,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 133,
+"shape_rank": 134,
 "looplab": "site/looplab/island-breeze.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [
@@ -6472,9 +6472,9 @@
 0.76,
 0.18
 ],
-"sound_rank": 217,
+"sound_rank": 42,
 "family": "Electronic & dance · Hype",
-"shape_rank": 123,
+"shape_rank": 124,
 "looplab": "site/looplab/stadium-highlands.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [],
@@ -6567,9 +6567,9 @@
 0.8,
 0.23
 ],
-"sound_rank": 183,
+"sound_rank": 19,
 "family": "World & folk · Happy",
-"shape_rank": 135,
+"shape_rank": 136,
 "looplab": "site/looplab/sunlit-plaza.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [],
@@ -6632,7 +6632,7 @@
 "pixel-dreams-drop",
 "turbo-corner",
 "override",
-"daily-poke-catch-battle"
+"static-heart"
 ],
 "shape": [
 "rush-hour-boost",
@@ -6661,9 +6661,9 @@
 1.0,
 0.32
 ],
-"sound_rank": 301,
-"family": "Chiptune & retro · Hype",
-"shape_rank": 52,
+"sound_rank": 46,
+"family": "Electronic & dance · Hype",
+"shape_rank": 53,
 "looplab": "site/looplab/emerald-shore-zone.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -6758,9 +6758,9 @@
 0.83,
 0.27
 ],
-"sound_rank": 197,
+"sound_rank": 101,
 "family": "Electronic & dance · Hype",
-"shape_rank": 137,
+"shape_rank": 138,
 "looplab": "site/looplab/time-warp-zone.json",
 "src": "code/python/sonic_styles.py",
 "motif": [],
@@ -6852,9 +6852,9 @@
 0.91,
 0.34
 ],
-"sound_rank": 325,
+"sound_rank": 166,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 99,
+"shape_rank": 100,
 "looplab": "site/looplab/treasure-hunt-flow.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -6951,9 +6951,9 @@
 0.99,
 0.29
 ],
-"sound_rank": 268,
+"sound_rank": 83,
 "family": "Electronic & dance · Hype",
-"shape_rank": 53,
+"shape_rank": 54,
 "looplab": "site/looplab/rush-hour-boost.json",
 "src": "code/python/sonic_styles.py",
 "motif": [],
@@ -7045,9 +7045,9 @@
 1.0,
 0.29
 ],
-"sound_rank": 157,
+"sound_rank": 347,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 51,
+"shape_rank": 52,
 "looplab": "site/looplab/moonlit-night-stage.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -7145,9 +7145,9 @@
 0.82,
 0.25
 ],
-"sound_rank": 24,
+"sound_rank": 215,
 "family": "Pop · Emotional",
-"shape_rank": 101,
+"shape_rank": 102,
 "looplab": "site/looplab/starlight-carnival-run.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -7243,9 +7243,9 @@
 0.97,
 0.33
 ],
-"sound_rank": 314,
+"sound_rank": 146,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 58,
+"shape_rank": 59,
 "looplab": "site/looplab/lime-green-afterparty.json",
 "src": "code/python/batch_c.py",
 "motif": [
@@ -7346,9 +7346,9 @@
 0.93,
 0.16
 ],
-"sound_rank": 32,
+"sound_rank": 223,
 "family": "Pop · Emotional",
-"shape_rank": 60,
+"shape_rank": 61,
 "looplab": "site/looplab/red-40-sugar-rush.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -7446,9 +7446,9 @@
 0.91,
 0.23
 ],
-"sound_rank": 148,
+"sound_rank": 338,
 "family": "Piano · Chill",
-"shape_rank": 113,
+"shape_rank": 114,
 "looplab": "site/looplab/padma-to-kyoto.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -7513,8 +7513,8 @@
 "similar": [
 "red-40-breaks",
 "frozen-clock",
-"iron-storm-breaks",
 "strangers-together",
+"iron-storm-breaks",
 "bass-quake",
 "red-40-sugar-rush"
 ],
@@ -7548,9 +7548,9 @@
 0.95,
 0.78
 ],
-"sound_rank": 31,
+"sound_rank": 222,
 "family": "Pop · Emotional",
-"shape_rank": 3,
+"shape_rank": 4,
 "looplab": "site/looplab/arcade-heartbreak-breaks.json",
 "src": "code/python/batch_a.py",
 "motif": [
@@ -7649,9 +7649,9 @@
 0.85,
 0.2
 ],
-"sound_rank": 156,
+"sound_rank": 346,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 134,
+"shape_rank": 135,
 "looplab": "site/looplab/boulevard-cafe.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [
@@ -7747,9 +7747,9 @@
 0.91,
 0.3
 ],
-"sound_rank": 257,
+"sound_rank": 72,
 "family": "Electronic & dance · Hype",
-"shape_rank": 55,
+"shape_rank": 56,
 "looplab": "site/looplab/highway-escape.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -7847,9 +7847,9 @@
 0.95,
 0.3
 ],
-"sound_rank": 255,
+"sound_rank": 70,
 "family": "Electronic & dance · Hype",
-"shape_rank": 50,
+"shape_rank": 51,
 "looplab": "site/looplab/titan-undefeated.json",
 "src": "code/python/sonic_styles.py",
 "motif": [
@@ -7932,9 +7932,9 @@
 1.0,
 0.69
 ],
-"sound_rank": 51,
+"sound_rank": 241,
 "family": "World & folk · Chill",
-"shape_rank": 8,
+"shape_rank": 9,
 "looplab": "site/looplab/winds-of-the-world.json",
 "src": "code/python/batch_c.py",
 "motif": [],
@@ -7993,8 +7993,8 @@
 "platform-nine",
 "gold-rush-garage",
 "lime-green-afterparty",
-"shuttle-rally",
-"neon-horizon"
+"neon-horizon",
+"shuttle-rally"
 ],
 "shape": [
 "treasure-hunt-flow",
@@ -8025,9 +8025,9 @@
 0.9,
 0.21
 ],
-"sound_rank": 316,
+"sound_rank": 148,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 95,
+"shape_rank": 96,
 "looplab": "site/looplab/sugar-cloud-smile.json",
 "src": "code/python/batch_c.py",
 "motif": [
@@ -8124,9 +8124,9 @@
 0.55,
 0.09
 ],
-"sound_rank": 173,
+"sound_rank": 10,
 "family": "Breakcore · Hype",
-"shape_rank": 262,
+"shape_rank": 264,
 "looplab": "site/looplab/sugar-cloud-breaks.json",
 "src": "code/python/batch_c.py",
 "motif": [
@@ -8221,9 +8221,9 @@
 0.61,
 0.21
 ],
-"sound_rank": 231,
+"sound_rank": 96,
 "family": "Electronic & dance · Hype",
-"shape_rank": 260,
+"shape_rank": 262,
 "looplab": "site/looplab/lime-green-breaks.json",
 "src": "code/python/batch_c.py",
 "motif": [
@@ -8322,9 +8322,9 @@
 0.58,
 0.09
 ],
-"sound_rank": 211,
+"sound_rank": 36,
 "family": "Electronic & dance · Hype",
-"shape_rank": 23,
+"shape_rank": 24,
 "looplab": "site/looplab/padma-to-kyoto-breaks.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -8421,9 +8421,9 @@
 0.94,
 0.1
 ],
-"sound_rank": 202,
+"sound_rank": 106,
 "family": "Electronic & dance · Hype",
-"shape_rank": 115,
+"shape_rank": 116,
 "looplab": "site/looplab/grassland-hop.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -8519,9 +8519,9 @@
 0.93,
 0.21
 ],
-"sound_rank": 45,
+"sound_rank": 235,
 "family": "World & folk · Chill",
-"shape_rank": 111,
+"shape_rank": 112,
 "looplab": "site/looplab/desert-dunes.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -8611,9 +8611,9 @@
 0.89,
 0.2
 ],
-"sound_rank": 19,
+"sound_rank": 210,
 "family": "Breakcore · Happy",
-"shape_rank": 110,
+"shape_rank": 111,
 "looplab": "site/looplab/snowcap-slide.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -8710,9 +8710,9 @@
 0.82,
 0.22
 ],
-"sound_rank": 41,
+"sound_rank": 231,
 "family": "World & folk · Chill",
-"shape_rank": 108,
+"shape_rank": 109,
 "looplab": "site/looplab/coconut-cove.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -8810,9 +8810,9 @@
 0.94,
 0.23
 ],
-"sound_rank": 320,
+"sound_rank": 161,
 "family": "World & folk · Spooky & sneaky",
-"shape_rank": 112,
+"shape_rank": 113,
 "looplab": "site/looplab/mushroom-woods.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -8874,8 +8874,8 @@
 "anime-boss-battle",
 "stadium-highlands",
 "homebase-rising",
-"eolssu-groove",
 "galactic-battle",
+"eolssu-groove",
 "venus"
 ],
 "shape": [
@@ -8905,9 +8905,9 @@
 0.96,
 0.19
 ],
-"sound_rank": 220,
+"sound_rank": 45,
 "family": "Electronic & dance · Hype",
-"shape_rank": 119,
+"shape_rank": 120,
 "looplab": "site/looplab/cliffside-climb.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -8997,9 +8997,9 @@
 0.83,
 0.05
 ],
-"sound_rank": 185,
+"sound_rank": 21,
 "family": "World & folk · Happy",
-"shape_rank": 132,
+"shape_rank": 133,
 "looplab": "site/looplab/cloudtop-athletic.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -9094,9 +9094,9 @@
 0.92,
 0.18
 ],
-"sound_rank": 212,
+"sound_rank": 37,
 "family": "Electronic & dance · Hype",
-"shape_rank": 118,
+"shape_rank": 119,
 "looplab": "site/looplab/magma-fortress.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -9193,9 +9193,9 @@
 0.95,
 0.11
 ],
-"sound_rank": 184,
+"sound_rank": 20,
 "family": "World & folk · Happy",
-"shape_rank": 116,
+"shape_rank": 117,
 "looplab": "site/looplab/starry-road.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -9293,9 +9293,9 @@
 0.98,
 0.17
 ],
-"sound_rank": 321,
+"sound_rank": 162,
 "family": "World & folk · Spooky & sneaky",
-"shape_rank": 117,
+"shape_rank": 118,
 "looplab": "site/looplab/pipe-cavern.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -9389,9 +9389,9 @@
 0.76,
 0.47
 ],
-"sound_rank": 149,
+"sound_rank": 339,
 "family": "Pop · Chill",
-"shape_rank": 254,
+"shape_rank": 256,
 "looplab": "site/looplab/coral-waltz.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -9486,9 +9486,9 @@
 0.8,
 0.29
 ],
-"sound_rank": 18,
+"sound_rank": 209,
 "family": "Breakcore · Happy",
-"shape_rank": 103,
+"shape_rank": 104,
 "looplab": "site/looplab/haunted-manor.json",
 "src": "code/python/mario_worlds.py",
 "motif": [],
@@ -9582,9 +9582,9 @@
 0.96,
 0.18
 ],
-"sound_rank": 213,
+"sound_rank": 38,
 "family": "Electronic & dance · Hype",
-"shape_rank": 120,
+"shape_rank": 121,
 "looplab": "site/looplab/shellfire-castle.json",
 "src": "code/python/mario_worlds.py",
 "motif": [
@@ -9684,9 +9684,9 @@
 1.0,
 0.43
 ],
-"sound_rank": 25,
+"sound_rank": 216,
 "family": "Pop · Emotional",
-"shape_rank": 46,
+"shape_rank": 47,
 "looplab": "site/looplab/glitter-overload.json",
 "src": "code/python/hyperpop2.py",
 "motif": [
@@ -9780,9 +9780,9 @@
 0.99,
 0.34
 ],
-"sound_rank": 22,
+"sound_rank": 213,
 "family": "Pop · Emotional",
-"shape_rank": 48,
+"shape_rank": 49,
 "looplab": "site/looplab/bitcrushed-daydream.json",
 "src": "code/python/hyperpop2.py",
 "motif": [
@@ -9879,9 +9879,9 @@
 1.0,
 0.43
 ],
-"sound_rank": 23,
+"sound_rank": 214,
 "family": "Pop · Emotional",
-"shape_rank": 47,
+"shape_rank": 48,
 "looplab": "site/looplab/static-tears.json",
 "src": "code/python/hyperpop2.py",
 "motif": [
@@ -9979,9 +9979,9 @@
 0.97,
 0.3
 ],
-"sound_rank": 192,
+"sound_rank": 28,
 "family": "Electronic & dance · Hype",
-"shape_rank": 49,
+"shape_rank": 50,
 "looplab": "site/looplab/nightcore-rush.json",
 "src": "code/python/hyperpop2.py",
 "motif": [
@@ -10076,9 +10076,9 @@
 0.59,
 0.29
 ],
-"sound_rank": 62,
+"sound_rank": 252,
 "family": "Other · Chill",
-"shape_rank": 319,
+"shape_rank": 322,
 "looplab": "site/looplab/menu-drift.json",
 "src": "code/python/bgm.py",
 "motif": [],
@@ -10170,9 +10170,9 @@
 0.71,
 0.15
 ],
-"sound_rank": 247,
+"sound_rank": 60,
 "family": "Electronic & dance · Hype",
-"shape_rank": 216,
+"shape_rank": 206,
 "looplab": "site/looplab/skyscraper-sprint.json",
 "src": "code/python/pokemon_gens.py",
 "motif": [
@@ -10274,9 +10274,9 @@
 0.42,
 0.15
 ],
-"sound_rank": 33,
+"sound_rank": 224,
 "family": "Pop · Emotional",
-"shape_rank": 261,
+"shape_rank": 263,
 "looplab": "site/looplab/red-40-breaks.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -10372,9 +10372,9 @@
 0.46,
 0.25
 ],
-"sound_rank": 152,
+"sound_rank": 342,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 274,
+"shape_rank": 276,
 "looplab": "site/looplab/aqua-tomorrow.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -10469,9 +10469,9 @@
 0.32,
 0.02
 ],
-"sound_rank": 16,
+"sound_rank": 207,
 "family": "Breakcore · Happy",
-"shape_rank": 22,
+"shape_rank": 23,
 "looplab": "site/looplab/aqua-tomorrow-breaks.json",
 "src": "code/python/batch_d.py",
 "motif": [
@@ -10570,9 +10570,9 @@
 0.93,
 0.29
 ],
-"sound_rank": 21,
+"sound_rank": 212,
 "family": "Pop · Emotional",
-"shape_rank": 229,
+"shape_rank": 219,
 "looplab": "site/looplab/pixel-heart-dnb.json",
 "src": "code/python/hyperpop2.py",
 "motif": [
@@ -10665,9 +10665,9 @@
 0.98,
 0.41
 ],
-"sound_rank": 329,
+"sound_rank": 170,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 62,
+"shape_rank": 63,
 "looplab": "site/looplab/midnight-drift.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -10754,9 +10754,9 @@
 0.97,
 0.34
 ],
-"sound_rank": 196,
+"sound_rank": 100,
 "family": "Electronic & dance · Hype",
-"shape_rank": 79,
+"shape_rank": 80,
 "looplab": "site/looplab/neon-horizon.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -10845,9 +10845,9 @@
 0.91,
 0.15
 ],
-"sound_rank": 190,
+"sound_rank": 26,
 "family": "Electronic & dance · Hype",
-"shape_rank": 114,
+"shape_rank": 115,
 "looplab": "site/looplab/turbo-corner.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -10909,7 +10909,7 @@
 "see-you-next-drop",
 "ice-time",
 "heatwave-arcade",
-"frosty-podium"
+"silly-trio"
 ],
 "shape": [
 "holler-hoedown",
@@ -10938,9 +10938,9 @@
 0.82,
 0.08
 ],
-"sound_rank": 269,
+"sound_rank": 84,
 "family": "Electronic & dance · Hype",
-"shape_rank": 125,
+"shape_rank": 126,
 "looplab": "site/looplab/checkerboard-skank.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -11003,7 +11003,7 @@
 "menu-drift",
 "purple-in-morse",
 "life-goes-slow",
-"uranus"
+"frutiger-eco"
 ],
 "shape": [
 "escape-route",
@@ -11032,9 +11032,9 @@
 0.96,
 0.5
 ],
-"sound_rank": 164,
+"sound_rank": 354,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 70,
+"shape_rank": 71,
 "looplab": "site/looplab/island-time.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -11127,9 +11127,9 @@
 0.92,
 0.25
 ],
-"sound_rank": 37,
-"family": "World & folk · Chill",
-"shape_rank": 109,
+"sound_rank": 30,
+"family": "Electronic & dance · Hype",
+"shape_rank": 110,
 "looplab": "site/looplab/log-drum-sunset.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -11219,9 +11219,9 @@
 0.84,
 0.11
 ],
-"sound_rank": 20,
+"sound_rank": 211,
 "family": "Breakcore · Happy",
-"shape_rank": 126,
+"shape_rank": 127,
 "looplab": "site/looplab/holler-hoedown.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -11312,9 +11312,9 @@
 0.84,
 0.21
 ],
-"sound_rank": 160,
+"sound_rank": 350,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 78,
+"shape_rank": 79,
 "looplab": "site/looplab/tokyo-sunset-drive.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -11403,9 +11403,9 @@
 0.97,
 0.19
 ],
-"sound_rank": 191,
+"sound_rank": 27,
 "family": "Electronic & dance · Hype",
-"shape_rank": 89,
+"shape_rank": 90,
 "looplab": "site/looplab/squeak-sprint.json",
 "src": "code/python/genres.py",
 "motif": [
@@ -11504,9 +11504,9 @@
 0.49,
 0.19
 ],
-"sound_rank": 145,
+"sound_rank": 335,
 "family": "Piano · Chill",
-"shape_rank": 268,
+"shape_rank": 270,
 "looplab": "site/looplab/indigo-fields.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -11600,9 +11600,9 @@
 0.52,
 0.05
 ],
-"sound_rank": 153,
+"sound_rank": 343,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 292,
+"shape_rank": 294,
 "looplab": "site/looplab/starlit-orbit.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -11695,9 +11695,9 @@
 0.96,
 0.84
 ],
-"sound_rank": 205,
+"sound_rank": 109,
 "family": "Electronic & dance · Hype",
-"shape_rank": 6,
+"shape_rank": 7,
 "looplab": "site/looplab/street-neuron.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -11790,9 +11790,9 @@
 0.4,
 0.28
 ],
-"sound_rank": 336,
+"sound_rank": 177,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 267,
+"shape_rank": 269,
 "looplab": "site/looplab/velvet-layover.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -11875,9 +11875,9 @@
 0.88,
 0.13
 ],
-"sound_rank": 288,
+"sound_rank": 129,
 "family": "Other · Happy",
-"shape_rank": 57,
+"shape_rank": 58,
 "looplab": "site/looplab/infinite-series.json",
 "src": "code/python/mathsong.py",
 "motif": [
@@ -11940,11 +11940,11 @@
 "thumb": "site/thumbs/level-up-rush.jpg",
 "similar": [
 "flipped",
+"silly-trio",
 "see-you-next-drop",
 "corner-view-at-sunset",
 "double-helix",
-"turbo-corner",
-"starlight-carnival-run"
+"turbo-corner"
 ],
 "shape": [
 "sunday-stroll",
@@ -11973,9 +11973,9 @@
 0.87,
 0.31
 ],
-"sound_rank": 194,
+"sound_rank": 32,
 "family": "Electronic & dance · Hype",
-"shape_rank": 176,
+"shape_rank": 153,
 "looplab": "site/looplab/level-up-rush.json",
 "src": "code/python/bgm.py",
 "motif": [],
@@ -12068,9 +12068,9 @@
 0.55,
 0.22
 ],
-"sound_rank": 309,
+"sound_rank": 141,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 269,
+"shape_rank": 271,
 "looplab": "site/looplab/royal-procession.json",
 "src": "code/python/bts_solos.py",
 "motif": [
@@ -12167,9 +12167,9 @@
 0.56,
 0.05
 ],
-"sound_rank": 290,
+"sound_rank": 131,
 "family": "Other · Happy",
-"shape_rank": 271,
+"shape_rank": 273,
 "looplab": "site/looplab/oops-again.json",
 "src": "code/python/batch_e.py",
 "motif": [],
@@ -12260,9 +12260,9 @@
 1.0,
 0.41
 ],
-"sound_rank": 318,
+"sound_rank": 159,
 "family": "World & folk · Spooky & sneaky",
-"shape_rank": 75,
+"shape_rank": 76,
 "looplab": "site/looplab/tiptoe-heist.json",
 "src": "code/python/batch_e.py",
 "motif": [],
@@ -12346,9 +12346,9 @@
 0.57,
 0.11
 ],
-"sound_rank": 342,
+"sound_rank": 182,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 37,
+"shape_rank": 38,
 "looplab": "site/looplab/final-zone-countdown.json",
 "src": "code/python/batch_e.py",
 "motif": [
@@ -12436,9 +12436,9 @@
 0.08,
 0.0
 ],
-"sound_rank": 267,
+"sound_rank": 82,
 "family": "Electronic & dance · Hype",
-"shape_rank": 301,
+"shape_rank": 303,
 "looplab": "site/looplab/see-you-next-drop.json",
 "src": "code/python/batch_e.py",
 "motif": [],
@@ -12530,9 +12530,9 @@
 0.82,
 0.1
 ],
-"sound_rank": 319,
+"sound_rank": 160,
 "family": "World & folk · Spooky & sneaky",
-"shape_rank": 100,
+"shape_rank": 101,
 "looplab": "site/looplab/midnight-mirage.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -12627,9 +12627,9 @@
 0.96,
 0.29
 ],
-"sound_rank": 335,
+"sound_rank": 176,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 80,
+"shape_rank": 81,
 "looplab": "site/looplab/gold-rush-garage.json",
 "src": "code/python/bts_solos.py",
 "motif": [],
@@ -12721,9 +12721,9 @@
 0.41,
 0.1
 ],
-"sound_rank": 176,
+"sound_rank": 7,
 "family": "Breakcore · Hype",
-"shape_rank": 26,
+"shape_rank": 27,
 "looplab": "site/looplab/breakcore-squared.json",
 "src": "code/python/batch_e.py",
 "motif": [
@@ -12821,9 +12821,9 @@
 0.79,
 0.2
 ],
-"sound_rank": 334,
+"sound_rank": 175,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 121,
+"shape_rank": 122,
 "looplab": "site/looplab/comeback-rising.json",
 "src": "code/python/batch_e.py",
 "motif": [],
@@ -12880,8 +12880,8 @@
 "similar": [
 "out-of-time",
 "turbo-corner",
-"final-circle",
 "lime-green-afterparty",
+"final-circle",
 "squeak-sprint",
 "red-40-sugar-rush"
 ],
@@ -12912,9 +12912,9 @@
 0.94,
 0.5
 ],
-"sound_rank": 312,
+"sound_rank": 144,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 69,
+"shape_rank": 70,
 "looplab": "site/looplab/bass-quake.json",
 "src": "code/python/genres.py",
 "motif": [],
@@ -13002,9 +13002,9 @@
 0.47,
 0.19
 ],
-"sound_rank": 175,
+"sound_rank": 12,
 "family": "Breakcore · Hype",
-"shape_rank": 29,
+"shape_rank": 30,
 "looplab": "site/looplab/infinite-series-breaks.json",
 "src": "code/python/batch_e.py",
 "motif": [
@@ -13067,10 +13067,10 @@
 "similar": [
 "dna-breakcore-squared",
 "breakcore-squared",
+"static-heart",
 "sky-piercing-breaks",
 "infinite-series-breaks",
-"sugar-cloud-breaks",
-"last-light"
+"sugar-cloud-breaks"
 ],
 "shape": [
 "lantern-in-the-fog",
@@ -13099,9 +13099,9 @@
 0.33,
 0.05
 ],
-"sound_rank": 177,
+"sound_rank": 8,
 "family": "Breakcore · Hype",
-"shape_rank": 24,
+"shape_rank": 25,
 "looplab": "site/looplab/breakcore-cubed.json",
 "src": "code/python/batch_e.py",
 "motif": [],
@@ -13192,9 +13192,9 @@
 0.74,
 0.14
 ],
-"sound_rank": 209,
+"sound_rank": 34,
 "family": "Electronic & dance · Hype",
-"shape_rank": 122,
+"shape_rank": 123,
 "looplab": "site/looplab/golazo-anthem.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13283,9 +13283,9 @@
 0.97,
 0.23
 ],
-"sound_rank": 330,
+"sound_rank": 171,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 92,
+"shape_rank": 93,
 "looplab": "site/looplab/full-court-press.json",
 "src": "code/python/sports.py",
 "motif": [
@@ -13379,9 +13379,9 @@
 0.81,
 0.2
 ],
-"sound_rank": 179,
+"sound_rank": 15,
 "family": "World & folk · Happy",
-"shape_rank": 136,
+"shape_rank": 137,
 "looplab": "site/looplab/fourth-and-goal.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13472,9 +13472,9 @@
 0.81,
 0.12
 ],
-"sound_rank": 155,
+"sound_rank": 345,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 128,
+"shape_rank": 129,
 "looplab": "site/looplab/seventh-inning-swing.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13566,9 +13566,9 @@
 0.85,
 0.17
 ],
-"sound_rank": 263,
+"sound_rank": 78,
 "family": "Electronic & dance · Hype",
-"shape_rank": 94,
+"shape_rank": 95,
 "looplab": "site/looplab/ice-time.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13660,9 +13660,9 @@
 0.94,
 0.28
 ],
-"sound_rank": 40,
+"sound_rank": 230,
 "family": "World & folk · Chill",
-"shape_rank": 84,
+"shape_rank": 85,
 "looplab": "site/looplab/beach-spike.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13753,9 +13753,9 @@
 0.79,
 0.09
 ],
-"sound_rank": 187,
+"sound_rank": 23,
 "family": "Electronic & dance · Hype",
-"shape_rank": 102,
+"shape_rank": 103,
 "looplab": "site/looplab/powder-run.json",
 "src": "code/python/sports.py",
 "motif": [
@@ -13851,9 +13851,9 @@
 0.95,
 0.13
 ],
-"sound_rank": 291,
+"sound_rank": 132,
 "family": "Other · Happy",
-"shape_rank": 88,
+"shape_rank": 89,
 "looplab": "site/looplab/shuttle-rally.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -13944,9 +13944,9 @@
 0.64,
 0.03
 ],
-"sound_rank": 271,
+"sound_rank": 86,
 "family": "Electronic & dance · Hype",
-"shape_rank": 287,
+"shape_rank": 289,
 "looplab": "site/looplab/huck-it.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -14037,9 +14037,9 @@
 0.49,
 0.02
 ],
-"sound_rank": 228,
+"sound_rank": 93,
 "family": "Electronic & dance · Hype",
-"shape_rank": 285,
+"shape_rank": 287,
 "looplab": "site/looplab/stride-176.json",
 "src": "code/python/sports.py",
 "motif": [
@@ -14131,9 +14131,9 @@
 0.47,
 0.11
 ],
-"sound_rank": 150,
+"sound_rank": 340,
 "family": "Pop · Chill",
-"shape_rank": 275,
+"shape_rank": 277,
 "looplab": "site/looplab/easy-pace.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -14214,9 +14214,9 @@
 0.69,
 0.19
 ],
-"sound_rank": 283,
+"sound_rank": 124,
 "family": "Other · Happy",
-"shape_rank": 147,
+"shape_rank": 177,
 "looplab": "site/looplab/fourier-rise.json",
 "src": "code/python/math2.py",
 "motif": [
@@ -14310,9 +14310,9 @@
 0.81,
 0.13
 ],
-"sound_rank": 284,
+"sound_rank": 125,
 "family": "Other · Happy",
-"shape_rank": 131,
+"shape_rank": 132,
 "looplab": "site/looplab/spelled-in-notes.json",
 "src": "code/python/concepts.py",
 "motif": [
@@ -14409,9 +14409,9 @@
 0.7,
 0.14
 ],
-"sound_rank": 161,
+"sound_rank": 351,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 124,
+"shape_rank": 125,
 "looplab": "site/looplab/match-point.json",
 "src": "code/python/sports.py",
 "motif": [
@@ -14508,9 +14508,9 @@
 0.81,
 0.22
 ],
-"sound_rank": 151,
+"sound_rank": 341,
 "family": "Pop · Chill",
-"shape_rank": 177,
+"shape_rank": 154,
 "looplab": "site/looplab/sunday-stroll.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -14569,8 +14569,8 @@
 "infinite-series",
 "spelled-in-notes",
 "sierpinski-steps",
-"rainbow-spectrum",
-"shuttle-rally"
+"shuttle-rally",
+"rainbow-spectrum"
 ],
 "shape": [
 "desert",
@@ -14599,9 +14599,9 @@
 0.8,
 0.09
 ],
-"sound_rank": 282,
+"sound_rank": 123,
 "family": "Other · Happy",
-"shape_rank": 219,
+"shape_rank": 209,
 "looplab": "site/looplab/collatz-climb.json",
 "src": "code/python/math2.py",
 "motif": [],
@@ -14690,9 +14690,9 @@
 0.66,
 0.1
 ],
-"sound_rank": 286,
+"sound_rank": 127,
 "family": "Other · Happy",
-"shape_rank": 288,
+"shape_rank": 290,
 "looplab": "site/looplab/sierpinski-steps.json",
 "src": "code/python/math2.py",
 "motif": [],
@@ -14775,9 +14775,9 @@
 0.37,
 0.02
 ],
-"sound_rank": 292,
+"sound_rank": 133,
 "family": "Other · Happy",
-"shape_rank": 304,
+"shape_rank": 306,
 "looplab": "site/looplab/rainbow-spectrum.json",
 "src": "code/python/concepts.py",
 "motif": [],
@@ -14868,9 +14868,9 @@
 0.26,
 0.01
 ],
-"sound_rank": 293,
+"sound_rank": 134,
 "family": "Other · Happy",
-"shape_rank": 299,
+"shape_rank": 301,
 "looplab": "site/looplab/polygon-party.json",
 "src": "code/python/concepts.py",
 "motif": [],
@@ -14958,9 +14958,9 @@
 0.66,
 0.16
 ],
-"sound_rank": 106,
+"sound_rank": 296,
 "family": "Other · Chill",
-"shape_rank": 159,
+"shape_rank": 189,
 "looplab": "site/looplab/harbor-moon.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15048,9 +15048,9 @@
 0.58,
 0.08
 ],
-"sound_rank": 68,
+"sound_rank": 258,
 "family": "Other · Chill",
-"shape_rank": 329,
+"shape_rank": 332,
 "looplab": "site/looplab/moon-through-branches.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15134,9 +15134,9 @@
 0.78,
 0.18
 ],
-"sound_rank": 114,
+"sound_rank": 304,
 "family": "Other · Chill",
-"shape_rank": 145,
+"shape_rank": 175,
 "looplab": "site/looplab/field-at-sunset.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15220,9 +15220,9 @@
 0.61,
 0.11
 ],
-"sound_rank": 117,
+"sound_rank": 307,
 "family": "Other · Chill",
-"shape_rank": 164,
+"shape_rank": 194,
 "looplab": "site/looplab/hanging-tree.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15314,9 +15314,9 @@
 0.72,
 0.2
 ],
-"sound_rank": 104,
+"sound_rank": 294,
 "family": "Other · Chill",
-"shape_rank": 150,
+"shape_rank": 180,
 "looplab": "site/looplab/what-s-next.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15404,9 +15404,9 @@
 0.6,
 0.09
 ],
-"sound_rank": 110,
+"sound_rank": 300,
 "family": "Other · Chill",
-"shape_rank": 148,
+"shape_rank": 178,
 "looplab": "site/looplab/blooming-away.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15498,9 +15498,9 @@
 0.4,
 0.03
 ],
-"sound_rank": 70,
+"sound_rank": 260,
 "family": "Other · Chill",
-"shape_rank": 327,
+"shape_rank": 330,
 "looplab": "site/looplab/this-is-what-spring-feels-like.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15592,9 +15592,9 @@
 0.64,
 0.22
 ],
-"sound_rank": 105,
+"sound_rank": 295,
 "family": "Other · Chill",
-"shape_rank": 154,
+"shape_rank": 184,
 "looplab": "site/looplab/rolling-away.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15682,9 +15682,9 @@
 0.47,
 0.06
 ],
-"sound_rank": 71,
+"sound_rank": 261,
 "family": "Other · Chill",
-"shape_rank": 330,
+"shape_rank": 333,
 "looplab": "site/looplab/what-it-once-was.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15768,9 +15768,9 @@
 0.44,
 0.04
 ],
-"sound_rank": 107,
+"sound_rank": 297,
 "family": "Other · Chill",
-"shape_rank": 326,
+"shape_rank": 329,
 "looplab": "site/looplab/line-of-light.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15854,9 +15854,9 @@
 0.49,
 0.06
 ],
-"sound_rank": 69,
+"sound_rank": 259,
 "family": "Other · Chill",
-"shape_rank": 328,
+"shape_rank": 331,
 "looplab": "site/looplab/this-is-what-fall-feels-like.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -15944,9 +15944,9 @@
 0.6,
 0.1
 ],
-"sound_rank": 108,
+"sound_rank": 298,
 "family": "Other · Chill",
-"shape_rank": 156,
+"shape_rank": 186,
 "looplab": "site/looplab/amar-chok-ar-maata.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16038,9 +16038,9 @@
 0.53,
 0.07
 ],
-"sound_rank": 109,
+"sound_rank": 299,
 "family": "Other · Chill",
-"shape_rank": 157,
+"shape_rank": 187,
 "looplab": "site/looplab/nuton-audor.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16128,9 +16128,9 @@
 0.56,
 0.08
 ],
-"sound_rank": 115,
+"sound_rank": 305,
 "family": "Other · Chill",
-"shape_rank": 142,
+"shape_rank": 311,
 "looplab": "site/looplab/frost-crystals.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16195,9 +16195,9 @@
 "hydrangea",
 "harbor-moon",
 "mirror-lake",
+"sunset-signal",
 "frost-crystals",
-"waddle-warrior",
-"amar-chok-ar-maata"
+"waddle-warrior"
 ],
 "versions": [],
 "arc": [
@@ -16218,9 +16218,9 @@
 0.6,
 0.1
 ],
-"sound_rank": 116,
+"sound_rank": 306,
 "family": "Other · Chill",
-"shape_rank": 143,
+"shape_rank": 172,
 "looplab": "site/looplab/koi-pond.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16308,9 +16308,9 @@
 0.77,
 0.18
 ],
-"sound_rank": 102,
+"sound_rank": 292,
 "family": "Other · Chill",
-"shape_rank": 151,
+"shape_rank": 181,
 "looplab": "site/looplab/sparkler-letters.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16398,9 +16398,9 @@
 0.63,
 0.14
 ],
-"sound_rank": 118,
+"sound_rank": 308,
 "family": "Other · Chill",
-"shape_rank": 162,
+"shape_rank": 192,
 "looplab": "site/looplab/mirror-lake.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16490,9 +16490,9 @@
 0.72,
 0.18
 ],
-"sound_rank": 103,
+"sound_rank": 293,
 "family": "Other · Chill",
-"shape_rank": 155,
+"shape_rank": 185,
 "looplab": "site/looplab/red-light-rain.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -16583,9 +16583,9 @@
 0.99,
 0.55
 ],
-"sound_rank": 305,
+"sound_rank": 137,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 71,
+"shape_rank": 72,
 "looplab": "site/looplab/outside-the-lines.json",
 "src": "code/python/kpop_albums.py",
 "motif": [],
@@ -16676,9 +16676,9 @@
 0.94,
 0.27
 ],
-"sound_rank": 304,
+"sound_rank": 136,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 81,
+"shape_rank": 82,
 "looplab": "site/looplab/green-light-crew.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -16773,9 +16773,9 @@
 0.65,
 0.02
 ],
-"sound_rank": 27,
+"sound_rank": 218,
 "family": "Pop · Emotional",
-"shape_rank": 289,
+"shape_rank": 291,
 "looplab": "site/looplab/first-crown.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -16871,9 +16871,9 @@
 0.98,
 0.25
 ],
-"sound_rank": 317,
+"sound_rank": 149,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 93,
+"shape_rank": 94,
 "looplab": "site/looplab/platform-nine.json",
 "src": "code/python/kpop_albums.py",
 "motif": [],
@@ -16964,9 +16964,9 @@
 0.99,
 0.23
 ],
-"sound_rank": 54,
+"sound_rank": 244,
 "family": "World & folk · Chill",
-"shape_rank": 91,
+"shape_rank": 92,
 "looplab": "site/looplab/eternity-glass.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17065,9 +17065,9 @@
 0.97,
 0.24
 ],
-"sound_rank": 2,
+"sound_rank": 193,
 "family": "Jazz, funk & soul · Hype",
-"shape_rank": 86,
+"shape_rank": 87,
 "looplab": "site/looplab/blue-hour-disco.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17163,9 +17163,9 @@
 0.8,
 0.03
 ],
-"sound_rank": 260,
+"sound_rank": 75,
 "family": "Electronic & dance · Hype",
-"shape_rank": 129,
+"shape_rank": 130,
 "looplab": "site/looplab/frozen-clock.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17260,9 +17260,9 @@
 1.0,
 0.51
 ],
-"sound_rank": 0,
+"sound_rank": 191,
 "family": "Jazz, funk & soul · Hype",
-"shape_rank": 72,
+"shape_rank": 73,
 "looplab": "site/looplab/escape-route.json",
 "src": "code/python/kpop_albums.py",
 "motif": [],
@@ -17353,9 +17353,9 @@
 0.95,
 0.45
 ],
-"sound_rank": 1,
+"sound_rank": 192,
 "family": "Jazz, funk & soul · Hype",
-"shape_rank": 73,
+"shape_rank": 74,
 "looplab": "site/looplab/thursday-s-child.json",
 "src": "code/python/kpop_albums.py",
 "motif": [],
@@ -17446,9 +17446,9 @@
 0.98,
 0.3
 ],
-"sound_rank": 52,
+"sound_rank": 242,
 "family": "World & folk · Chill",
-"shape_rank": 90,
+"shape_rank": 91,
 "looplab": "site/looplab/neverland-rush.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17544,9 +17544,9 @@
 0.45,
 0.01
 ],
-"sound_rank": 315,
+"sound_rank": 147,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 286,
+"shape_rank": 288,
 "looplab": "site/looplab/freefall-chase.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17643,9 +17643,9 @@
 0.91,
 0.08
 ],
-"sound_rank": 35,
+"sound_rank": 226,
 "family": "Pop · Emotional",
-"shape_rank": 85,
+"shape_rank": 86,
 "looplab": "site/looplab/tomorrow-again.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17742,9 +17742,9 @@
 0.57,
 0.02
 ],
-"sound_rank": 28,
+"sound_rank": 219,
 "family": "Pop · Emotional",
-"shape_rank": 290,
+"shape_rank": 292,
 "looplab": "site/looplab/moonward.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17838,9 +17838,9 @@
 0.93,
 0.33
 ],
-"sound_rank": 36,
+"sound_rank": 227,
 "family": "Pop · Emotional",
-"shape_rank": 82,
+"shape_rank": 83,
 "looplab": "site/looplab/strangers-together.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -17933,9 +17933,9 @@
 0.99,
 0.04
 ],
-"sound_rank": 3,
+"sound_rank": 194,
 "family": "Jazz, funk & soul · Hype",
-"shape_rank": 74,
+"shape_rank": 75,
 "looplab": "site/looplab/stillness-in-the-thorns.json",
 "src": "code/python/kpop_albums.py",
 "motif": [
@@ -18028,9 +18028,9 @@
 0.89,
 0.17
 ],
-"sound_rank": 289,
+"sound_rank": 130,
 "family": "Other · Happy",
-"shape_rank": 105,
+"shape_rank": 106,
 "looplab": "site/looplab/morse-code.json",
 "src": "code/python/words2.py",
 "motif": [],
@@ -18113,9 +18113,9 @@
 0.62,
 0.05
 ],
-"sound_rank": 55,
+"sound_rank": 245,
 "family": "Other · Chill",
-"shape_rank": 165,
+"shape_rank": 195,
 "looplab": "site/looplab/the-good-ol-days.json",
 "src": "code/python/words2.py",
 "motif": [],
@@ -18175,8 +18175,8 @@
 "similar": [
 "boundless-run",
 "nightcore-rush",
-"shock-n-awesome",
 "squeak-sprint",
+"shock-n-awesome",
 "frozen-clock",
 "iron-storm-breaks"
 ],
@@ -18207,9 +18207,9 @@
 0.37,
 0.05
 ],
-"sound_rank": 193,
+"sound_rank": 29,
 "family": "Electronic & dance · Hype",
-"shape_rank": 276,
+"shape_rank": 278,
 "looplab": "site/looplab/shred-line.json",
 "src": "code/python/sports.py",
 "motif": [],
@@ -18293,9 +18293,9 @@
 0.6,
 0.14
 ],
-"sound_rank": 92,
+"sound_rank": 282,
 "family": "Other · Chill",
-"shape_rank": 188,
+"shape_rank": 165,
 "looplab": "site/looplab/backyard-sun.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18383,9 +18383,9 @@
 0.71,
 0.16
 ],
-"sound_rank": 84,
+"sound_rank": 274,
 "family": "Other · Chill",
-"shape_rank": 166,
+"shape_rank": 143,
 "looplab": "site/looplab/peacefully-empty.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18469,9 +18469,9 @@
 0.72,
 0.16
 ],
-"sound_rank": 85,
+"sound_rank": 275,
 "family": "Other · Chill",
-"shape_rank": 183,
+"shape_rank": 160,
 "looplab": "site/looplab/stature.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18555,9 +18555,9 @@
 0.56,
 0.14
 ],
-"sound_rank": 93,
+"sound_rank": 283,
 "family": "Other · Chill",
-"shape_rank": 191,
+"shape_rank": 168,
 "looplab": "site/looplab/tar-heel-blue.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18645,9 +18645,9 @@
 0.76,
 0.17
 ],
-"sound_rank": 98,
+"sound_rank": 288,
 "family": "Other · Chill",
-"shape_rank": 185,
+"shape_rank": 162,
 "looplab": "site/looplab/fading-drops.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18726,9 +18726,9 @@
 0.58,
 0.12
 ],
-"sound_rank": 82,
+"sound_rank": 272,
 "family": "Other · Chill",
-"shape_rank": 187,
+"shape_rank": 164,
 "looplab": "site/looplab/dripping.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18816,9 +18816,9 @@
 0.8,
 0.19
 ],
-"sound_rank": 95,
+"sound_rank": 285,
 "family": "Other · Chill",
-"shape_rank": 168,
+"shape_rank": 145,
 "looplab": "site/looplab/light-rush.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18902,9 +18902,9 @@
 0.69,
 0.18
 ],
-"sound_rank": 87,
+"sound_rank": 277,
 "family": "Other · Chill",
-"shape_rank": 180,
+"shape_rank": 157,
 "looplab": "site/looplab/hibiscus.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -18992,9 +18992,9 @@
 0.7,
 0.17
 ],
-"sound_rank": 112,
+"sound_rank": 302,
 "family": "Other · Chill",
-"shape_rank": 158,
+"shape_rank": 188,
 "looplab": "site/looplab/neon-skyfall.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19086,9 +19086,9 @@
 0.7,
 0.2
 ],
-"sound_rank": 86,
+"sound_rank": 276,
 "family": "Other · Chill",
-"shape_rank": 181,
+"shape_rank": 158,
 "looplab": "site/looplab/five-rarities.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19167,9 +19167,9 @@
 0.56,
 0.18
 ],
-"sound_rank": 97,
+"sound_rank": 287,
 "family": "Other · Chill",
-"shape_rank": 179,
+"shape_rank": 156,
 "looplab": "site/looplab/window-to-the-harbor.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19257,9 +19257,9 @@
 0.8,
 0.22
 ],
-"sound_rank": 91,
+"sound_rank": 281,
 "family": "Other · Chill",
-"shape_rank": 169,
+"shape_rank": 146,
 "looplab": "site/looplab/summit-at-sunset.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19343,9 +19343,9 @@
 0.66,
 0.1
 ],
-"sound_rank": 89,
+"sound_rank": 279,
 "family": "Other · Chill",
-"shape_rank": 190,
+"shape_rank": 167,
 "looplab": "site/looplab/flags-at-the-rally.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19433,9 +19433,9 @@
 0.71,
 0.15
 ],
-"sound_rank": 113,
+"sound_rank": 303,
 "family": "Other · Chill",
-"shape_rank": 160,
+"shape_rank": 190,
 "looplab": "site/looplab/hydrangea.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19519,9 +19519,9 @@
 0.7,
 0.16
 ],
-"sound_rank": 88,
+"sound_rank": 278,
 "family": "Other · Chill",
-"shape_rank": 167,
+"shape_rank": 144,
 "looplab": "site/looplab/lakeside-from-above.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19609,9 +19609,9 @@
 0.68,
 0.13
 ],
-"sound_rank": 90,
+"sound_rank": 280,
 "family": "Other · Chill",
-"shape_rank": 186,
+"shape_rank": 163,
 "looplab": "site/looplab/tower-in-the-clouds.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19699,9 +19699,9 @@
 0.52,
 0.09
 ],
-"sound_rank": 83,
+"sound_rank": 273,
 "family": "Other · Chill",
-"shape_rank": 182,
+"shape_rank": 159,
 "looplab": "site/looplab/daisies-on-the-blue-bench.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19785,9 +19785,9 @@
 0.63,
 0.14
 ],
-"sound_rank": 99,
+"sound_rank": 289,
 "family": "Other · Chill",
-"shape_rank": 189,
+"shape_rank": 166,
 "looplab": "site/looplab/heavenly-hummus.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19879,9 +19879,9 @@
 0.48,
 0.05
 ],
-"sound_rank": 67,
+"sound_rank": 257,
 "family": "Other · Chill",
-"shape_rank": 312,
+"shape_rank": 315,
 "looplab": "site/looplab/under-the-lakeside-tree.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -19965,9 +19965,9 @@
 0.68,
 0.14
 ],
-"sound_rank": 100,
+"sound_rank": 290,
 "family": "Other · Chill",
-"shape_rank": 184,
+"shape_rank": 161,
 "looplab": "site/looplab/green-valley-dock.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -20055,9 +20055,9 @@
 0.59,
 0.13
 ],
-"sound_rank": 94,
+"sound_rank": 284,
 "family": "Other · Chill",
-"shape_rank": 192,
+"shape_rank": 169,
 "looplab": "site/looplab/mountain-lookout.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -20141,9 +20141,9 @@
 0.83,
 0.23
 ],
-"sound_rank": 76,
+"sound_rank": 266,
 "family": "Other · Chill",
-"shape_rank": 204,
+"shape_rank": 250,
 "looplab": "site/looplab/sky-sandwich.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -20234,9 +20234,9 @@
 0.92,
 0.5
 ],
-"sound_rank": 59,
+"sound_rank": 249,
 "family": "Other · Chill",
-"shape_rank": 207,
+"shape_rank": 197,
 "looplab": "site/looplab/dna-beta-globin.json",
 "src": "code/python/dna.py",
 "motif": [],
@@ -20328,9 +20328,9 @@
 0.66,
 0.02
 ],
-"sound_rank": 311,
+"sound_rank": 143,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 283,
+"shape_rank": 285,
 "looplab": "site/looplab/dits-royale.json",
 "src": "code/python/words2.py",
 "motif": [],
@@ -20395,8 +20395,8 @@
 "what-s-next",
 "iron-storm-rising",
 "infinite-series",
-"dna-breakcore-squared",
-"coral-glow"
+"echo-in-the-mirror",
+"dna-breakcore-squared"
 ],
 "versions": [],
 "arc": [
@@ -20417,9 +20417,9 @@
 0.9,
 0.23
 ],
-"sound_rank": 239,
+"sound_rank": 52,
 "family": "Electronic & dance · Hype",
-"shape_rank": 65,
+"shape_rank": 66,
 "looplab": "site/looplab/morse-catch.json",
 "src": "code/python/words2.py",
 "motif": [],
@@ -20511,9 +20511,9 @@
 0.53,
 0.04
 ],
-"sound_rank": 56,
+"sound_rank": 246,
 "family": "Other · Chill",
-"shape_rank": 284,
+"shape_rank": 286,
 "looplab": "site/looplab/purple-in-morse.json",
 "src": "code/python/words2.py",
 "motif": [],
@@ -20603,9 +20603,9 @@
 0.18,
 0.04
 ],
-"sound_rank": 332,
+"sound_rank": 173,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 14,
+"shape_rank": 15,
 "looplab": "site/looplab/silk-rotation.json",
 "src": "code/python/rlradio.py",
 "motif": [],
@@ -20696,9 +20696,9 @@
 1.0,
 0.4
 ],
-"sound_rank": 306,
+"sound_rank": 138,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 83,
+"shape_rank": 84,
 "looplab": "site/looplab/gamer-tags.json",
 "src": "code/python/words2.py",
 "motif": [
@@ -20791,9 +20791,9 @@
 0.93,
 0.44
 ],
-"sound_rank": 189,
+"sound_rank": 25,
 "family": "Electronic & dance · Hype",
-"shape_rank": 66,
+"shape_rank": 67,
 "looplab": "site/looplab/turbo-kickoff.json",
 "src": "code/python/rlradio.py",
 "motif": [],
@@ -20850,11 +20850,11 @@
 "thumb": "site/thumbs/demolition-line.jpg",
 "similar": [
 "turbo-hedgehog-step",
+"echo-in-the-mirror",
 "sky-piercing-promise",
+"static-heart",
 "boundless-run",
-"bass-quake",
-"overtime-run",
-"dna-breakcore-squared"
+"bass-quake"
 ],
 "shape": [
 "resistance",
@@ -20883,9 +20883,9 @@
 0.91,
 0.7
 ],
-"sound_rank": 221,
+"sound_rank": 65,
 "family": "Electronic & dance · Hype",
-"shape_rank": 140,
+"shape_rank": 141,
 "looplab": "site/looplab/demolition-line.json",
 "src": "code/python/rlradio.py",
 "motif": [],
@@ -20974,9 +20974,9 @@
 0.88,
 0.12
 ],
-"sound_rank": 227,
+"sound_rank": 92,
 "family": "Electronic & dance · Hype",
-"shape_rank": 347,
+"shape_rank": 351,
 "looplab": "site/looplab/overtime-run.json",
 "src": "code/python/rlradio.py",
 "motif": [],
@@ -21067,9 +21067,9 @@
 0.94,
 0.37
 ],
-"sound_rank": 323,
+"sound_rank": 164,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 222,
+"shape_rank": 212,
 "looplab": "site/looplab/ceiling-shot.json",
 "src": "code/python/rlradio.py",
 "motif": [],
@@ -21158,9 +21158,9 @@
 0.5,
 0.03
 ],
-"sound_rank": 285,
+"sound_rank": 126,
 "family": "Other · Happy",
-"shape_rank": 277,
+"shape_rank": 279,
 "looplab": "site/looplab/prime-time.json",
 "src": "code/python/math2.py",
 "motif": [],
@@ -21244,9 +21244,9 @@
 0.82,
 0.29
 ],
-"sound_rank": 96,
+"sound_rank": 286,
 "family": "Other · Chill",
-"shape_rank": 178,
+"shape_rank": 155,
 "looplab": "site/looplab/sun-on-the-water.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21325,9 +21325,9 @@
 0.74,
 0.22
 ],
-"sound_rank": 111,
+"sound_rank": 301,
 "family": "Other · Chill",
-"shape_rank": 163,
+"shape_rank": 193,
 "looplab": "site/looplab/waddle-warrior.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21419,9 +21419,9 @@
 0.76,
 0.25
 ],
-"sound_rank": 101,
+"sound_rank": 291,
 "family": "Other · Chill",
-"shape_rank": 152,
+"shape_rank": 182,
 "looplab": "site/looplab/brother-in-arms.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21505,9 +21505,9 @@
 0.85,
 0.22
 ],
-"sound_rank": 123,
+"sound_rank": 313,
 "family": "Other · Chill",
-"shape_rank": 153,
+"shape_rank": 183,
 "looplab": "site/looplab/mystical-mist.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21591,9 +21591,9 @@
 0.66,
 0.06
 ],
-"sound_rank": 57,
+"sound_rank": 247,
 "family": "Other · Chill",
-"shape_rank": 161,
+"shape_rank": 191,
 "looplab": "site/looplab/an-inside-look.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21681,9 +21681,9 @@
 0.83,
 0.26
 ],
-"sound_rank": 125,
+"sound_rank": 315,
 "family": "Other · Chill",
-"shape_rank": 146,
+"shape_rank": 176,
 "looplab": "site/looplab/downtown.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21767,9 +21767,9 @@
 0.81,
 0.33
 ],
-"sound_rank": 78,
+"sound_rank": 268,
 "family": "Other · Chill",
-"shape_rank": 144,
+"shape_rank": 174,
 "looplab": "site/looplab/top-of-the-run.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21857,9 +21857,9 @@
 0.84,
 0.2
 ],
-"sound_rank": 124,
+"sound_rank": 314,
 "family": "Other · Chill",
-"shape_rank": 201,
+"shape_rank": 247,
 "looplab": "site/looplab/moon-through-the-glass.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -21947,9 +21947,9 @@
 1.0,
 0.34
 ],
-"sound_rank": 58,
+"sound_rank": 248,
 "family": "Other · Chill",
-"shape_rank": 196,
+"shape_rank": 254,
 "looplab": "site/looplab/starfield.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22033,9 +22033,9 @@
 1.0,
 0.87
 ],
-"sound_rank": 80,
+"sound_rank": 270,
 "family": "Other · Chill",
-"shape_rank": 1,
+"shape_rank": 2,
 "looplab": "site/looplab/twilight-moon.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22119,9 +22119,9 @@
 0.86,
 0.27
 ],
-"sound_rank": 126,
+"sound_rank": 316,
 "family": "Other · Chill",
-"shape_rank": 149,
+"shape_rank": 179,
 "looplab": "site/looplab/shadow-on-the-blinds.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22205,9 +22205,9 @@
 0.93,
 0.26
 ],
-"sound_rank": 127,
+"sound_rank": 317,
 "family": "Other · Chill",
-"shape_rank": 205,
+"shape_rank": 251,
 "looplab": "site/looplab/a-helping-hand.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22291,9 +22291,9 @@
 0.87,
 0.3
 ],
-"sound_rank": 72,
+"sound_rank": 262,
 "family": "Other · Chill",
-"shape_rank": 202,
+"shape_rank": 248,
 "looplab": "site/looplab/cliffside-blooms.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22381,9 +22381,9 @@
 1.0,
 0.85
 ],
-"sound_rank": 73,
+"sound_rank": 263,
 "family": "Other · Chill",
-"shape_rank": 4,
+"shape_rank": 5,
 "looplab": "site/looplab/side-by-side-at-sunset.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22462,9 +22462,9 @@
 0.99,
 0.84
 ],
-"sound_rank": 120,
+"sound_rank": 310,
 "family": "Other · Chill",
-"shape_rank": 2,
+"shape_rank": 3,
 "looplab": "site/looplab/under-the-umbrella.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22548,9 +22548,9 @@
 0.91,
 0.31
 ],
-"sound_rank": 81,
+"sound_rank": 271,
 "family": "Other · Chill",
-"shape_rank": 38,
+"shape_rank": 39,
 "looplab": "site/looplab/flock-in-the-halo.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22638,9 +22638,9 @@
 0.82,
 0.09
 ],
-"sound_rank": 79,
+"sound_rank": 269,
 "family": "Other · Chill",
-"shape_rank": 107,
+"shape_rank": 108,
 "looplab": "site/looplab/palace-road.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22724,9 +22724,9 @@
 0.85,
 0.22
 ],
-"sound_rank": 121,
+"sound_rank": 311,
 "family": "Other · Chill",
-"shape_rank": 206,
+"shape_rank": 252,
 "looplab": "site/looplab/storm-over-the-peaks.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22781,8 +22781,8 @@
 "thumb": "site/thumbs/snowfall-on-the-slopes.jpg",
 "similar": [
 "sky-sandwich",
-"downtown",
 "twilight-moon",
+"downtown",
 "flock-in-the-halo",
 "light-rush",
 "window-to-the-harbor"
@@ -22814,9 +22814,9 @@
 1.0,
 0.39
 ],
-"sound_rank": 77,
+"sound_rank": 267,
 "family": "Other · Chill",
-"shape_rank": 199,
+"shape_rank": 245,
 "looplab": "site/looplab/snowfall-on-the-slopes.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22904,9 +22904,9 @@
 0.73,
 0.13
 ],
-"sound_rank": 122,
+"sound_rank": 312,
 "family": "Other · Chill",
-"shape_rank": 281,
+"shape_rank": 283,
 "looplab": "site/looplab/city-from-the-hill.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -22990,9 +22990,9 @@
 0.97,
 0.4
 ],
-"sound_rank": 74,
+"sound_rank": 264,
 "family": "Other · Chill",
-"shape_rank": 197,
+"shape_rank": 255,
 "looplab": "site/looplab/corner-view-at-sunset.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -23082,9 +23082,9 @@
 0.8,
 0.08
 ],
-"sound_rank": 132,
+"sound_rank": 322,
 "family": "Other · Chill",
-"shape_rank": 218,
+"shape_rank": 208,
 "looplab": "site/looplab/mountain.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23179,9 +23179,9 @@
 0.51,
 0.05
 ],
-"sound_rank": 136,
+"sound_rank": 326,
 "family": "Other · Chill",
-"shape_rank": 295,
+"shape_rank": 297,
 "looplab": "site/looplab/volcano.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -23271,9 +23271,9 @@
 0.5,
 0.04
 ],
-"sound_rank": 133,
+"sound_rank": 323,
 "family": "Other · Chill",
-"shape_rank": 296,
+"shape_rank": 298,
 "looplab": "site/looplab/canyon.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23368,9 +23368,9 @@
 0.8,
 0.19
 ],
-"sound_rank": 134,
+"sound_rank": 324,
 "family": "Other · Chill",
-"shape_rank": 220,
+"shape_rank": 210,
 "looplab": "site/looplab/desert.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23460,9 +23460,9 @@
 0.74,
 0.07
 ],
-"sound_rank": 65,
+"sound_rank": 255,
 "family": "Other · Chill",
-"shape_rank": 265,
+"shape_rank": 267,
 "looplab": "site/looplab/glacier.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23557,9 +23557,9 @@
 0.97,
 0.3
 ],
-"sound_rank": 42,
+"sound_rank": 232,
 "family": "World & folk · Chill",
-"shape_rank": 232,
+"shape_rank": 222,
 "looplab": "site/looplab/island.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23625,7 +23625,7 @@
 "a-helping-hand",
 "piano-in-the-rain",
 "neptune",
-"breeze-in-the-alley"
+"tidal-clock"
 ],
 "shape": [
 "floral-metro",
@@ -23654,9 +23654,9 @@
 0.88,
 0.22
 ],
-"sound_rank": 140,
+"sound_rank": 330,
 "family": "Piano · Chill",
-"shape_rank": 251,
+"shape_rank": 241,
 "looplab": "site/looplab/ocean.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23748,9 +23748,9 @@
 0.49,
 0.04
 ],
-"sound_rank": 49,
+"sound_rank": 239,
 "family": "World & folk · Chill",
-"shape_rank": 297,
+"shape_rank": 299,
 "looplab": "site/looplab/river.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -23844,9 +23844,9 @@
 0.69,
 0.08
 ],
-"sound_rank": 141,
+"sound_rank": 331,
 "family": "Piano · Chill",
-"shape_rank": 266,
+"shape_rank": 268,
 "looplab": "site/looplab/lake.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -23937,9 +23937,9 @@
 0.98,
 0.81
 ],
-"sound_rank": 248,
+"sound_rank": 61,
 "family": "Electronic & dance · Hype",
-"shape_rank": 7,
+"shape_rank": 8,
 "looplab": "site/looplab/waterfall.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -24021,9 +24021,9 @@
 0.95,
 0.29
 ],
-"sound_rank": 50,
+"sound_rank": 240,
 "family": "World & folk · Chill",
-"shape_rank": 252,
+"shape_rank": 242,
 "looplab": "site/looplab/coral-reef.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24118,9 +24118,9 @@
 0.99,
 0.2
 ],
-"sound_rank": 346,
+"sound_rank": 186,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 221,
+"shape_rank": 211,
 "looplab": "site/looplab/deep-trench.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -24210,9 +24210,9 @@
 0.62,
 0.05
 ],
-"sound_rank": 199,
+"sound_rank": 103,
 "family": "Electronic & dance · Hype",
-"shape_rank": 324,
+"shape_rank": 327,
 "looplab": "site/looplab/frutiger-aero.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24273,8 +24273,8 @@
 "similar": [
 "aurora",
 "river",
-"uranus",
 "island-time",
+"uranus",
 "nebula",
 "daisies-on-the-blue-bench"
 ],
@@ -24305,9 +24305,9 @@
 0.76,
 0.16
 ],
-"sound_rank": 47,
+"sound_rank": 237,
 "family": "World & folk · Chill",
-"shape_rank": 141,
+"shape_rank": 142,
 "looplab": "site/looplab/frutiger-eco.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24404,9 +24404,9 @@
 0.17,
 0.02
 ],
-"sound_rank": 129,
+"sound_rank": 319,
 "family": "Other · Chill",
-"shape_rank": 310,
+"shape_rank": 313,
 "looplab": "site/looplab/helvetica-aqua.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24504,9 +24504,9 @@
 0.8,
 0.18
 ],
-"sound_rank": 340,
-"family": "Hip-hop & trap · Chill",
-"shape_rank": 173,
+"sound_rank": 157,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 150,
 "looplab": "site/looplab/dark-aero.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24597,9 +24597,9 @@
 0.61,
 0.06
 ],
-"sound_rank": 63,
+"sound_rank": 253,
 "family": "Other · Chill",
-"shape_rank": 264,
+"shape_rank": 266,
 "looplab": "site/looplab/technozen.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -24690,9 +24690,9 @@
 0.85,
 0.08
 ],
-"sound_rank": 250,
+"sound_rank": 63,
 "family": "Electronic & dance · Hype",
-"shape_rank": 339,
+"shape_rank": 343,
 "looplab": "site/looplab/mercury.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24784,9 +24784,9 @@
 0.96,
 0.72
 ],
-"sound_rank": 249,
+"sound_rank": 62,
 "family": "Electronic & dance · Hype",
-"shape_rank": 42,
+"shape_rank": 43,
 "looplab": "site/looplab/venus.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -24872,9 +24872,9 @@
 0.26,
 0.02
 ],
-"sound_rank": 135,
+"sound_rank": 325,
 "family": "Other · Chill",
-"shape_rank": 318,
+"shape_rank": 321,
 "looplab": "site/looplab/earth.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -24939,8 +24939,8 @@
 "venus",
 "stadium-highlands",
 "resistance",
-"space-station",
-"march-of-seven"
+"march-of-seven",
+"space-station"
 ],
 "shape": [
 "ceiling-shot",
@@ -24969,9 +24969,9 @@
 0.97,
 0.32
 ],
-"sound_rank": 216,
+"sound_rank": 41,
 "family": "Electronic & dance · Hype",
-"shape_rank": 223,
+"shape_rank": 213,
 "looplab": "site/looplab/mars.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25065,9 +25065,9 @@
 0.22,
 0.03
 ],
-"sound_rank": 4,
+"sound_rank": 195,
 "family": "Other · Epic",
-"shape_rank": 307,
+"shape_rank": 309,
 "looplab": "site/looplab/jupiter.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25159,9 +25159,9 @@
 0.53,
 0.07
 ],
-"sound_rank": 130,
+"sound_rank": 320,
 "family": "Other · Chill",
-"shape_rank": 294,
+"shape_rank": 296,
 "looplab": "site/looplab/saturn.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25251,9 +25251,9 @@
 0.73,
 0.16
 ],
-"sound_rank": 64,
+"sound_rank": 254,
 "family": "Other · Chill",
-"shape_rank": 258,
+"shape_rank": 260,
 "looplab": "site/looplab/uranus.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25348,9 +25348,9 @@
 0.87,
 0.36
 ],
-"sound_rank": 131,
+"sound_rank": 321,
 "family": "Other · Chill",
-"shape_rank": 175,
+"shape_rank": 152,
 "looplab": "site/looplab/neptune.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25445,9 +25445,9 @@
 0.69,
 0.1
 ],
-"sound_rank": 344,
+"sound_rank": 184,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 215,
+"shape_rank": 205,
 "looplab": "site/looplab/black-hole.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25539,9 +25539,9 @@
 0.75,
 0.17
 ],
-"sound_rank": 66,
+"sound_rank": 256,
 "family": "Other · Chill",
-"shape_rank": 259,
+"shape_rank": 261,
 "looplab": "site/looplab/nebula.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25636,9 +25636,9 @@
 0.37,
 0.02
 ],
-"sound_rank": 138,
+"sound_rank": 328,
 "family": "Other · Chill",
-"shape_rank": 293,
+"shape_rank": 295,
 "looplab": "site/looplab/supernova.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25729,9 +25729,9 @@
 0.59,
 0.05
 ],
-"sound_rank": 343,
+"sound_rank": 183,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 331,
+"shape_rank": 334,
 "looplab": "site/looplab/pulsar.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25827,9 +25827,9 @@
 0.78,
 0.07
 ],
-"sound_rank": 251,
+"sound_rank": 64,
 "family": "Electronic & dance · Hype",
-"shape_rank": 340,
+"shape_rank": 344,
 "looplab": "site/looplab/comet.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -25928,9 +25928,9 @@
 0.4,
 0.04
 ],
-"sound_rank": 347,
+"sound_rank": 187,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 300,
+"shape_rank": 302,
 "looplab": "site/looplab/docking-spin.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -26020,9 +26020,9 @@
 0.78,
 0.08
 ],
-"sound_rank": 223,
+"sound_rank": 88,
 "family": "Electronic & dance · Hype",
-"shape_rank": 209,
+"shape_rank": 199,
 "looplab": "site/looplab/aerial-boost.json",
 "src": "code/python/rlradio.py",
 "motif": [
@@ -26110,9 +26110,9 @@
 1.0,
 0.26
 ],
-"sound_rank": 128,
+"sound_rank": 318,
 "family": "Other · Chill",
-"shape_rank": 200,
+"shape_rank": 246,
 "looplab": "site/looplab/moonlit-window.json",
 "src": "code/python/pictures.py",
 "motif": [],
@@ -26194,9 +26194,9 @@
 0.53,
 0.04
 ],
-"sound_rank": 139,
+"sound_rank": 329,
 "family": "Other · Chill",
-"shape_rank": 325,
+"shape_rank": 328,
 "looplab": "site/looplab/frutiger-aurora.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26285,9 +26285,9 @@
 0.99,
 0.35
 ],
-"sound_rank": 246,
+"sound_rank": 59,
 "family": "Electronic & dance · Hype",
-"shape_rank": 250,
+"shape_rank": 240,
 "looplab": "site/looplab/space-station.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26384,9 +26384,9 @@
 0.64,
 0.04
 ],
-"sound_rank": 48,
+"sound_rank": 238,
 "family": "World & folk · Chill",
-"shape_rank": 270,
+"shape_rank": 272,
 "looplab": "site/looplab/aurora.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26470,9 +26470,9 @@
 0.45,
 0.02
 ],
-"sound_rank": 348,
+"sound_rank": 188,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 298,
+"shape_rank": 300,
 "looplab": "site/looplab/spacewalk-taps.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -26551,9 +26551,9 @@
 0.12,
 0.01
 ],
-"sound_rank": 345,
+"sound_rank": 185,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 12,
+"shape_rank": 13,
 "looplab": "site/looplab/the-last-event.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26640,9 +26640,9 @@
 0.45,
 0.13
 ],
-"sound_rank": 60,
+"sound_rank": 250,
 "family": "Other · Chill",
-"shape_rank": 291,
+"shape_rank": 293,
 "looplab": "site/looplab/tidal-clock.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26733,9 +26733,9 @@
 0.65,
 0.05
 ],
-"sound_rank": 61,
+"sound_rank": 251,
 "family": "Other · Chill",
-"shape_rank": 278,
+"shape_rank": 280,
 "looplab": "site/looplab/rolling-hours.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26835,9 +26835,9 @@
 0.93,
 0.18
 ],
-"sound_rank": 203,
+"sound_rank": 107,
 "family": "Electronic & dance · Hype",
-"shape_rank": 230,
+"shape_rank": 220,
 "looplab": "site/looplab/piano-in-the-rain.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -26926,9 +26926,9 @@
 0.64,
 0.04
 ],
-"sound_rank": 75,
+"sound_rank": 265,
 "family": "Other · Chill",
-"shape_rank": 280,
+"shape_rank": 282,
 "looplab": "site/looplab/orbit-for-two.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27018,9 +27018,9 @@
 0.47,
 0.09
 ],
-"sound_rank": 272,
+"sound_rank": 113,
 "family": "Other · Chill",
-"shape_rank": 335,
+"shape_rank": 338,
 "looplab": "site/looplab/seafoam-signal.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27112,9 +27112,9 @@
 0.98,
 0.64
 ],
-"sound_rank": 237,
+"sound_rank": 50,
 "family": "Electronic & dance · Hype",
-"shape_rank": 170,
+"shape_rank": 147,
 "looplab": "site/looplab/pixel-dreams-drop.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27209,9 +27209,9 @@
 0.98,
 0.24
 ],
-"sound_rank": 278,
+"sound_rank": 119,
 "family": "Other · Happy",
-"shape_rank": 233,
+"shape_rank": 223,
 "looplab": "site/looplab/first-steps.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27308,9 +27308,9 @@
 0.91,
 0.1
 ],
-"sound_rank": 275,
+"sound_rank": 116,
 "family": "Other · Chill",
-"shape_rank": 242,
+"shape_rank": 232,
 "looplab": "site/looplab/fort-knights.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27401,9 +27401,9 @@
 0.17,
 0.02
 ],
-"sound_rank": 137,
+"sound_rank": 327,
 "family": "Other · Chill",
-"shape_rank": 308,
+"shape_rank": 310,
 "looplab": "site/looplab/meteor-strike.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27497,9 +27497,9 @@
 0.75,
 0.15
 ],
-"sound_rank": 243,
+"sound_rank": 56,
 "family": "Electronic & dance · Hype",
-"shape_rank": 211,
+"shape_rank": 201,
 "looplab": "site/looplab/brace-for-impact.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27585,9 +27585,9 @@
 0.97,
 0.68
 ],
-"sound_rank": 46,
+"sound_rank": 236,
 "family": "World & folk · Chill",
-"shape_rank": 193,
+"shape_rank": 170,
 "looplab": "site/looplab/worlds-collide.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27683,9 +27683,9 @@
 0.78,
 0.08
 ],
-"sound_rank": 350,
+"sound_rank": 190,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 210,
+"shape_rank": 200,
 "looplab": "site/looplab/darkness-rises.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27778,9 +27778,9 @@
 0.88,
 0.06
 ],
-"sound_rank": 287,
+"sound_rank": 128,
 "family": "Other · Happy",
-"shape_rank": 234,
+"shape_rank": 224,
 "looplab": "site/looplab/you-better-watch-out.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27871,9 +27871,9 @@
 0.4,
 0.02
 ],
-"sound_rank": 181,
+"sound_rank": 17,
 "family": "World & folk · Happy",
-"shape_rank": 321,
+"shape_rank": 324,
 "looplab": "site/looplab/x-marks-the-spot.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -27937,11 +27937,11 @@
 "thumb": "site/thumbs/the-future-is-yours.jpg",
 "similar": [
 "pacific-break",
+"silly-trio",
 "splash-cartridge",
 "glitter-halo",
 "arcade-sunrise",
-"frutiger-aero",
-"mega"
+"frutiger-aero"
 ],
 "shape": [
 "darkness-rises",
@@ -27970,9 +27970,9 @@
 0.75,
 0.17
 ],
-"sound_rank": 200,
+"sound_rank": 104,
 "family": "Electronic & dance · Hype",
-"shape_rank": 208,
+"shape_rank": 198,
 "looplab": "site/looplab/the-future-is-yours.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -28063,9 +28063,9 @@
 0.33,
 0.04
 ],
-"sound_rank": 188,
+"sound_rank": 24,
 "family": "Electronic & dance · Hype",
-"shape_rank": 303,
+"shape_rank": 305,
 "looplab": "site/looplab/out-of-time.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28154,9 +28154,9 @@
 0.97,
 0.23
 ],
-"sound_rank": 186,
+"sound_rank": 22,
 "family": "World & folk · Happy",
-"shape_rank": 224,
+"shape_rank": 214,
 "looplab": "site/looplab/new-world.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28254,9 +28254,9 @@
 0.89,
 0.1
 ],
-"sound_rank": 158,
+"sound_rank": 348,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 240,
+"shape_rank": 230,
 "looplab": "site/looplab/top-secret.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -28341,9 +28341,9 @@
 0.6,
 0.03
 ],
-"sound_rank": 274,
+"sound_rank": 115,
 "family": "Other · Chill",
-"shape_rank": 217,
+"shape_rank": 207,
 "looplab": "site/looplab/splash-down.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -28401,8 +28401,8 @@
 "jupiter",
 "galactic-battle",
 "homebase-rising",
-"stadium-highlands",
-"golden-hour-groove"
+"golden-hour-groove",
+"stadium-highlands"
 ],
 "shape": [
 "absolute-doom",
@@ -28431,9 +28431,9 @@
 0.16,
 0.02
 ],
-"sound_rank": 5,
+"sound_rank": 196,
 "family": "Other · Epic",
-"shape_rank": 305,
+"shape_rank": 307,
 "looplab": "site/looplab/nexus-war.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28528,9 +28528,9 @@
 0.95,
 0.8
 ],
-"sound_rank": 280,
+"sound_rank": 121,
 "family": "Other · Happy",
-"shape_rank": 348,
+"shape_rank": 352,
 "looplab": "site/looplab/zero-point.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -28619,9 +28619,9 @@
 0.96,
 0.38
 ],
-"sound_rank": 276,
+"sound_rank": 117,
 "family": "Other · Chill",
-"shape_rank": 244,
+"shape_rank": 234,
 "looplab": "site/looplab/primal.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -28710,9 +28710,9 @@
 0.94,
 0.11
 ],
-"sound_rank": 328,
+"sound_rank": 169,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 243,
+"shape_rank": 233,
 "looplab": "site/looplab/invasion.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28805,9 +28805,9 @@
 0.78,
 0.16
 ],
-"sound_rank": 195,
+"sound_rank": 33,
 "family": "Electronic & dance · Hype",
-"shape_rank": 212,
+"shape_rank": 202,
 "looplab": "site/looplab/flipped.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28898,9 +28898,9 @@
 0.96,
 0.79
 ],
-"sound_rank": 180,
+"sound_rank": 16,
 "family": "World & folk · Happy",
-"shape_rank": 228,
+"shape_rank": 218,
 "looplab": "site/looplab/resistance.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -28999,9 +28999,9 @@
 1.0,
 0.26
 ],
-"sound_rank": 208,
+"sound_rank": 112,
 "family": "Electronic & dance · Hype",
-"shape_rank": 248,
+"shape_rank": 238,
 "looplab": "site/looplab/vibin.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29098,9 +29098,9 @@
 0.93,
 0.12
 ],
-"sound_rank": 198,
+"sound_rank": 102,
 "family": "Electronic & dance · Hype",
-"shape_rank": 245,
+"shape_rank": 235,
 "looplab": "site/looplab/paradise.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29188,9 +29188,9 @@
 0.59,
 0.04
 ],
-"sound_rank": 43,
+"sound_rank": 233,
 "family": "World & folk · Chill",
-"shape_rank": 311,
+"shape_rank": 314,
 "looplab": "site/looplab/a-new-beginning.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29286,9 +29286,9 @@
 0.5,
 0.11
 ],
-"sound_rank": 226,
+"sound_rank": 91,
 "family": "Electronic & dance · Hype",
-"shape_rank": 320,
+"shape_rank": 323,
 "looplab": "site/looplab/mega.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29378,9 +29378,9 @@
 0.91,
 0.78
 ],
-"sound_rank": 39,
+"sound_rank": 229,
 "family": "World & folk · Chill",
-"shape_rank": 194,
+"shape_rank": 171,
 "looplab": "site/looplab/wilds.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29477,9 +29477,9 @@
 0.98,
 0.38
 ],
-"sound_rank": 206,
+"sound_rank": 110,
 "family": "Electronic & dance · Hype",
-"shape_rank": 249,
+"shape_rank": 239,
 "looplab": "site/looplab/last-resort.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29575,9 +29575,9 @@
 0.84,
 0.08
 ],
-"sound_rank": 279,
+"sound_rank": 120,
 "family": "Other · Happy",
-"shape_rank": 239,
+"shape_rank": 229,
 "looplab": "site/looplab/og.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29664,9 +29664,9 @@
 0.37,
 0.02
 ],
-"sound_rank": 327,
+"sound_rank": 168,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 322,
+"shape_rank": 325,
 "looplab": "site/looplab/underground.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29762,9 +29762,9 @@
 0.84,
 0.04
 ],
-"sound_rank": 277,
+"sound_rank": 118,
 "family": "Other · Chill",
-"shape_rank": 213,
+"shape_rank": 203,
 "looplab": "site/looplab/myths-mortals.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -29854,9 +29854,9 @@
 0.14,
 0.02
 ],
-"sound_rank": 6,
+"sound_rank": 197,
 "family": "Other · Epic",
-"shape_rank": 306,
+"shape_rank": 308,
 "looplab": "site/looplab/absolute-doom.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -29952,9 +29952,9 @@
 0.9,
 0.12
 ],
-"sound_rank": 331,
+"sound_rank": 172,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 241,
+"shape_rank": 231,
 "looplab": "site/looplab/remix.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30046,9 +30046,9 @@
 0.65,
 0.05
 ],
-"sound_rank": 44,
+"sound_rank": 234,
 "family": "World & folk · Chill",
-"shape_rank": 171,
+"shape_rank": 148,
 "looplab": "site/looplab/hunters.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -30137,9 +30137,9 @@
 0.83,
 0.19
 ],
-"sound_rank": 159,
+"sound_rank": 349,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 174,
+"shape_rank": 151,
 "looplab": "site/looplab/lawless.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30224,9 +30224,9 @@
 0.97,
 0.7
 ],
-"sound_rank": 218,
+"sound_rank": 43,
 "family": "Electronic & dance · Hype",
-"shape_rank": 349,
+"shape_rank": 353,
 "looplab": "site/looplab/galactic-battle.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30321,9 +30321,9 @@
 0.96,
 0.1
 ],
-"sound_rank": 252,
+"sound_rank": 67,
 "family": "Electronic & dance · Hype",
-"shape_rank": 235,
+"shape_rank": 225,
 "looplab": "site/looplab/super.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30418,9 +30418,9 @@
 0.38,
 0.03
 ],
-"sound_rank": 154,
+"sound_rank": 344,
 "family": "Jazz, funk & soul · Chill",
-"shape_rank": 313,
+"shape_rank": 316,
 "looplab": "site/looplab/springfield.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30514,9 +30514,9 @@
 0.85,
 0.2
 ],
-"sound_rank": 201,
+"sound_rank": 105,
 "family": "Electronic & dance · Hype",
-"shape_rank": 214,
+"shape_rank": 204,
 "looplab": "site/looplab/pacific-break.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30608,9 +30608,9 @@
 0.99,
 0.69
 ],
-"sound_rank": 244,
+"sound_rank": 57,
 "family": "Electronic & dance · Hype",
-"shape_rank": 336,
+"shape_rank": 339,
 "looplab": "site/looplab/showdown.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30707,9 +30707,9 @@
 0.9,
 0.09
 ],
-"sound_rank": 229,
+"sound_rank": 94,
 "family": "Electronic & dance · Hype",
-"shape_rank": 236,
+"shape_rank": 226,
 "looplab": "site/looplab/runners.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30806,9 +30806,9 @@
 0.9,
 0.12
 ],
-"sound_rank": 240,
+"sound_rank": 53,
 "family": "Electronic & dance · Hype",
-"shape_rank": 238,
+"shape_rank": 228,
 "looplab": "site/looplab/override.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30899,9 +30899,9 @@
 0.98,
 0.13
 ],
-"sound_rank": 182,
+"sound_rank": 18,
 "family": "World & folk · Happy",
-"shape_rank": 231,
+"shape_rank": 221,
 "looplab": "site/looplab/treasure-hunters.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -30997,9 +30997,9 @@
 1.0,
 0.24
 ],
-"sound_rank": 241,
+"sound_rank": 54,
 "family": "Electronic & dance · Hype",
-"shape_rank": 225,
+"shape_rank": 215,
 "looplab": "site/looplab/frutiger-metro.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31055,8 +31055,8 @@
 "side-by-side-at-sunset",
 "city-from-the-hill",
 "coral-glow",
-"waterfall",
-"frutiger-aurora"
+"frutiger-aurora",
+"waterfall"
 ],
 "shape": [
 "super",
@@ -31085,9 +31085,9 @@
 0.99,
 0.18
 ],
-"sound_rank": 119,
+"sound_rank": 309,
 "family": "Other · Chill",
-"shape_rank": 253,
+"shape_rank": 243,
 "looplab": "site/looplab/floral-metro.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31186,9 +31186,9 @@
 0.09,
 0.01
 ],
-"sound_rank": 142,
+"sound_rank": 332,
 "family": "Piano · Chill",
-"shape_rank": 272,
+"shape_rank": 274,
 "looplab": "site/looplab/cornfield-drive.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -31276,9 +31276,9 @@
 0.18,
 0.02
 ],
-"sound_rank": 17,
+"sound_rank": 208,
 "family": "Breakcore · Happy",
-"shape_rank": 302,
+"shape_rank": 304,
 "looplab": "site/looplab/dark-fountain.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31341,8 +31341,8 @@
 "thumb": "site/thumbs/coral-glow.jpg",
 "similar": [
 "floral-metro",
-"side-by-side-at-sunset",
 "under-the-umbrella",
+"side-by-side-at-sunset",
 "city-from-the-hill",
 "venus",
 "seafoam-signal"
@@ -31374,9 +31374,9 @@
 0.83,
 0.08
 ],
-"sound_rank": 273,
+"sound_rank": 114,
 "family": "Other · Chill",
-"shape_rank": 203,
+"shape_rank": 249,
 "looplab": "site/looplab/coral-glow.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31467,9 +31467,9 @@
 0.47,
 0.03
 ],
-"sound_rank": 224,
+"sound_rank": 89,
 "family": "Electronic & dance · Hype",
-"shape_rank": 323,
+"shape_rank": 326,
 "looplab": "site/looplab/lucid-drift.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31566,9 +31566,9 @@
 0.93,
 0.25
 ],
-"sound_rank": 261,
+"sound_rank": 76,
 "family": "Electronic & dance · Hype",
-"shape_rank": 226,
+"shape_rank": 216,
 "looplab": "site/looplab/splash-cartridge.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31666,9 +31666,9 @@
 1.0,
 0.14
 ],
-"sound_rank": 262,
+"sound_rank": 77,
 "family": "Electronic & dance · Hype",
-"shape_rank": 246,
+"shape_rank": 236,
 "looplab": "site/looplab/arcade-sunrise.json",
 "src": "code/python/styles4.py",
 "motif": [],
@@ -31757,9 +31757,9 @@
 0.92,
 0.81
 ],
-"sound_rank": 281,
+"sound_rank": 122,
 "family": "Other · Happy",
-"shape_rank": 39,
+"shape_rank": 40,
 "looplab": "site/looplab/cubed.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31844,9 +31844,9 @@
 0.93,
 0.68
 ],
-"sound_rank": 242,
+"sound_rank": 55,
 "family": "Electronic & dance · Hype",
-"shape_rank": 350,
+"shape_rank": 354,
 "looplab": "site/looplab/wrecked.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -31943,9 +31943,9 @@
 0.9,
 0.11
 ],
-"sound_rank": 259,
+"sound_rank": 74,
 "family": "Electronic & dance · Hype",
-"shape_rank": 237,
+"shape_rank": 227,
 "looplab": "site/looplab/shock-n-awesome.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32017,12 +32017,12 @@
 "heatwave-arcade"
 ],
 "shape": [
+"silly-trio",
 "mercury",
 "overtime-run",
 "comet",
 "drop-in-daily-match",
-"daily-poke-catch-route",
-"daily-poke-catch-mythic-battle"
+"daily-poke-catch-route"
 ],
 "versions": [],
 "arc": [
@@ -32043,7 +32043,7 @@
 0.71,
 0.5
 ],
-"sound_rank": 222,
+"sound_rank": 87,
 "family": "Electronic & dance · Hype",
 "shape_rank": 0,
 "looplab": "site/looplab/glitter-halo.json",
@@ -32110,11 +32110,11 @@
 "thumb": "site/thumbs/dna-breakcore-squared.jpg",
 "similar": [
 "breakcore-cubed",
+"static-heart",
 "breakcore-squared",
 "heatwave-arcade",
-"lightning-over-the-city",
 "sky-piercing-breaks",
-"infinite-series-breaks"
+"lightning-over-the-city"
 ],
 "shape": [
 "lime-green-breaks",
@@ -32143,9 +32143,9 @@
 0.71,
 0.24
 ],
-"sound_rank": 178,
+"sound_rank": 9,
 "family": "Breakcore · Hype",
-"shape_rank": 263,
+"shape_rank": 265,
 "looplab": "site/looplab/dna-breakcore-squared.json",
 "src": "code/python/dna_bc_song.py",
 "motif": [],
@@ -32234,9 +32234,9 @@
 0.93,
 0.21
 ],
-"sound_rank": 253,
+"sound_rank": 68,
 "family": "Electronic & dance · Hype",
-"shape_rank": 227,
+"shape_rank": 217,
 "looplab": "site/looplab/turbo-hedgehog-step.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32339,9 +32339,9 @@
 0.98,
 0.25
 ],
-"sound_rank": 256,
+"sound_rank": 71,
 "family": "Electronic & dance · Hype",
-"shape_rank": 247,
+"shape_rank": 237,
 "looplab": "site/looplab/anime-boss-battle.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32429,9 +32429,9 @@
 0.99,
 0.8
 ],
-"sound_rank": 322,
+"sound_rank": 163,
 "family": "Hip-hop & trap · Chill",
-"shape_rank": 40,
+"shape_rank": 41,
 "looplab": "site/looplab/cyberpunk-alt-score.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32529,9 +32529,9 @@
 0.54,
 0.04
 ],
-"sound_rank": 29,
+"sound_rank": 220,
 "family": "Pop · Emotional",
-"shape_rank": 332,
+"shape_rank": 335,
 "looplab": "site/looplab/year-in-pastel.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32630,9 +32630,9 @@
 0.41,
 0.03
 ],
-"sound_rank": 30,
+"sound_rank": 221,
 "family": "Pop · Emotional",
-"shape_rank": 333,
+"shape_rank": 336,
 "looplab": "site/looplab/starlight-fireflies-electro.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32732,9 +32732,9 @@
 0.49,
 0.03
 ],
-"sound_rank": 308,
+"sound_rank": 140,
 "family": "Hip-hop & trap · Hype",
-"shape_rank": 316,
+"shape_rank": 319,
 "looplab": "site/looplab/arena-hype-anthem.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32833,9 +32833,9 @@
 0.93,
 0.2
 ],
-"sound_rank": 26,
+"sound_rank": 217,
 "family": "Pop · Emotional",
-"shape_rank": 195,
+"shape_rank": 196,
 "looplab": "site/looplab/shuffle-all.json",
 "src": "code/python/styles4.py",
 "motif": [
@@ -32849,6 +32849,377 @@
 "motif_rank": 21,
 "motif_fam": "Cyberpunk Alt-Score family (7 songs)",
 "motif_ll": "site/looplab/motifs/cyberpunk-alt-score.json",
+"added": "2026-12-16"
+},
+{
+"id": "sunset-signal",
+"title": "Sunset Signal",
+"file": "songs/youtube/Sunset Signal.mp3",
+"video": "videos/YouTube - Sunset Signal.mp4",
+"card": "cards/YouTube - Sunset Signal.png",
+"tempo": 104,
+"style": "vocal (Kasane Teto UTAU)",
+"feel": "Mid-tempo city pop sung by Kasane Teto (UTAU voicebank): walking home at sunset when a call comes in, \"your voice reaches me, even from far away\". Original lyrics; the voice is rendered from her voicebank with code (no AI)",
+"good": "Chill clips, montages",
+"colors": [
+"#2a0b0b",
+"#ff8a3d",
+"#ffffff",
+"#150505",
+"#ffd23f"
+],
+"order": 352,
+"groups": [],
+"genres": [
+"Pop"
+],
+"moods": [
+"Chill"
+],
+"duration": 122.1,
+"loop": [
+27.6923,
+92.3077
+],
+"loops": [
+[
+73.846,
+92.308
+],
+[
+30.0,
+94.615
+],
+[
+30.0,
+76.154
+]
+],
+"bar": 2.3077,
+"energy": 0.809,
+"thumb": "site/thumbs/sunset-signal.jpg",
+"similar": [
+"sunday-stroll",
+"drop-in-daily-lobby",
+"daily-poke-catch-town",
+"life-goes-slow",
+"frost-crystals",
+"blooming-away"
+],
+"shape": [
+"koi-pond",
+"the-future-is-yours",
+"brace-for-impact",
+"myths-mortals",
+"flipped",
+"darkness-rises"
+],
+"versions": [],
+"arc": [
+0.62,
+0.85,
+0.93,
+0.91,
+0.89,
+0.95,
+0.62,
+0.87,
+0.95,
+1.0,
+0.9,
+0.96,
+0.94,
+0.87,
+0.65,
+0.04
+],
+"sound_rank": 158,
+"family": "Chiptune & retro · Chill",
+"shape_rank": 173,
+"looplab": "site/looplab/sunset-signal.json",
+"src": "code/python/vocal_songs.py",
+"motif": [],
+"motif_rank": 344,
+"added": "2026-12-16"
+},
+{
+"id": "static-heart",
+"title": "Static Heart",
+"file": "songs/youtube/Static Heart.mp3",
+"video": "videos/YouTube - Static Heart.mp4",
+"card": "cards/YouTube - Static Heart.png",
+"tempo": 180,
+"style": "vocal (Kasane Teto UTAU)",
+"feel": "Vocaloid breakcore sung by Kasane Teto (UTAU voicebank): chopped breaks, a countdown into the drop, and the whole song stutters, goes 8-bit and tape-stops along with her voice. Original lyrics",
+"good": "Intense montages, hype clips",
+"colors": [
+"#05050a",
+"#3a0b5a",
+"#ff2bd6",
+"#020205",
+"#2bffd6"
+],
+"order": 353,
+"groups": [
+"Breakcore"
+],
+"genres": [
+"Breakcore"
+],
+"moods": [
+"Hype"
+],
+"duration": 69.6,
+"loop": [
+16.0,
+58.6668
+],
+"loops": [
+[
+22.667,
+54.667
+],
+[
+16.0,
+48.0
+],
+[
+48.0,
+58.667
+]
+],
+"bar": 1.3333,
+"energy": 0.88,
+"thumb": "site/thumbs/static-heart.jpg",
+"similar": [
+"dna-breakcore-squared",
+"breakcore-cubed",
+"lightning-over-the-city",
+"breakcore-squared",
+"off-the-lines-breaks",
+"iron-storm-breaks"
+],
+"shape": [
+"pixel-dreams-drop",
+"peacefully-empty",
+"moonlit-window",
+"lakeside-from-above",
+"stillness-in-the-thorns",
+"zero-point"
+],
+"versions": [],
+"arc": [
+0.82,
+0.82,
+0.79,
+1.0,
+0.81,
+0.89,
+0.9,
+0.8,
+0.96,
+0.92,
+0.8,
+0.98,
+0.85,
+0.94,
+0.92,
+0.85
+],
+"sound_rank": 6,
+"family": "Breakcore · Hype",
+"shape_rank": 1,
+"looplab": "site/looplab/static-heart.json",
+"src": "code/python/vocal_songs.py",
+"motif": [],
+"motif_rank": 345,
+"added": "2026-12-16"
+},
+{
+"id": "silly-trio",
+"title": "Silly Trio",
+"file": "songs/youtube/Silly Trio.mp3",
+"video": "videos/YouTube - Silly Trio.mp4",
+"card": "cards/YouTube - Silly Trio.png",
+"tempo": 160,
+"style": "vocal (Kasane Teto UTAU)",
+"feel": "A bouncy three-singer denpa-pop song: Kasane Teto (UTAU) plus a brighter and a darker version of her voice trade silly lines (overslept, forgot the homework, ate too many snacks) and sing the chorus in three-part harmony. Original lyrics",
+"good": "Funny clips, fails",
+"colors": [
+"#1a0b2a",
+"#ffd23f",
+"#ffffff",
+"#0d051a",
+"#ff6ad5"
+],
+"order": 354,
+"groups": [],
+"genres": [
+"Pop"
+],
+"moods": [
+"Happy",
+"Funny"
+],
+"duration": 76.3,
+"loop": [
+18.0,
+60.0
+],
+"loops": [
+[
+22.5,
+52.5
+],
+[
+19.5,
+61.5
+],
+[
+1.5,
+31.5
+]
+],
+"bar": 1.5,
+"energy": 0.869,
+"thumb": "site/thumbs/silly-trio.jpg",
+"similar": [
+"level-up-rush",
+"checkerboard-skank",
+"the-future-is-yours",
+"arcade-heartbreak-2005",
+"splash-cartridge",
+"see-you-next-drop"
+],
+"shape": [
+"drop-in-daily-match",
+"mercury",
+"comet",
+"daily-poke-catch-mythic-battle",
+"overtime-run",
+"drop-in-daily-mythic-match-og-style"
+],
+"versions": [],
+"arc": [
+0.96,
+1.0,
+0.9,
+0.89,
+0.85,
+0.9,
+0.85,
+0.99,
+0.98,
+0.88,
+0.88,
+0.87,
+0.89,
+0.88,
+0.85,
+0.32
+],
+"sound_rank": 31,
+"family": "Electronic & dance · Hype",
+"shape_rank": 340,
+"looplab": "site/looplab/silly-trio.json",
+"src": "code/python/vocal_songs.py",
+"motif": [],
+"motif_rank": 346,
+"added": "2026-12-16"
+},
+{
+"id": "echo-in-the-mirror",
+"title": "Echo in the Mirror",
+"file": "songs/youtube/Echo in the Mirror.mp3",
+"video": "videos/YouTube - Echo in the Mirror.mp4",
+"card": "cards/YouTube - Echo in the Mirror.png",
+"tempo": 130,
+"style": "vocal (Kasane Teto UTAU)",
+"feel": "Fast synth j-rock sung by Kasane Teto (UTAU voicebank), in the spirit of 2010s Vocaloid rock: quick lyrics over a piano riff and breakbeats (\"if this voice can reach you, I'll keep singing right here\"). Original lyrics",
+"good": "Intense or emotional clips",
+"colors": [
+"#0b0b1a",
+"#5a3aff",
+"#ffffff",
+"#05050d",
+"#ff2b6a"
+],
+"order": 355,
+"groups": [
+"K-pop & J-pop styles"
+],
+"genres": [
+"Rock & metal",
+"Piano"
+],
+"moods": [
+"Hype",
+"Emotional"
+],
+"duration": 93.0,
+"loop": [
+22.1538,
+73.8461
+],
+"loops": [
+[
+20.308,
+57.231
+],
+[
+66.462,
+81.231
+],
+[
+29.538,
+81.231
+]
+],
+"bar": 1.8462,
+"energy": 0.844,
+"thumb": "site/thumbs/echo-in-the-mirror.jpg",
+"similar": [
+"demolition-line",
+"sky-piercing-promise",
+"turbo-hedgehog-step",
+"static-heart",
+"iron-storm-rising",
+"shock-n-awesome"
+],
+"shape": [
+"ceiling-shot",
+"starfield",
+"corner-view-at-sunset",
+"primal",
+"super",
+"frutiger-metro"
+],
+"versions": [],
+"arc": [
+0.72,
+0.82,
+0.91,
+0.84,
+0.91,
+0.97,
+0.78,
+0.8,
+0.82,
+0.87,
+0.89,
+1.0,
+0.95,
+0.91,
+1.0,
+0.33
+],
+"sound_rank": 66,
+"family": "Electronic & dance · Hype",
+"shape_rank": 253,
+"looplab": "site/looplab/echo-in-the-mirror.json",
+"src": "code/python/vocal_songs.py",
+"motif": [],
+"motif_rank": 347,
 "added": "2026-12-16"
 }
 ]

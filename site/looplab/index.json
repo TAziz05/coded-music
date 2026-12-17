@@ -1753,5 +1753,25 @@
 "file": "site/looplab/shuffle-all.json",
 "src": "code/python/styles4.py",
 "key": "shuffle"
+},
+"sunset-signal": {
+"file": "site/looplab/sunset-signal.json",
+"src": "code/python/vocal_songs.py",
+"key": "sunset"
+},
+"silly-trio": {
+"file": "site/looplab/silly-trio.json",
+"src": "code/python/vocal_songs.py",
+"key": "trio"
+},
+"echo-in-the-mirror": {
+"file": "site/looplab/echo-in-the-mirror.json",
+"src": "code/python/vocal_songs.py",
+"key": "echo"
+},
+"static-heart": {
+"file": "site/looplab/static-heart.json",
+"src": "code/python/vocal_songs.py",
+"key": "static"
 }
 }
