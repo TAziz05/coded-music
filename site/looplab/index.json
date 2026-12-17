@@ -1773,5 +1773,40 @@
 "file": "site/looplab/static-heart.json",
 "src": "code/python/vocal_songs.py",
 "key": "static"
+},
+"candy-static": {
+"file": "site/looplab/candy-static.json",
+"src": "code/python/vocal_songs.py",
+"key": "candy"
+},
+"sunset-signal-plus": {
+"file": "site/looplab/sunset-signal-plus.json",
+"src": "code/python/vocal_songs.py",
+"key": "sunset_plus"
+},
+"sunset-signal-instrumental": {
+"file": "site/looplab/sunset-signal-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "sunset_inst"
+},
+"echo-in-the-mirror-instrumental": {
+"file": "site/looplab/echo-in-the-mirror-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "echo_inst"
+},
+"static-heart-instrumental": {
+"file": "site/looplab/static-heart-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "static_inst"
+},
+"silly-trio-instrumental": {
+"file": "site/looplab/silly-trio-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "trio_inst"
+},
+"candy-static-instrumental": {
+"file": "site/looplab/candy-static-instrumental.json",
+"src": "code/python/vocal_songs.py",
+"key": "candy_inst"
 }
 }

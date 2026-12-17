@@ -4,6 +4,8 @@ import sys, os, numpy as np, subprocess
 sys.path.insert(0, '/home/claude/render'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from themes import *
 import teto2
+INST = bool(os.environ.get('INST'))   # INST=1 renders the instrumental version (same mix and glitches, no voice)
+VG, SUF = (0., '_instrumental') if INST else (1., '_test')
 from scipy.io import wavfile
 from scipy.signal import fftconvolve, butter, sosfilt
 BPM = 104
@@ -30,7 +32,8 @@ order = ['intro', 'verse', 'chorus', 'brk', 'verse', 'chorus', 'chorus', 'end']
 build(dict(file='Sunset_Signal_inst', title='Sunset Signal', bpm=BPM, swing=.06, sections=sc, order=order, chorus_keys=True, cont_tol=3., targets=EVEN,
            one_gain=True, end_lift=0., verb=2.6, levels={'keys': 1.5, 'pad': 1.4, 'glock': 1.3, 'str': 1.4, 'lead': 1.4}))
 sr, inst = wavfile.read('Sunset_Signal_inst.wav'); inst = inst.astype(np.float32) / (32768 if inst.dtype == np.int16 else 1)
-v = teto2.sing(sung, BPM)
+RULES = [(4, 12, 'edge', 'first'), (24, 32, 'weak', 'all')]   # Teto's extra voicebanks
+v = teto2.sing(teto2.style_notes(sung, RULES), BPM, breaths=[4, 12, 32])   # breaths: the start, and before each chorus that follows a verse
 v = sosfilt(butter(2, 110, 'highpass', fs=sr, output='sos'), v)
 ir = np.random.default_rng(3).standard_normal(int(1.4 * sr)) * np.exp(-np.arange(int(1.4 * sr)) / sr / .3)
 ir = sosfilt(butter(2, 3500, fs=sr, output='sos'), ir); ir /= np.abs(ir).sum() / 4
@@ -40,8 +43,8 @@ voc = np.stack([v + wet + echo, v + wet + np.concatenate([np.zeros(dl // 3), ech
 n = max(len(inst), len(voc)); mix = np.zeros((n, 2), np.float32); mix[:len(inst)] += inst
 on = np.abs(v) > 1e-3; on = on[:min(len(on), len(inst))]
 ri = np.sqrt((inst[:len(on)][on] ** 2).mean()); rv = np.sqrt((v[:len(on)][on] ** 2).mean())
-mix[:len(voc)] += voc * (ri / rv) * 1.15
+mix[:len(voc)] += voc * (ri / rv) * 1.15 * VG
 mix /= np.abs(mix).max() / .9
-wavfile.write('Sunset_Signal_test.wav', sr, (mix * 32767).astype(np.int16))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Sunset_Signal_test.wav', '-b:a', '256k', 'Sunset_Signal_test.mp3'])
+wavfile.write('Sunset_Signal' + SUF + '.wav', sr, (mix * 32767).astype(np.int16))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Sunset_Signal' + SUF + '.wav', '-b:a', '256k', 'Sunset_Signal' + SUF + '.mp3'])
 print('done', n / sr)

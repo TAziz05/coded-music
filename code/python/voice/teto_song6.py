@@ -6,6 +6,8 @@ import sys, os, numpy as np, subprocess
 sys.path.insert(0, '/home/claude/render'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from themes import *
 import teto2
+INST = bool(os.environ.get('INST'))   # INST=1 renders the instrumental version (same mix and glitches, no voice)
+VG, SUF = (0., '_instrumental') if INST else (1., '_test')
 from scipy.io import wavfile
 from scipy.signal import fftconvolve, butter, sosfilt
 BPM = 160; SR = 44100
@@ -57,7 +59,7 @@ def deess(x, keep):
     return lo + hi * np.minimum(g, 1.)
 tracks = {}
 for who, (fl, pan, dms) in VO.items():
-    x = teto2.sing(sorted(parts[who]), BPM, flags=fl, release='short')
+    x = teto2.sing(teto2.style_notes(sorted(parts[who]), [(4, 12, 'edge', 'first'), (24, 32, 'edge', 'first'), (40, 48, 'power', 'first')]), BPM, flags=fl, release='short', breaths=[4] if who == 'A' else False)   # one breath: the very start
     x = sosfilt(butter(2, 120, 'highpass', fs=SR, output='sos'), x)
     x = x / (np.sqrt((x[np.abs(x) > 1e-3] ** 2).mean()) + 1e-9)    # each character at the same loudness
     x = np.concatenate([np.zeros(int(dms * SR / 1000)), x])        # tiny timing differences, like three real singers
@@ -80,8 +82,8 @@ voc = voc + np.stack([fftconvolve(voc[:, c], ir)[:n] for c in range(2)], 1) * .0
 mix = np.zeros((n, 2)); mix[:len(inst)] += inst
 on = np.abs(voc[:, 0]) > 1e-3; on[len(inst):] = False
 ri = np.sqrt((inst[on[:len(inst)]] ** 2).mean()); rv = np.sqrt((voc[on] ** 2).mean())
-mix += voc * (ri / rv) * 1.2
+mix += voc * (ri / rv) * 1.2 * VG
 mix /= np.abs(mix).max() / .9
-wavfile.write('Silly_Trio_test.wav', SR, (mix * 32767).astype(np.int16))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Silly_Trio_test.wav', '-b:a', '256k', 'Silly_Trio_test.mp3'])
+wavfile.write('Silly_Trio' + SUF + '.wav', SR, (mix * 32767).astype(np.int16))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Silly_Trio' + SUF + '.wav', '-b:a', '256k', 'Silly_Trio' + SUF + '.mp3'])
 print('done', n / SR)

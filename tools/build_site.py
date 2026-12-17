@@ -11,7 +11,7 @@ SR = 22050
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT); os.makedirs('site/thumbs', exist_ok=True)
 
-def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e')).strip('-')
+def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e').replace('+', ' plus')).strip('-')
 
 # ---------------- song list ----------------
 src = open('tools/youtube_cards.py', encoding='utf-8').read(); i = src.index('SONGS'); st = src.index('[', i); d = 0

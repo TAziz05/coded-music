@@ -352,6 +352,13 @@ SONGS = [  # file name, tempo/feel line, colours (top, mid, bottom, shadow, acce
     ('Static Heart', '180 BPM · vocal (Kasane Teto UTAU)', ('#05050a', '#3a0b5a', '#ff2bd6', '#020205', '#2bffd6')),
     ('Silly Trio', '160 BPM · vocal (Kasane Teto UTAU)', ('#1a0b2a', '#ffd23f', '#ffffff', '#0d051a', '#ff6ad5')),
     ('Echo in the Mirror', '130 BPM · vocal (Kasane Teto UTAU)', ('#0b0b1a', '#5a3aff', '#ffffff', '#05050d', '#ff2b6a')),
+    ('Sunset Signal +', '104 BPM · vocal (Kasane Teto UTAU)', ('#2a0b1a', '#ff6a8a', '#ffffff', '#150510', '#ffd23f')),
+    ('Candy Static', '155 BPM · vocal (Kasane Teto UTAU)', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
+    ('Sunset Signal (Instrumental)', '104 BPM · instrumental', ('#2a0b0b', '#ff8a3d', '#ffffff', '#150505', '#ffd23f')),
+    ('Echo in the Mirror (Instrumental)', '130 BPM · instrumental', ('#0b0b1a', '#5a3aff', '#ffffff', '#05050d', '#ff2b6a')),
+    ('Static Heart (Instrumental)', '180 BPM · instrumental', ('#05050a', '#3a0b5a', '#ff2bd6', '#020205', '#2bffd6')),
+    ('Silly Trio (Instrumental)', '160 BPM · instrumental', ('#1a0b2a', '#ffd23f', '#ffffff', '#0d051a', '#ff6ad5')),
+    ('Candy Static (Instrumental)', '155 BPM · instrumental', ('#1a0b2a', '#ff6ad5', '#ffffff', '#0d051a', '#7ef9ff')),
 ]
 ONLY = None  # set to a song title to rebuild just that one
 

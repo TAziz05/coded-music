@@ -6,7 +6,7 @@ import importlib, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'code', 'python')); os.chdir(os.path.join(ROOT, 'code', 'python'))
 OUT = os.path.join(ROOT, 'site', 'looplab'); os.makedirs(OUT, exist_ok=True)
-def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e')).strip('-')
+def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e').replace('+', ' plus')).strip('-')
 
 # ---------- mapping the coded instruments onto Loop Lab's ----------
 def first(names, table, default):

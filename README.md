@@ -2,7 +2,7 @@
 
 Original music and sound effects written entirely as code, made for **[Drop-In Daily](https://taziz05.github.io/drop-in-daily/)** and **[Daily Poké Catch](https://taziz05.github.io/daily-poke-catch/)**.
 
-Every note is written out as instructions (which note, which kind of wave, how long) and played by the browser's Web Audio API. No samples, no recordings of anything else, and no AI audio generators: the audio files here are just recordings of that code playing. The one exception is the vocal songs (Sunset Signal, Echo in the Mirror, Static Heart and Silly Trio): they're sung by [Kasane Teto's free UTAU voicebank](https://kasaneteto.jp/utau/), short recordings of each syllable by her voice provider, which code retunes and joins into the melody (the [straycat](https://github.com/UtaUtaUtau/straycat) resampler and the WORLD vocoder, following [OpenUtau](https://github.com/stakira/OpenUtau)'s rules). That's still not AI. Teto's terms don't allow sharing her voicebank, so it isn't in this repo; the code for it is in `code/python/voice/`. Their lyrics (Japanese with English translations) are in [`lyrics/`](lyrics/) and on each song's page on the website.
+Every note is written out as instructions (which note, which kind of wave, how long) and played by the browser's Web Audio API. No samples, no recordings of anything else, and no AI audio generators: the audio files here are just recordings of that code playing. The one exception is the vocal songs (Sunset Signal, Sunset Signal +, Echo in the Mirror, Static Heart, Silly Trio and Candy Static): they're sung by [Kasane Teto's free UTAU voicebank](https://kasaneteto.jp/utau/), short recordings of each syllable by her voice provider, which code retunes and joins into the melody (the [straycat](https://github.com/UtaUtaUtau/straycat) resampler and the WORLD vocoder, following [OpenUtau](https://github.com/stakira/OpenUtau)'s rules). That's still not AI. Teto's terms don't allow sharing her voicebank, so it isn't in this repo; the code for it is in `code/python/voice/`. Their lyrics (Japanese with English translations) are in [`lyrics/`](lyrics/) and on each song's page on the website. Every vocal song also has an instrumental version (the same beat without her voice).
 
 Made by TAziz322 · Coded with Claude (Opus 5.5) by Anthropic · [How I vibe-coded it](HOW-I-VIBE-CODED.md)
 
@@ -29,7 +29,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 | Folder | What it is |
 |---|---|
-| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 347 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
+| `songs/` | Every song as a 320 kbps MP3: the 8 game songs (about 2 minutes each, with a fade-out) and the 354 YouTube tracks in `songs/youtube/` (1 to 2½ minutes each). |
 | `videos/` | The same songs as 1080p videos with a title card, ready to upload to YouTube. |
 | `cards/` | The title card images. |
 | `loops/` | One seamless loop of each song (see `loops/music.json` for loop lengths). |
@@ -40,7 +40,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 ## The songs
 
-8 game songs, plus 347 YouTube gameplay tracks (below): 355 songs in all.
+8 game songs, plus 354 YouTube gameplay tracks (below): 362 songs in all.
 
 | Song | Game | Plays during |
 |---|---|---|
@@ -57,7 +57,7 @@ Every song page also has **Open in Loop Lab** and **Copy Loop Lab code**: `pytho
 
 `loop-lab/index.html` is a song maker that runs in the browser: build songs from sections with chords, a melody, drums and sound effects (built-in coded effects or your own uploads), load TAziz322's songs and tweak them, and save songs as code. See [`loop-lab/GUIDE.md`](loop-lab/GUIDE.md) for how to use it. `loop-lab/tools/make_presets.py` rebuilds the page from `template.html` with the built-in songs.
 
-## YouTube gameplay tracks (347 songs)
+## YouTube gameplay tracks (354 songs)
 
 Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (320 kbps MP3). They run from 1 to about 2½ minutes; most are around 1½ minutes. These are made with a small Python synthesizer instead of the browser: `code/python/engine.py` holds the instruments, and the songs live in the other files in `code/python/` (see the commands below). Each one also has a 1080p video with a title card in `videos/` (`YouTube - <song>.mp4`) and its card in `cards/`, made by `tools/youtube_cards.py`.
 
@@ -410,6 +410,13 @@ Background music for TAziz322's Fortnite gameplay videos, in `songs/youtube/` (3
 | Static Heart | 180 BPM | Vocaloid breakcore sung by Kasane Teto (UTAU voicebank): chopped breaks, a countdown into the drop, and the whole song stutters, goes 8-bit and tape-stops along with her voice. Original lyrics | Intense montages, hype clips |
 | Silly Trio | 160 BPM | A bouncy three-singer denpa-pop song: Kasane Teto (UTAU) plus a brighter and a darker version of her voice trade silly lines (overslept, forgot the homework, ate too many snacks) and sing the chorus in three-part harmony. Original lyrics | Funny clips, fails |
 | Echo in the Mirror | 130 BPM | Fast synth j-rock sung by Kasane Teto (UTAU voicebank), in the spirit of 2010s Vocaloid rock: quick lyrics over a piano riff and breakbeats ("if this voice can reach you, I'll keep singing right here"). Original lyrics | Intense or emotional clips |
+| Sunset Signal + | 104 BPM | Sunset Signal with Teto's newer voicebanks: a softer second verse, a crackly edge on the first words of verse 1 and her breaths before the choruses (the original Sunset Signal stays as it was). Original lyrics | Chill clips, montages |
+| Candy Static | 155 BPM | Sugary hyperpop sung by Kasane Teto's brighter voice (UTAU): popping-candy lyrics, a stutter into every chorus, then the beat drops out, kicks back in for one more chorus and tape-stops while she sings it out. Original lyrics | Funny or hype clips |
+| Sunset Signal (Instrumental) | 104 BPM | Sunset Signal without the voice | Chill clips, montages, talking over |
+| Echo in the Mirror (Instrumental) | 130 BPM | Echo in the Mirror without the voice | Intense clips, talking over |
+| Static Heart (Instrumental) | 180 BPM | Static Heart without the voice, glitches and all | Intense montages, talking over |
+| Silly Trio (Instrumental) | 160 BPM | Silly Trio without the voices | Funny clips, talking over |
+| Candy Static (Instrumental) | 155 BPM | Candy Static without the voice; it ends at the tape stop | Funny or hype clips, talking over |
 
 ```
 pip install numpy scipy

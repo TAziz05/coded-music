@@ -8,7 +8,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PY = os.path.join(ROOT, 'code', 'python'); sys.path.insert(0, PY); os.makedirs('/tmp/transcribe_out', exist_ok=True); os.chdir('/tmp/transcribe_out')   # any audio a song writes lands here, not in the repo
 OUT = os.path.join(ROOT, 'site', 'looplab')
-def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e')).strip('-')
+def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace('é', 'e').replace('+', ' plus')).strip('-')
 
 # ---------------- listening in ----------------
 EV, DR, PEND, BT = [], [], [], []

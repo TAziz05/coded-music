@@ -5,6 +5,8 @@ import sys, os, numpy as np, subprocess
 sys.path.insert(0, '/home/claude/render'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import batch_e, breakcore_engine as BE
 import teto2
+INST = bool(os.environ.get('INST'))   # INST=1 renders the instrumental version (same mix and glitches, no voice)
+VG, SUF = (0., '_instrumental') if INST else (1., '_test')
 from scipy.io import wavfile
 from scipy.signal import fftconvolve, butter, sosfilt
 BPM = 180; SR = 44100; BEAT = 60 / BPM
@@ -35,7 +37,8 @@ cfg.update(file='Static_Heart_inst', title='Static Heart', bpm=BPM, chords=['Fm'
            levels={'sub': .5, 'break': 1.35}, mus_gap=6.)
 BE.build(cfg)
 sr, inst = wavfile.read('Static_Heart_inst.wav'); inst = inst.astype(np.float32) / (32768 if inst.dtype == np.int16 else 1)
-v = teto2.sing(sung, BPM, flags='g-18', release='short')   # the brighter Teto voice from Silly Trio (formants shifted up)
+RULES = [(0, 8, 'weak', 'all'), (12, 20, 'power', 'first'), (28, 36, 'whisper', 'all'), (36, 44, 'scream', 'all'), (44, 52, 'power', 'first')]
+v = teto2.sing(teto2.style_notes(sung, RULES), BPM, release='short', breaths=[0, 12])   # Teto's normal voice + her extra voicebanks   # the brighter Teto voice from Silly Trio (formants shifted up)
 v = sosfilt(butter(2, 120, 'highpass', fs=SR, output='sos'), v)
 BAR = 4 * BEAT * SR
 def at(bar, beat=0.): return int((bar * 4 + beat) * BEAT * SR)
@@ -51,7 +54,7 @@ voc = np.stack([v + wet + echo, v + wet + np.concatenate([np.zeros(dl // 3), ech
 n = max(len(inst), len(voc)); mix = np.zeros((n, 2), np.float32); mix[:len(inst)] += inst
 on = np.abs(v) > 1e-3; on = on[:min(len(on), len(inst))]
 ri = np.sqrt((inst[:len(on)][on] ** 2).mean()); rv = np.sqrt((v[:len(on)][on] ** 2).mean())
-mix[:len(voc)] += voc * (ri / rv) * 1.3
+mix[:len(voc)] += voc * (ri / rv) * 1.3 * VG
 # ---- now glitch the WHOLE song (voice and beat together), on the beat ----
 pre = int(.04 * SR)
 def stutter(t, piece, reps):
@@ -85,7 +88,7 @@ roll(at(A + 7, 3) - pre, 1)                   # a short roll into verse 2 (after
 # half-time: a lo-fi, crushed voice only (the half-time beat stays clean)
 # (voice-only effect: re-crush the vocal layer lightly by mixing a crushed copy)
 t0, t1 = at(H), at(H + 8); vv = voc[t0:t1] * (ri / rv) * 1.3; cc = np.round(np.repeat(vv[::3], 3, axis=0)[:t1 - t0] * 128) / 128
-mix[t0:t1] += (cc - vv) * .8
+mix[t0:t1] += (cc - vv) * .8 * VG
 rev(at(H + 7, 2), .5); roll(at(H + 7, 3) - pre, 1, .125)
 # second drop: glitches on every other line, the rest clean so the words come through
 for j in (0, 2, 4, 6):
@@ -95,6 +98,6 @@ crush(at(Bd + 2), at(Bd + 4)); rev(at(Bd + 11, 3), .5)
 roll(at(Bd + 15, 0) - pre, 2, .5); tapestop(at(Bd + 15, 2), 2)
 mix = mix[:at(Bd + 15, 2) + int(2 * BEAT * SR) + int(.3 * SR)]
 mix /= np.abs(mix).max() / .9
-wavfile.write('Static_Heart_v5_bright_test.wav', SR, (mix * 32767).astype(np.int16))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Static_Heart_v5_bright_test.wav', '-b:a', '256k', 'Static_Heart_v5_bright_test.mp3'])
+wavfile.write('Static_Heart' + SUF + '.wav', SR, (mix * 32767).astype(np.int16))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'Static_Heart' + SUF + '.wav', '-b:a', '256k', 'Static_Heart' + SUF + '.mp3'])
 print('done', len(mix) / SR)

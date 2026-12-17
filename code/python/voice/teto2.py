@@ -16,17 +16,35 @@ def enc12(v):
     v = int(max(-2048, min(2047, round(v)))) & 0xFFF
     return B64[v >> 6] + B64[v & 63]
 def find(alias):
-    return VCV.get(alias) or CV.get(alias)
+    return VCV.get(alias) or CV.get(alias) or EXT.get(alias)
+# Teto's extra voicebanks (all free from kasaneteto.jp, same terms): each style is picked with an alias suffix, like UTAU does
+import glob
+from teto import load_oto
+EXT_ROOT = '/home/claude/teto2'
+EXT = {}
+for _f in sorted(glob.glob(EXT_ROOT + '/*/*/*/oto.ini')):
+    for _k, _v in load_oto(os.path.dirname(_f)).items(): EXT.setdefault(_k, _v)
+STYLES = {'weak': '弱', 'smooth': '滑', 'scream': '↑', 'whisper': '囁', 'power': '力', 'edge': "'"}
+BREATHS = [EXT.get(b) for b in ('息1', '息2', '息3') if EXT.get(b)]
 def phones_for(notes):
     """notes: (start_beat, beats, midi, kana)."""
     out, prev_v, prev_end = [], None, None
-    for i, (s, d, m, k) in enumerate(notes):
+    for i, n in enumerate(notes):
+        s, d, m, k = n[:4]; st = STYLES.get(n[4], n[4]) if len(n) > 4 and n[4] else ''
         adjacent = prev_end is not None and abs(s - prev_end) < 1e-6
-        e = (find(f'{prev_v} {k}') if adjacent and prev_v else None) or find(f'- {k}') or find(k)
+        e = None
+        if k.startswith('='):   # an exact alias (English VCCV phones from english.py)
+            e = find(k[1:])
+            if e is None: raise KeyError(k)
+            out.append(dict(s=s, d=d, m=m, k=k, oto=e)); prev_v, prev_end = None, s + d; continue
+        if st:   # the style's own sample first (e.g. 'a か力', '- か↑', 'か囁'), else the normal voice
+            e = (find(f'{prev_v} {k}{st}') if adjacent and prev_v else None) or (find(f'- {k}{st}') if not adjacent else None) or find(f'{k}{st}')
+        e = e or (find(f'{prev_v} {k}') if adjacent and prev_v else None) or find(f'- {k}') or find(k)
         if e is None: raise KeyError(k)
         out.append(dict(s=s, d=d, m=m, k=k, oto=e)); prev_v, prev_end = vowel(k), s + d
     return out
-def sing(notes, bpm, flags='', release='long'):
+def sing(notes, bpm, flags='', release='long', breaths=True):
+    """breaths: True (before every line with room), False, or a list of bars: only lines starting in those bars get one."""
     """release: 'long' lets a line's last note ring and die away; 'short' ends it crisply (for fast songs)."""
     beat_ms = 60000 / bpm; tick_ms = beat_ms / 480
     P = phones_for(notes)
@@ -101,4 +119,35 @@ def sing(notes, bpm, flags='', release='long'):
         pos = int((p['pos'] - p['pre']) * SR / 1000) - sk
         a = max(0, -pos); y = y[a:]; pos = max(0, pos)
         out[pos:pos + len(y)] += y[:len(out) - pos]
+    # --- breaths: her recorded in-breaths (extra voicebank) before each new line, when there's room for one ---
+    if breaths and BREATHS:
+        peak = np.abs(out).max(); rng = np.random.default_rng(5)
+        for i, p in enumerate(P):
+            if i and P[i - 1]['end'] > p['pos'] - 1: continue          # not the start of a line
+            if breaths is not True and not any(abs(p['s'] - 4 * b) < 1.01 for b in breaths): continue
+            onset = p['pos'] - p['pre']; gap = onset - (P[i - 1]['end'] + 60 if i else -1e9)
+            if gap < 280: continue
+            path, off, cons, cut, pre_, ovl_ = BREATHS[int(rng.integers(len(BREATHS)))]
+            sr_, b = wavfile.read(path); b = b.astype(np.float64); b = b.mean(1) if b.ndim > 1 else b
+            a0 = int(off * sr_ / 1000); a1 = len(b) - int(cut * sr_ / 1000) if cut >= 0 else a0 + int(-cut * sr_ / 1000)
+            b = b[a0:a1]; nz = np.nonzero(np.abs(b) > np.abs(b).max() * .05)[0]
+            if not len(nz): continue
+            b = b[nz[0]:nz[-1]]; L = min(len(b), int((min(gap, 600) - 40) * SR / 1000))
+            if L < 2000: continue
+            b = b[-L:]; b *= np.minimum(1, np.minimum(np.arange(L) / 1500, (L - np.arange(L)) / 600))
+            b = b / (np.abs(b).max() + 1e-9) * peak * .18
+            e0 = int((onset - 25) * SR / 1000); s0 = e0 - L
+            if s0 >= 0: out[s0:e0] += b[:e0 - s0]
     return out / (np.abs(out).max() + 1e-9) * .8
+def style_notes(notes, rules):
+    """rules: (from_bar, to_bar, style, which) with which = 'all' | 'first' (first syllable of each line) | 'last' | 'long' (>= 1 beat)."""
+    out = []
+    for i, n in enumerate(notes):
+        s, d, m, k = n[:4]; st = n[4] if len(n) > 4 else ''
+        first = i == 0 or abs(notes[i - 1][0] + notes[i - 1][1] - s) > 1e-6
+        last = i == len(notes) - 1 or abs(s + d - notes[i + 1][0]) > 1e-6
+        for b0, b1, style, which in rules:
+            if b0 * 4 <= s < b1 * 4 and (which == 'all' or (which == 'first' and first) or (which == 'last' and last) or (which == 'long' and d >= 1)):
+                st = style
+        out.append((s, d, m, k, st))
+    return out
