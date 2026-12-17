@@ -32940,6 +32940,7 @@
 "src": "code/python/vocal_songs.py",
 "motif": [],
 "motif_rank": 344,
+"lyrics": "# Sunset Signal (ゆうやけシグナル)\nSung by Kasane Teto (UTAU voicebank). Original lyrics and music, made with Claude for Coded Music by TAziz322.\n\n## Verse 1\nゆうやけのみち\nひとりであるく\nかばんのなかで\nけいたいがなる\n*Walking alone down the sunset road, my phone rings inside my bag.*\n\n## Chorus\nだいじょうぶだよ\nきみのこえが\nとおくからでも\nとどいているよ\n*It's okay. Your voice reaches me, even from far away.*\n\n## Verse 2\nほしがひとつ\nそらにうかぶ\nあしたもまた\nあえるはずさ\n*One star floats in the sky. We're sure to meet again tomorrow.*\n\n## Chorus (x2)\nだいじょうぶだよ\nきみのこえが\nとおくからでも\nとどいているよ",
 "added": "2026-12-16"
 },
 {
@@ -33033,6 +33034,7 @@
 "src": "code/python/vocal_songs.py",
 "motif": [],
 "motif_rank": 345,
+"lyrics": "# Static Heart (ノイズハート)\nSung by Kasane Teto (UTAU voicebank). Original lyrics and music, made with Claude for Coded Music by TAziz322.\n\n## Intro verse\nのいずのなかで\nきみをさがして\nこわれたこころ\nぴくせるになる\n*Inside the noise, I'm searching for you. My broken heart turns into pixels.*\n\n## Build-up\nもうすぐだよ\nさん に いち\n*It's almost here. Three, two, one.*\n\n## Chorus\nはしれ はしれ\nひかりよりはやく\nとまれないままで\nあいにいくよ\n*Run, run, faster than light. I can't stop, so I'm coming to see you.*\n\n## Verse 2\nでんぱのうみで\nしんごうおくる\nとどけ とどけ\nきみのもとへ\n*In a sea of radio waves, I send a signal. Reach, reach, all the way to you.*\n\n## Half-time\nしずかなよる\nふたりのこえ\nきえないで\nいまだけは\n*A quiet night, our two voices. Please don't fade, just for now.*\n\n## Chorus (x2)\nはしれ はしれ\nひかりよりはやく\nとまれないままで\nあいにいくよ",
 "added": "2026-12-16"
 },
 {
@@ -33125,6 +33127,7 @@
 "src": "code/python/vocal_songs.py",
 "motif": [],
 "motif_rank": 346,
+"lyrics": "# Silly Trio (おバカトリオ)\nSung by Kasane Teto (UTAU voicebank) as three characters: Teto, a brighter voice and a darker voice. Original lyrics and music, made with Claude for Coded Music by TAziz322.\n\n## Verse 1\nTeto: ねぼうしてちこく (Overslept, late again)\nBright: しゅくだいわすれた (Forgot my homework)\nDark: おかしたべすぎた (Ate way too many snacks)\nAll: さんにんそろえば (But when the three of us get together…)\n\n## Chorus (all three)\nせーので とぼう\nばかみたいに わらおう\nさんにんいれば\nこわくないよ\n*On three, let's jump! Let's laugh like fools. With the three of us here, nothing's scary.*\n\n## Verse 2\nTeto: テストはれいてん (Got a zero on the test)\nBright: でもまあいいか (Eh, whatever)\nDark: あしたがあるさ (There's always tomorrow)\nAll: さんにんそろえば (But when the three of us get together…)\n\n## Chorus (x2)\nせーので とぼう\nばかみたいに わらおう\nさんにんいれば\nこわくないよ",
 "added": "2026-12-16"
 },
 {
@@ -33220,6 +33223,7 @@
 "src": "code/python/vocal_songs.py",
 "motif": [],
 "motif_rank": 347,
+"lyrics": "# Echo in the Mirror (かがみのエコー)\nSung by Kasane Teto (UTAU voicebank). Original lyrics and music, made with Claude for Coded Music by TAziz322.\n\n## Verse 1\nだれもしらない ぼくのなまえ\nかがみのなかで わらうかお\nねむれないよるを かぞえて\nあさがくるまで うたう\n*Nobody knows my name. A face smiling in the mirror. Counting the sleepless nights, I sing until morning comes.*\n\n## Chorus\nねえ きこえてる?\nこのこえが とどくなら\nなんどでも なんどでも\nぼくは ここで うたうよ\n*Hey, can you hear me? If this voice can reach you, again and again, I'll keep singing right here.*\n\n## Verse 2\nひとりきりの へやのすみで\nちいさなひかり みつけた\nてをのばせば とどきそうで\nもういちど うたう\n*In the corner of my lonely room, I found a small light. It feels close enough to reach, so I sing once more.*\n\n## Chorus (x2)\nねえ きこえてる?\nこのこえが とどくなら\nなんどでも なんどでも\nぼくは ここで うたうよ",
 "added": "2026-12-16"
 }
 ]

@@ -277,6 +277,12 @@ for t in songs:   # a song whose own family had no playable tune borrows its clo
 print('leitmotif families:', len(fams))
 # the date each song was added (from the repo history, kept in site/added.json; new songs get today's date)
 import datetime, zoneinfo
+# lyrics for the vocal songs: lyrics/<song title>.md (shown on the song's page)
+for s in songs:
+    lp = os.path.join('lyrics', s['title'] + '.md')
+    if os.path.exists(lp): s['lyrics'] = open(lp, encoding='utf-8').read().strip()
+    else: s.pop('lyrics', None)
+print('songs with lyrics:', sum(1 for s in songs if s.get('lyrics')))
 ADDED = json.load(open('site/added.json')) if os.path.exists('site/added.json') else {}
 today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')).date().isoformat()
 for s in songs: s['added'] = ADDED.setdefault(s['file'], today)

@@ -92,6 +92,7 @@ details.fold>summary::after{content:'▾';float:right;opacity:.6}details.fold[op
 details.fold[open]{padding-bottom:10px}
 header details.fold{margin:8px 0 6px}header details.fold .filters{margin:0 0 4px}
 @media (max-width:600px){.hide-s{display:none}.song .tags{display:none}.song .th{width:54px;height:54px}.ext{padding:10px}.pbody .row .btn{padding:8px 10px}}
+.lyrics{max-height:420px;overflow:auto;padding-right:6px}.lyrics h4{margin:12px 0 4px;font-size:.9em;opacity:.8}.lyrics p{margin:2px 0;line-height:1.5}.lyrics p.tr{font-style:italic;opacity:.75;margin-top:4px}
 </style>
 <!-- visitor counts (GoatCounter: no cookies, no personal data) -->
 <script data-goatcounter="https://taziz322.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -252,6 +253,9 @@ function customUI(s, v) {   // start and end snap to bar lines so the jump lands
 // ---------- song sheet ----------
 function arcSVG(a) { const w = 300, h = 46, pts = a.map((v, i) => `${(i / (a.length - 1) * w).toFixed(1)},${(h - 3 - v * (h - 8)).toFixed(1)}`).join(' ');
   return `<svg class="arc" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="0,${h} ${pts} ${w},${h}" fill="color-mix(in srgb,var(--acc) 25%,transparent)" stroke="var(--acc)" stroke-width="2"/></svg>`; }
+function lyricsHtml(t) {   // lyrics/<title>.md: '## part' headings, '*translation*' lines, the first title line skipped
+  return t.split('\n').slice(1).map(l => l.startsWith('## ') ? `<h4>${esc(l.slice(3))}</h4>` : /^\*.*\*$/.test(l.trim()) ? `<p class="tr">${esc(l.trim().slice(1, -1))}</p>` : l.trim() ? `<p>${esc(l)}</p>` : '').join('');
+}
 function addedText(d) { const [y, mo, da] = d.split('-').map(Number); return new Date(y, mo - 1, da).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}); }
 function miniList(ids) { return `<div class="mini">${ids.map(i => BY[i]).filter(Boolean).map(card).join('')}</div>`; }
 function openSong(s) {
@@ -277,6 +281,7 @@ function openSong(s) {
   <select id="exFmt"><option value="mp3">MP3</option><option value="wav">WAV</option></select><button class="btn pri" id="exGo" onclick="extended('${s.id}')">Make it</button><span class="note" id="exMsg"></span></div></div></details>
   ${s.versions.length ? `<div class="sec"><h3>Other versions</h3>${miniList(s.versions)}</div>` : ''}
   <div class="sec"><h3>Sounds similar</h3>${miniList(s.similar)}</div>
+  ${s.lyrics ? `<div class="sec"><h3>🎤 Lyrics</h3><div class="lyrics">${lyricsHtml(s.lyrics)}</div></div>` : ''}
   ${s.motif && s.motif.length ? `<div class="sec"><h3>🎼 Shares a melody with (leitmotifs)</h3>${s.motif_fam ? `<div class="row" style="margin:0 0 8px;align-items:center"><span class="chip" data-filter="fMotif|${esc(s.motif_fam)}">🎼 ${esc(s.motif_fam)}</span>${s.motif_ll ? `<a class="btn" href="loop-lab/?song=../${url(s.motif_ll)}" onclick="sfx('open');track('looplab-motif/' + '${s.id}')">🎛️ Build on this leitmotif in Loop Lab</a>` : ''}</div>` : ''}${miniList(s.motif)}</div>` : ''}
   <details class="fold"><summary>📈 Energy over time &amp; similar structure</summary>${arcSVG(s.arc)}${miniList(s.shape)}</details>
   ${sameGroup.length ? `<div class="sec"><h3>More ${esc(s.groups[0])}</h3>${miniList(sameGroup)}</div>` : ''}</div>`;
